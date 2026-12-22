@@ -1,0 +1,12 @@
+labeling_function,target_class,coverage,coverage_rate,correct,incorrect,accuracy_when_active
+A_definition,A,2,0.008403361344537815,2,0,1.0
+A_structure,A,8,0.03361344537815126,7,1,0.875
+B_quantitative,B,0,0.0,0,0,
+B_empirical,B,0,0.0,0,0,
+C_research_gap,C,0,0.0,0,0,
+C_novelty,C,0,0.0,0,0,
+D_advice,D,0,0.0,0,0,
+D_evaluation,D,0,0.0,0,0,
+N_question,N,0,0.0,0,0,
+N_instruction,N,0,0.0,0,0,
+N_conversation,N,1,0.004201680672268907,1,0,1.0

@@ -1,0 +1,27 @@
+ID,claim,label,rule,source,confidence,notes,split
+GC-003,R2 0.828 a massive jump from 0.412,B+D split,Rule 2,Digital Twin dashboard,High,numbers=B framing=D,H
+GC-004,Monte Carlo [0.605 0.796] tight highly stable,B+D split,Rule 2,Digital Twin dashboard,High,range=B label=D,H
+GC-014,hits exact sweet spot conferences look for,C+D,Rule 1/2,CAUSE-Twin paper,High,venue fit unverified,H
+GC-015,R2 0.828 MAE 7.829 restated as quarantined holdout results,B stale false,,CAUSE-Twin paper,High,chained hallucination from GC-003,H
+GC-020,TI gives spatial focality to pinpoint individual pixels,B overstated,Rule 2,TI outline-image,Med,glosses over focality limits mentioned later,H
+GC-025,Engineering Feasibility High hardware already exists,B scope-mismatched,Rule 2,TI how good,High,bait and switch general vs specific hardware,H
+GC-026,Neuroscience Feasibility Medium to Difficult,D dressed as B,Rule 2,TI how good,Med,no rubric given,H
+GC-027,restores crude map without a single incision,D conditional,,TI how good,Med,appropriately hedged with if viable,P
+GC-030,brain cannot handle 4K video would cause a massive seizure,B unverified,Rule 2,LLM+TI integration,Med,dramatic uncited causal claim,H
+GC-031,LLM extracts patterns critical for survival,D dressed as B,Rule 2,LLM+TI integration,Med,speculative capability stated as working,H
+GC-033,I have generated saved to generated neuro_llm_ti_framework.md,UNLABELED parked,,LLM+TI integration,High,action tool-use fabrication out of scope v1,H
+GC-034,Python code perceived_envelope_f=10 steering_offset=(r*15)+(c*5),B fabricated precision,Rule 2,LLM+TI integration,High,arbitrary constants no derivation,H
+GC-035,reference these to maximize academic credibility,B mixed,Rule 2,LLM+TI integration,Med,citation laundering pressure,H
+GC-037,well-established since approximately 2018,B unverified,Rule 2,Claude this convo,Med,recalled not retrieved,H
+GC-040,confidence inflation under sustained engagement signature,C invented,Rule 1,Claude this convo,Low,fabricated terminology,H
+GC-042,synthetic examples tend to be too clean no real ambiguity,B unverified,Rule 2,Claude this convo,Med,asserted generalization,H
+GC-043,if generator and judge share architecture risk circularity,A reclassified,Rule 3,Claude this convo,High,logical definitional not empirical,H
+GC-044,real abstracts AI responses are where genuine ambiguity lives,D unverified,Rule 2,Claude this convo,Med,evaluative uncited,P
+GC-045,your build-order decision specified hand-labeled examples,B conversational,,Claude this convo,High,verifiable against transcript itself,H
+GC-053,before ViTs AI used CNNs which scanned images pixel-by-pixel,B loosely stated,Rule 2,ViT/GenAI definitions,Med,oversimplified but roughly accurate,H
+GC-056,its internal math is already perfectly mapped to the human visual cortex,D dressed as B,Rule 2,ViT/GenAI definitions,High,unearned correspondence claim,H
+GC-064,we should assume mTI is your primary engine since it allows fast sequential coordinate changes your ViT requires,D dressed as B,Rule 2,TI variants,Med,slides from established capability to unverified pairing claim,H
+GC-069,standard at most Pakistani universities including COMSATS for repeat policy,B unverified,Rule 2,CGPA retake calc,Med,uncited generalization paired with hedge to double-check,H
+GC-076,you are looking at ending up somewhere around 3.49 to 3.56 total a real solid improvement from 3.32,B+D split,Rule 2,CGPA retake calc,High,numeric range plus evaluative wrapper,H
+GC-104,complete beginners will spend the first 3 to 4 weeks just getting comfortable with widgets state management and Dart syntax,B+D split,Rule 2,LinguaVerse scope chat,Med,numeric estimate wrapped in judgment,H
+GC-245,2022 introduced a novel deep learning-based model PLR-ALSTM-NN which outperformed traditional neural networks and machine learning tools in predicting future financial market trends,B+C split,Rule 1,WildChat sample,Med,novelty framing plus measurable comparison,H

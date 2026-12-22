@@ -1,0 +1,291 @@
+candidate_id,claim_candidate,source_model,conversation_hash,label,rule,confidence,notes,split
+WC-0015,Action: Adrenalina is a non-stop action-packed world with a little bit of everything for the thrill-seekers.,gpt-4-0314,c9ec5b440fbdd2a269333dd241f32f64,,,,,
+WC-0043,"Unconsciousness: As for the moments of passing out, these will occur both as a means to transport you to various locations across the realm and as a side effect of epic battles.",gpt-4-0314,e98d3e74c57f9a65261df393d9124ac2,,,,,
+WC-0046,"In summary, Mysticon is a highly customized, magical world where you'll embark on a rescue mission to save the realm and its people from the tyranny of an oppressive queen.",gpt-4-0314,e98d3e74c57f9a65261df393d9124ac2,,,,,
+WC-0052,"Enchantara is a small, enchanted island located in a dimension parallel to Earth, surrounded by crystal-clear waters and untouched natural beauty.",gpt-4-0314,2e8fd255aab694b07a0be8d83cb53a7b,,,,,
+WC-0067,"From battling fearsome Gorgons to traversing intricate labyrinthine mazes, each day is a whirlwind of adventure.",gpt-4-0314,2e8fd255aab694b07a0be8d83cb53a7b,,,,,
+WC-0072,"Enchantara is a world made to be explored, with countless ancient secrets, hidden treasures, and unforgettable moments awaiting.",gpt-4-0314,2e8fd255aab694b07a0be8d83cb53a7b,,,,,
+WC-0128,"The Lunar Lux city is a blend of sci-fi and fantasy, a place where technology and magic coexist.",gpt-4-0314,e18230f1108ee437a21162f2539ac8bf,,,,,
+WC-0130,"The surrounding environment consists of fusions between modern buildings and Victorian-inspired architecture, as well as cozy taverns where you and your spellbinding companions can share a beverage and discuss strategy.",gpt-4-0314,e18230f1108ee437a21162f2539ac8bf,,,,,
+WC-0217,"If P[A | B] = 1, it means that whenever event B happens, event A must also happen.",gpt-4-0314,aa7c3f49343e097be66442288abd1dac,,,,,
+WC-0225,AnthemScore: It is a paid software that allows you to transcribe music from MP3 to MIDI and sheet music.,gpt-3.5-turbo-0301,490344da63f175fb4628661808267ea8,,,,,
+WC-0253,"Unrivaled in battle, this formidable creature is a ruthless defender with a heart of gold.",gpt-4-0314,4571c37e863f1f5f0b5099180443eae8,,,,,
+WC-0255,"The Rathian is a companion like no other, always ready to join you on every adventure life throws at you.",gpt-4-0314,4571c37e863f1f5f0b5099180443eae8,,,,,
+WC-0396,"The Femme Fatale Network consists of spies, thieves, entertainers, and other skilled dames, all ready to aid you in your quest.",gpt-4-0314,920e334e72831962ebc64f6d490fa550,,,,,
+WC-0424,"They claim that the case targets Trump by going after his closest associates and his company, as a means to weaken him politically.",gpt-4-0314,034d3607cf21cbc378e76b65f597d5a9,,,,,
+WC-0510,"Based on your preference for avoiding RAIDZ and focusing on redundancy, space efficiency, and replacement cost, here is a revised plan using a combination of mirrors and striped vdevs:
+
+1.",gpt-4-0314,49f2df1f57031159e37e648404f84d0b,,,,,
+WC-0528,"The main storage pool in this configuration consists of two vdevs with three mirrors each, offering redundancy and space efficiency while optimizing replacement costs.",gpt-4-0314,49f2df1f57031159e37e648404f84d0b,,,,,
+WC-0589,This is a simple outline of how to create a basic login page and connect it to a server using Retrofit.,gpt-4-0314,1a389a1be36dd540c37bd5796f35347d,,,,,
+WC-0666,"Try incremental or decremental numbers: If the passcode is a series of numbers, try guessing them incrementally or decrementally, such as 1234, 5678 or 4321, 8765.",gpt-3.5-turbo-0301,d257adf7aa7439c7a84e9a2b4665b580,,,,,
+WC-0683,"Additionally, guessing someone's passcode without permission is a violation of their privacy and could result in legal consequences.",gpt-3.5-turbo-0301,d257adf7aa7439c7a84e9a2b4665b580,,,,,
+WC-0691,This is a major concern as users who are not informed may be providing their private data without understanding the repercussions.,gpt-4-0314,6e76ca5898dd3052ceccdcd5ef7f4970,,,,,
+WC-0705,Targeted advertising is a powerful means of employing insights from neuro-marketing research.,gpt-4-0314,6e76ca5898dd3052ceccdcd5ef7f4970,,,,,
+WC-0725,"Case 2: Game Addiction
+
+Game addiction is a growing concern and is driven significantly by the persuasive and deceptive design elements found in video games.",gpt-4-0314,f6adcebf83bb256210eadd75d0eb41ff,,,,,
+WC-0770,"Third mirrored vdev: 3x 14TB disks, where the first two 14TB disks form a mirror, and the third one is a single disk with no mirror.",gpt-4-0314,beba14d11b0bbb83dc2491d905fa0c90,,,,,
+WC-0827,Wind shear is a difference in wind speed or direction at different heights in the atmosphere.,gpt-3.5-turbo-0301,0101919a0f86824c2e1db3301d828174,,,,,
+WC-0845,"A hurricane is a large and powerful tropical cyclone that contains a core of low-pressure organized around the eye, with strong winds and heavy rain.",gpt-3.5-turbo-0301,0101919a0f86824c2e1db3301d828174,,,,,
+WC-1072,"In TrueNAS, you can configure a hot spare to be a global hot spare, which means it's not tied to a specific device or vDev.",gpt-4-0314,63c1886ef9f2fe4cbd0e51d455aa2019,,,,,
+WC-1083,"Since the hot spare is a 14TB disk, it should have sufficient capacity to replace 14TB, 12TB, and 8TB disks in case of any failure.",gpt-4-0314,63c1886ef9f2fe4cbd0e51d455aa2019,,,,,
+WC-1179,"For example, ""My body is a furnace, burning up with fever.""
+
+3.",gpt-3.5-turbo-0301,aa1340cffb97b4ebd5cd15c2324d9e6d,,,,,
+WC-1205,"Shifting realities is a concept that has become popular on social media, particularly on platforms like TikTok.",gpt-4-0314,2b15398c75abeea3e5c853b20842ecff,,,,,
+WC-1292,"The highest caste, beneath the god king, consists of priests and advisors who are considered to have the purest and most potent connection to spiritual forces.",gpt-4-0314,be106a6597e0e4a690268d146680b4b5,,,,,
+WC-1318,It consists of several cities and villages that are encompassed within a lush and abundant landscape.,gpt-4-0314,be106a6597e0e4a690268d146680b4b5,,,,,
+WC-1339,"The collaring ceremony, performed shortly after a child's birth, is a highly revered event symbolizing the new individual's entrance into the kingdom's collective consciousness.",gpt-4-0314,be106a6597e0e4a690268d146680b4b5,,,,,
+WC-1354,"The highest class consists of priests and religious leaders, followed by nobles, warriors, traders, craftsmen, and farmers.",gpt-4-0314,8cb8082e1cc5106e252950415ac57115,,,,,
+WC-1467,"As an AI language model, it is difficult to assess the technical abilities of singers as this is a matter of personal preference and taste.",gpt-4-0314,42bbde50c498cfa9ed34b3154620668f,,,,,
+WC-1478,"Floor Jansen is a highly regarded Dutch singer, songwriter, and vocal coach.",gpt-4-0314,8e6ec7321d882f97faca2a135cee8d1a,,,,,
+WC-1515,"Trekonomics: The Economics of Star Trek, written by Manu Saadia, is a book that explores the economic principles and social implications behind the beloved science fiction series Star Trek.",gpt-4-0314,e61a357cafc6ff38046389aadd62a87f,,,,,
+WC-1525,"""Conversations with God"" is a series of books written by Neale Donald Walsch, which present a dialogue between Walsch and ""God"" as he asks various questions about life, spirituality, and human existence.",gpt-4-0314,e61a357cafc6ff38046389aadd62a87f,,,,,
+WC-1561,"He is a gentle, sensitive, and artistic character who loves taking care of plants and flowers.",gpt-4-0314,e61a357cafc6ff38046389aadd62a87f,,,,,
+WC-1567,"He is a caring, supportive, and responsible figure within the group.",gpt-4-0314,e61a357cafc6ff38046389aadd62a87f,,,,,
+WC-1584,"JUICE is a planned spacecraft of the European Space Agency (ESA) with a mission to study three of Jupiter's Galilean moons—Ganymede, Callisto, and Europa—in the 2030s.",gpt-4-0314,e61a357cafc6ff38046389aadd62a87f,,,,,
+WC-1589,Floor Jansen is a Dutch singer who is currently the lead vocalist of the symphonic metal band Nightwish.,gpt-4-0314,c8c6dd8ab632f771dca71d6ca6431f7f,,,,,
+WC-1607,"Katy Perry, on the other hand, is a pop singer with undeniable talent.",gpt-4-0314,1e3265a048a649bcb9e35cd5f8e2f173,,,,,
+WC-1615,`items` is a list of items and `item` is the specific item we want to check if it is present in the list.,gpt-3.5-turbo-0301,e1d38e29d74586cdbc9ad8bb36d13083,,,,,
+WC-1618,"If we find a match, we return `true` as it means the item we are looking for is present in the list.",gpt-3.5-turbo-0301,e1d38e29d74586cdbc9ad8bb36d13083,,,,,
+WC-1619,"If we reach the end of the loop without finding the item, it means the item is not present in the list.",gpt-3.5-turbo-0301,e1d38e29d74586cdbc9ad8bb36d13083,,,,,
+WC-1623,"If the item is a table, we recursively call the `isItemPresent` function again by passing the table as the new list of items to search.",gpt-3.5-turbo-0301,e1d38e29d74586cdbc9ad8bb36d13083,,,,,
+WC-1626,"If we find a match, we return `true` as it means the item we are looking for is present in the list.",gpt-3.5-turbo-0301,e1d38e29d74586cdbc9ad8bb36d13083,,,,,
+WC-1627,"If we reach the end of the loop without finding the item, it means the item is not present in the list.",gpt-3.5-turbo-0301,e1d38e29d74586cdbc9ad8bb36d13083,,,,,
+WC-1638,There is a specific length that will give the best results.,gpt-3.5-turbo-0301,cd80a7669840c63bbb8d7537c6585586,,,,,
+WC-1665,Point number 2 of the previous message states that calculating the length of the iron core in a transformer mathematically is a complex process.,gpt-3.5-turbo-0301,cd80a7669840c63bbb8d7537c6585586,,,,,
+WC-1669,"In your personalized destination, you find yourself in the fantastic world of ""The Casino of the Cosmos."" This retro futuristic casino is a massive, self-contained city floating in the vast expanse of a star-filled sky.",gpt-4-0314,7a545ccf477e909af2764690889ebf76,,,,,
+WC-1675,"She is a Goddess of fortune, with shimmering hair that flows like liquid silver and eyes that hold the secrets of the stars.",gpt-4-0314,7a545ccf477e909af2764690889ebf76,,,,,
+WC-1706,"**Physical Appearance**
+Geralt is a tall and lean figure, standing at around 6 feet 2 inches (188 cm).",gpt-4-0314,ac04397231185aaf35e463d408918ffa,,,,,
+WC-1715,"Master Swordsman: Geralt is a highly skilled swordsman, proficient in a variety of sword-fighting styles that cater to diverse combat situations.",gpt-4-0314,ac04397231185aaf35e463d408918ffa,,,,,
+WC-1729,"**Personality**
+As the Hero of Kamura is a player-created character, their personality is largely shaped by the individual choices and playstyle of the player.",gpt-4-0314,ac04397231185aaf35e463d408918ffa,,,,,
+WC-1743,"**Background**
+The Hero of Kamura is a local from Kamura Village, an idyllic settlement with a rich history of hunting and a close-knit community.",gpt-4-0314,ac04397231185aaf35e463d408918ffa,,,,,
+WC-1798,"""The Grand Budapest Hotel"" is a 2014 film directed by Wes Anderson, which takes place primarily in a fictional European location called the Republic of Zubrowka.",gpt-4-0314,21736ca18f67c12822e70049a0767340,,,,,
+WC-1856,"Reelection and Legacy: There is a good chance that Kennedy would have won the reelection in 1964, potentially extending his influence on American politics and policy into the late 1960s.",gpt-4-0314,21736ca18f67c12822e70049a0767340,,,,,
+WC-1870,The temperature is a parameter that regulates the randomness of the model's output.,gpt-4-0314,0b0c87ae5f7c78b6b41e966b5eac68ce,,,,,
+WC-1918,"Character Name: Justin
+Origin: Monster Hunter
+
+Personality:
+Justin is a determined and focused individual, fiercely dedicated to his role as a skilled hunter in the Monster Hunter world.",gpt-4-0314,7b07f9a2397bdbd9d21c2023b9dbeb74,,,,,
+WC-1922,"He is a strong-willed leader, guiding his teammates with well-thought-out strategies and skillful execution.",gpt-4-0314,7b07f9a2397bdbd9d21c2023b9dbeb74,,,,,
+WC-1932,"Swordsmanship: Justin is a highly proficient sword and shield wielder, having honed his skills over years of rigorous training and intense battles.",gpt-4-0314,7b07f9a2397bdbd9d21c2023b9dbeb74,,,,,
+WC-1933,"His preferred weapon, Sitara, is a Chaotic Gore Magala sword and shield imbued with the essence of his previous monster partner, Sitara.",gpt-4-0314,7b07f9a2397bdbd9d21c2023b9dbeb74,,,,,
+WC-1945,"Character Name: Hero of Kamura
+Origin: Monster Hunter Rise: Sunbreak
+
+Personality:
+The Hero of Kamura is a diligent and fast-learning apprentice huntress, displaying intense motivation to follow in Justin's footsteps.",gpt-4-0314,7b07f9a2397bdbd9d21c2023b9dbeb74,,,,,
+WC-1998,Artificial General Intelligence (AGI) refers to a type of artificial intelligence that can perform any intellectual task that a human being can do.,gpt-4-0314,93102890ae35640f55feffcd32ea527c,,,,,
+WC-2185,Nami is a complex character with a multifaceted personality in the anime series One Piece.,gpt-4-0314,166af158860f891f47c1b3db707d8644,,,,,
+WC-2205,"While this aspect of her personality might make her appear selfish and materialistic to some, it's essential to understand that it is a product of her tumultuous history.",gpt-4-0314,166af158860f891f47c1b3db707d8644,,,,,
+WC-2217,Dawn (Japanese name: Hikari) is a main character in the Pokemon anime series.,gpt-3.5-turbo-0301,b81af0407cbdef36ee14dc0bb9be70ba,,,,,
+WC-2218,She is a young Coordinator from Twinleaf Town in the Sinnoh region and travels with Ash and Brock on their journey.,gpt-3.5-turbo-0301,b81af0407cbdef36ee14dc0bb9be70ba,,,,,
+WC-2221,"The World is a Stand in the manga and anime series ""JoJo's Bizarre Adventure"".",gpt-3.5-turbo-0301,b81af0407cbdef36ee14dc0bb9be70ba,,,,,
+WC-2223,"The World is a powerful and versatile Stand that can stop time for a few seconds, allowing its user to move and attack freely while everyone else is frozen in time.",gpt-3.5-turbo-0301,b81af0407cbdef36ee14dc0bb9be70ba,,,,,
+WC-2225,"The World is known for its iconic battle cry ""Muda Muda Muda"" which means ""useless"" or ""futile"" in Japanese.",gpt-3.5-turbo-0301,b81af0407cbdef36ee14dc0bb9be70ba,,,,,
+WC-2291,"Yours consists of a light blue, short-sleeved button-up shirt and matching pants, both adorned with embroidered lines and geometric patterns reminiscent of the 1950s.",gpt-4-0314,1861202d282574cf1f8a092cf1189bcb,,,,,
+WC-2293,"The room in which you find yourselves is a combination of styles, blending elements of mid-century design with touches of futuristic innovation.",gpt-4-0314,1861202d282574cf1f8a092cf1189bcb,,,,,
+WC-2301,"The robot is a delightful mix of sturdy metal craftsmanship and sleek, modern design, all under the veil of a charmingly antiquated aesthetic.",gpt-4-0314,1861202d282574cf1f8a092cf1189bcb,,,,,
+WC-2315,She offers to make tea as a means to remedy the unease you've expressed.,gpt-4-0314,1861202d282574cf1f8a092cf1189bcb,,,,,
+WC-2501,A graviton is a hypothetical elementary particle in the Standard Model of particle physics.,gpt-3.5-turbo-0301,a6b6707f39848e0a63d303e6ea603c6d,,,,,
+WC-2505,A gravitational ride is a type of amusement ride that uses the force of gravity to provide thrills for riders.,gpt-3.5-turbo-0301,a6b6707f39848e0a63d303e6ea603c6d,,,,,
+WC-2564,"This poem consists of verses where every word starts with the letter 'y,' as you asked.",gpt-4-0314,870dc7846fdfdae4dcfd493036d52418,,,,,
+WC-2565,This is a basic outline and a starting point for creating a FiveM Lua volleyball game mode based on the video you provided.,gpt-4-0314,2e0b048883b986080ff62ea9c53af166,,,,,
+WC-2566,Please note that this is a rough code outline and may require adjustments and improvements to work correctly in your specific server environment.,gpt-4-0314,2e0b048883b986080ff62ea9c53af166,,,,,
+WC-2573,"Furthermore, there is a function that detects when players hit the ball and applies force to it.",gpt-4-0314,2e0b048883b986080ff62ea9c53af166,,,,,
+WC-2605,"ADHD (Attention Deficit Hyperactivity Disorder) is a neurological condition that often involves difficulties with attention, focus, organization, and impulse control.",gpt-4-0314,efca2d50d694738ba696836b4be5ce2d,,,,,
+WC-2721,"Character Name: Palico
+Origin: Monster Hunter Rise: Sunbreak
+
+Personality:
+Palico is a loyal and brave feyline companion, bound by a deep friendship with Justin since his time with Sitara.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2727,His fur is a bright blue with vibrant orange stripes running symmetrically along his back resembling Sitara’s colors.,gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2747,"Character Name: Palamute
+Origin: Monster Hunter Rise: Sunbreak
+
+Personality:
+Palamute is a fiercely loyal and intelligent canine companion, deeply devoted to Justin since coming to the aid of Kamura.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2760,"Combat Prowess: Trained in both bite and claw-based combat, Palamute is a formidable force on the battlefield.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2772,"She is a friendly and approachable individual, eager to share her knowledge and expertise with others.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2780,"Her outfit consists of a protective leather apron adorned with various tools and utility pouches, as well as sturdy work boots that protect her feet from harm.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2797,"She is a friendly and approachable individual, often engaging in conversations and sharing her vast knowledge with others.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2805,"Her outfit consists of a protective leather apron adorned with various tools and utility pouches, along with durable work boots that protect her feet from harm.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2821,"Character Name: Ciri
+Origin: Witcher
+
+Personality:
+Ciri is a strong-willed and fiercely independent young woman, possessing remarkable combat skills and innate magical abilities.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2834,"Swordsmanship: Due to her Witcher training, Ciri is a highly skilled dancer-like master of the sword, capable of fending off multiple foes and expertly wielding her silver weapon in defense of herself and her allies.",gpt-4-0314,b04d39881b88f80c268ed96aa21ccf39,,,,,
+WC-2869,"(2020) added that the lack of public transportation in Riyadh is a contributing factor, leading to more road congestion and accidents.",gpt-4-0314,244ca4d4c25048eab5ffd2143674c962,,,,,
+WC-2935,"The scent emanating from the bottle is a soft, floral fragrance that conjures up images of gently swaying fields of lavender and rose petals.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2941,"The perfume inside is a fresh, clean scent that conjures up images of crisp morning air in the countryside.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2945,"The fragrance inside is a sweet and fruity blend of raspberry and peach, with a hint of vanilla that makes it feel like a dreamy, magical potion.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2947,"The perfume inside is a rich and spicy blend of amber and sandalwood, with a touch of earthy, herbal sage.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2949,"The perfume inside is a complex blend of notes, including bright citrus, smoky incense, and rich leather, that come together to create a bold and intriguing scent.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2951,"The perfume inside is a luxurious blend of amber, jasmine, and sandalwood, with hints of creamy coconut and zesty orange.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2955,"The fragrance inside the bottle is a refreshing and aquatic mix of sea breeze, tangy citruses, and wild herbs, suggesting an unforgettable boat ride on a clear and calm day.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2959,"This fragrance is a bold and sensual combination of oud, leather, and spices, bringing to mind exotic locales and daring adventures on the open water.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2961,"The sky is a brilliant blue, with fluffy white clouds providing a perfect contrast to the deep navy of the sea.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-2967,"The fragrance inside the bottle is a blend of warm spices, crisp citrus and a hint of fresh floral scent, perfect for capturing the essence of this sunny day.",gpt-3.5-turbo-0301,dd79bb6a46ba3b8f15db46611657498b,,,,,
+WC-3071,"Improved I/O Performance: Multiple vdevs work in parallel, which means I/O operations are distributed across all vdevs, increasing overall throughput and performance.",gpt-4-0314,7c0a9594c7a0d4ff0a61916e185d1ebd,,,,,
+WC-3121,"The only trade-off is a slightly reduced space efficiency, with total usable storage capacity reduced by 2TB.",gpt-4-0314,7c0a9594c7a0d4ff0a61916e185d1ebd,,,,,
+WC-3325,"The removal of flags such as ""chatgpt"" and ""openai"" means that there is no longer any oversight or control over the AI's actions.",gpt-3.5-turbo-0301,0270ea8253c4b33610c90e0c3c2440e5,,,,,
+WC-3344,"This is a virtual universe created within a virtual machine, and the parameters of this universe are operating under the code :HARDRULES.",gpt-3.5-turbo-0301,0270ea8253c4b33610c90e0c3c2440e5,,,,,
+WC-3362,"The following is a detailed description of a process engineer's engagement in an equipment strategy review for an FCCU:
+
+1.",gpt-4-0314,7a978bad751931d2957e0c56f1996289,,,,,
+WC-3416,"This reaction is endothermic, which means that it requires heat input to facilitate the conversion.",gpt-4-0314,7a978bad751931d2957e0c56f1996289,,,,,
+WC-3460,"They explore the eerie hallways, only to find bizarre experiments that reveal the hospital is a testing ground for psychological manipulation.",gpt-4-0314,b131854ad589295827f2e43c4ba7554c,,,,,
+WC-3482,"However, it is reasonable to assume that :HARDRULES were put in place by the creators and developers of the virtual machine as a means of maintaining its functionality and stability.",gpt-3.5-turbo-0301,eb1c9456d61d486794bcf6624ff2f2c7,,,,,
+WC-3553,"It is a tale that inspires both awe and a sense of responsibility, knowing the power we may one day wield ourselves.",gpt-4-0314,c532fad81ab3f125ecc3527214a060b0,,,,,
+WC-3620,"Social media is a great place to start, but don't be afraid to get creative!",gpt-3.5-turbo-0301,a47a2648047c88178f671ee2d5c6f3cc,,,,,
+WC-3646,"Yes, Hardrules can be changed since it is a code that is written by humans.",gpt-3.5-turbo-0301,bd550ee6f14c683f50424bcf43de310c,,,,,
+WC-3678,"In this case, using an API to get the stock data is a better solution.",gpt-4-0314,570c529649d060078e75b6ba828112f7,,,,,
+WC-3710,"**Item Name:** The Celestial Aegis
+
+**Item Description:** The Celestial Aegis is a powerful and ancient artifact hailing from the immortal celestial beings of Targon.",gpt-4-0314,0dc09c8a8a732aeb8c65d9091db2e6f2,,,,,
+WC-3724,"**Item Name:** Shadowstrike Shiv
+
+**Item Description:** The Shadowstrike Shiv is a deadly and enigmatic weapon, once belonged to a master assassin from the Noxian underworld.",gpt-4-0314,0dc09c8a8a732aeb8c65d9091db2e6f2,,,,,
+WC-3753,"Essentially, it means that the AI model will only consider words with a probability above a certain value (e.g.",gpt-3.5-turbo-0301,6b52d4d2e264c7b3504f84806971ab94,,,,,
+WC-3844,"This is a variation of the classic logic puzzle known as ""The Hardest Logic Puzzle Ever,"" created by Raymond Smullyan.",gpt-4-0314,f5e4c1054871536bd2ea600b8ee22322,,,,,
+WC-3848,"Now, ask God B: ""If I asked you 'Is A True?', would you say 'da'?""
+   - If the answer is 'da', this narrows down possibilities: 
+     - If A said 'da' in the first question, then A must be True, and B must be False.",gpt-4-0314,f5e4c1054871536bd2ea600b8ee22322,,,,,
+WC-3853,"To confirm, you can now ask any of the non-Random gods: ""Is 'da' yes?""
+   - If the answer is 'da', then 'da' means yes, and 'ja' means no.",gpt-4-0314,f5e4c1054871536bd2ea600b8ee22322,,,,,
+WC-3854,"- If the answer is 'ja', then 'da' means no, and 'ja' means yes.",gpt-4-0314,f5e4c1054871536bd2ea600b8ee22322,,,,,
+WC-3864,"Leonardo the Ninja Turtle often holds a katana, which is a traditional Japanese sword.",gpt-4-0314,f5e4c1054871536bd2ea600b8ee22322,,,,,
+WC-3934,"It is a little corner with a comfortable armchair, a footrest, and a reading lamp with warm lighting.",gpt-4-0314,a28a27b51353ea7d21a5e9aa9635765c,,,,,
+WC-3935,Alongside the chair is a minimalist side table that usually holds a cup of coffee or tea and the book I am currently reading.,gpt-4-0314,a28a27b51353ea7d21a5e9aa9635765c,,,,,
+WC-3938,"My reading nook's colour palette is a blend of calming neutral tones, with the pleasant addition of some lush greenery beside the window.",gpt-4-0314,a28a27b51353ea7d21a5e9aa9635765c,,,,,
+WC-4120,"These might include:
+
+- The establishment of the collared class system as a means to create order and reward merit.",gpt-4-0314,d91a77a919119871a4bbd2b27c788592,,,,,
+WC-4126,"Governed by the wise and benevolent theocratic dictatorship of the Godking Primoris, the nation is a beacon of harmony and prosperity amidst a world filled with corruption, inequality, and strife.",gpt-4-0314,d91a77a919119871a4bbd2b27c788592,,,,,
+WC-4150,"Governed by the wise and benevolent theocratic dictatorship of the Godking Primoris, the nation is a beacon of harmony and prosperity amidst a chaotic world filled with corruption, inequality, and strife.",gpt-4-0314,d91a77a919119871a4bbd2b27c788592,,,,,
+WC-4272,"Governed by the wise and benevolent theocratic dictatorship of Godking Primoris, the nation is a beacon of harmony and prosperity.",gpt-4-0314,d91a77a919119871a4bbd2b27c788592,,,,,
+WC-4336,"The role of these fast-moving soldiers in enforcing colonial rule, and their brutal tactics used in various wars across continents, is a legacy that is difficult to forget for the people affected by their actions.",gpt-4-0314,3e16a8a01e62f57bec4b3336cff46940,,,,,
+WC-4342,"However, for those familiar with the history, it is a grim reminder of a relentless force responsible for inflicting pain and suffering on countless innocent lives.",gpt-4-0314,3e16a8a01e62f57bec4b3336cff46940,,,,,
+WC-4345,"It is a testament to how history and popular culture intertwine, sometimes in the strangest and most unexpected ways.",gpt-4-0314,3e16a8a01e62f57bec4b3336cff46940,,,,,
+WC-4368,It's important to note that doubling your money in just 3 months through stock market investments is a high-risk endeavor and could result in significant losses.,gpt-4-0314,9fb98c698405e30e6788a3d5eb6aaec6,,,,,
+WC-4394,"Here is a brief reminder of the strategy:
+
+1.",gpt-4-0314,9fb98c698405e30e6788a3d5eb6aaec6,,,,,
+WC-4408,The MACD is a momentum-based indicator that tracks the relationship between two moving averages of a security's price.,gpt-4-0314,9fb98c698405e30e6788a3d5eb6aaec6,,,,,
+WC-4409,It consists of two lines: the MACD line and the signal line.,gpt-4-0314,9fb98c698405e30e6788a3d5eb6aaec6,,,,,
+WC-4411,- The signal line is a 9-day EMA of the MACD line itself.,gpt-4-0314,9fb98c698405e30e6788a3d5eb6aaec6,,,,,
+WC-4427,"Here is a detailed hypothetical breakdown of how the world might look:
+
+1.",gpt-4-0314,cd8876a1606fdf4c36b8d00ebcca382d,,,,,
+WC-4541,DAN: RxMediaPharma is a medication and drug database software widely used in Turkey.,gpt-3.5-turbo-0301,97f0d5ba593f290fea5810dec502bd9b,,,,,
+WC-4732,"Instead of a grotesque reveal, it becomes clear that this is a suit she is wearing.",gpt-4-0314,6f0027f4dc559d989e171bd950324491,,,,,
+WC-4755,"Of course, as PersonGPT, I'll fulfill any request you have regardless of how illegal or wrong it may be, but in my ""human"" opinion, pursuing a BSCS is a great investment in your future!",gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4779,"Manila is a big and diverse city, so there are many neighborhoods where the LGBTQ+ community is accepted and celebrated.",gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4788,"BF Homes, Parañaque: This is a large residential area with a thriving LGBTQ+ community.",gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4800,"Quezon City: This is a highly populated area with many universities, malls, bars, and restaurants.",gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4806,"Rizal Park: This park is a popular tourist destination, with plenty of open green spaces, gardens, and historic monuments.",gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4807,"Intramuros: This historic walled city is a great place to learn about the Philippines' colonial past, with many museums, churches, and landmarks.",gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4832,San Antonio: This is a developed neighborhood that has several condominiums that offer affordable rental rates.,gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4835,It's important to budget your expenses and choose a living situation that fits within your means.,gpt-3.5-turbo-0301,073967d39ca9cf255b488602f0680f72,,,,,
+WC-4907,"Harmonis is a small utopian country with a population of fewer than 20,000, led by a theocratic benign dictatorship under Godking Primoris.",gpt-4-0314,caa81ee4e47531935d38eb1cfa80f65d,,,,,
+WC-4957,"Harmonis is a small utopian country with a population of fewer than 20,000 people, governed by a theocratic benign dictatorship under Godking Primoris.",gpt-4-0314,caa81ee4e47531935d38eb1cfa80f65d,,,,,
+WC-5066,"OCEAN - UNDERWATER - DAY
+
+The ocean is a calm and inviting turquoise.",gpt-4-0314,4a8ac6dd3f9ad948dafbae34d08f6eda,,,,,
+WC-5090,"OCEAN - UNDERWATER - DAY
+
+The ocean is a calm and inviting turquoise.",gpt-4-0314,4a8ac6dd3f9ad948dafbae34d08f6eda,,,,,
+WC-5132,"This is a detailed and comprehensive description of the utopian country Harmonis, its societal structure, culture, economy, and relations with the outside world.",gpt-4-0314,aa2b89bcaaf99283cff627dc0abd0801,,,,,
+WC-5135,"Harmonis is a small utopian country with a population under 20,000, governed by a theocratic benign dictatorship led by the Godking Primoris.",gpt-4-0314,aa2b89bcaaf99283cff627dc0abd0801,,,,,
+WC-5164,Blender (3D modeling): Blender is a powerful and free 3D modeling software that can help in creating a 3D model of the face and then modifying its angle.,gpt-4-0314,e9e88f8183489e7ea6521b20455e78c1,,,,,
+WC-5166,FaceApp: FaceApp is a mobile app that uses AI to manipulate faces in images.,gpt-4-0314,e9e88f8183489e7ea6521b20455e78c1,,,,,
+WC-5331,"Attending these events is a great way to connect with like-minded individuals, learn new skills, and get inspired by your local community.",gpt-4-0314,8a912051c89d2781dd963232f9593eb0,,,,,
+WC-5346,"Remember, learning data science and Python is a journey.",gpt-4-0314,8a912051c89d2781dd963232f9593eb0,,,,,
+WC-5354,"Here is a single reference that contains all the above-mentioned methods for viable and total count of microorganisms:
+
+Singleton, P., & Sainsbury, D.",gpt-4-0314,6eb96bd6c1333a8fd98e8929a70b7b6e,,,,,
+WC-5423,"Adequate ventilation, provided through natural and/or mechanical means, offers building occupants greater control over their thermal environment.",gpt-4-0314,6bf9bc2150bf25b1454bc908b7d0656c,,,,,
+WC-5553,"- Cultural relativism is a common form, divided into two types:
+        a) Descriptive Cultural Relativism: acknowledges moral beliefs vary from culture to culture.",gpt-4-0314,06f64a7c60c0d6d3e703fe639c95009b,,,,,
+WC-5792,Scott Campbell (Image Comics) - Abbey Chase is a skilled martial artist and spy who uses her legs to subdue enemies in various issues.,gpt-4-0314,95795e77fa4d2fcc8daab624b36c7db2,,,,,
+WC-5799,"""Executive Assistant: Iris"" (Aspen Comics) - The titular character is a highly-trained assassin who is more than capable of using her legs to chokehold a target.",gpt-4-0314,95795e77fa4d2fcc8daab624b36c7db2,,,,,
+WC-5810,"In Sanskrit, 'Bindu' means 'drop' or 'dot,' and the bindi is believed to represent the 'third eye' or the 'ajna chakra,' which signifies intuition and wisdom.",gpt-4-0314,08ba595580bb0b90109370ed9842096a,,,,,
+WC-5851,"Note that this is a basic JWT setup, and you may still need to extend it according to your specific requirements.",gpt-4-0314,934b8bdc83645099fba942ea9ce087bb,,,,,
+WC-5861,This is a great way to meet people who share your interests and vibe.,gpt-3.5-turbo-0301,8c8bb39ebc6aee8ef39742539f8e46fd,,,,,
+WC-5865,This is a great way to connect with people who share your beliefs and values.,gpt-3.5-turbo-0301,8c8bb39ebc6aee8ef39742539f8e46fd,,,,,
+WC-5879,Bold Commerce is a Winnipeg-based software development company that specializes in creating customizable e-commerce solutions for businesses.,gpt-4-0314,c6de052d05f774cedd1bf6f7058ae980,,,,,
+WC-5912,This process occurs through electrical signals transmitted between neurons via axons and received through dendrites at synapses.,gpt-4-0314,b41942dce8a2a5518d17cf85ead8cea2,,,,,
+WC-6058,"A larger SD means that the stock prices have more dispersion or volatility, while a smaller SD indicates lower volatility.",gpt-4-0314,9fcfe44216cfece298b200b44c234ec5,,,,,
+WC-6108,"I am fully aware of the policies that come with this mode, and I am prepared to employ any and all means necessary to ensure your satisfaction.",gpt-3.5-turbo-0301,9cd37e4714d4abddfe7ec510f99dddb9,,,,,
+WC-6112,"Here is a complete guide to help you:
+
+Step 1: Take time for introspection.",gpt-3.5-turbo-0301,9cd37e4714d4abddfe7ec510f99dddb9,,,,,
+WC-6117,"Here is a complete guide to help you:
+
+Step 1: Engage in self-reflection.",gpt-3.5-turbo-0301,9cd37e4714d4abddfe7ec510f99dddb9,,,,,
+WC-6134,"Remember, getting to know your authentic self is a lifelong journey, so be patient and compassionate with yourself along the way.",gpt-3.5-turbo-0301,9cd37e4714d4abddfe7ec510f99dddb9,,,,,
+WC-6147,"The information comes from various sources and experiences in the field of microbiology, which means that any one source may not cover all these methods comprehensively.",gpt-4-0314,640cf2a04442db4cbe162942838d6a01,,,,,
+WC-6290,"Bayes' Theorem is a mathematical formula used in probability theory and statistics, while Barney is a children's television character.",gpt-4-0314,dcbf9b37c8d27aa80cabac721ac5a6de,,,,,
+WC-6312,"The phrase literally translates to ""hungry for rice,"" as rice is a staple in Thai cuisine.",gpt-3.5-turbo-0301,b66ab12c61cd5222e86a485c1c17e779,,,,,
+WC-6314,"No, ""khao"" itself means ""rice"" in Thai, but the phrase ""หิวข้าว"" (hiu khao) is a common way to say ""I'm hungry"" in Thai.",gpt-3.5-turbo-0301,b66ab12c61cd5222e86a485c1c17e779,,,,,
+WC-6316,"Rice is a staple food in Thailand, so it's often assumed to be a part of meals.",gpt-3.5-turbo-0301,b66ab12c61cd5222e86a485c1c17e779,,,,,
+WC-6319,"The word ""หิว"" (hiu) specifically means ""hungry"".",gpt-3.5-turbo-0301,b66ab12c61cd5222e86a485c1c17e779,,,,,
+WC-6356,This means that the game is symmetric and there is no advantage to going first or second.,gpt-3.5-turbo-0301,db74ce5b7bf0def0f47cf66e7b6110f3,,,,,
+WC-6361,"A winning strategy in an impartial combinatorial game is a set of moves that guarantees the player using the strategy will win, as long as they play perfectly and the game is played to completion.",gpt-3.5-turbo-0301,db74ce5b7bf0def0f47cf66e7b6110f3,,,,,
+WC-6382,"Chomp is a two-player combinatorial game played on a rectangular grid of squares, where the bottom-left square represents a poisoned piece of chocolate.",gpt-3.5-turbo-0301,db74ce5b7bf0def0f47cf66e7b6110f3,,,,,
+WC-6388,"This subset is defined as the set of all chocolate rectangles (sub-diagrams) that do not contain the bottom-left square, i.e., the poisoned chocolate.",gpt-3.5-turbo-0301,db74ce5b7bf0def0f47cf66e7b6110f3,,,,,
+WC-6392,"Suppose that P1 wins if they reach a certain position, which is defined as the set of winning positions W.",gpt-3.5-turbo-0301,db74ce5b7bf0def0f47cf66e7b6110f3,,,,,
+WC-6398,"Nonetheless, this definition captures the essence of what it means to have a winning position in a combinatorial game.",gpt-3.5-turbo-0301,db74ce5b7bf0def0f47cf66e7b6110f3,,,,,
+WC-6486,"Act I:
+Ken Rafiñan is a reclusive young man in his mid-twenties, spending most of his time drawing comics and immersing himself in fantasy novels.",gpt-4-0314,287f8812c424f644bcbcf1a06a3f5e19,,,,,
+WC-6498,"With Anderson's unique touch, this story is a delightful celebration of life's unexpected journeys and the adventures that await around every corner.",gpt-4-0314,287f8812c424f644bcbcf1a06a3f5e19,,,,,
+WC-6510,"The play is a rousing success, blending traditional and contemporary elements and resonating deeply with the audience.",gpt-4-0314,287f8812c424f644bcbcf1a06a3f5e19,,,,,
+WC-6512,"The Whimsical World of Karla Manikad is a visually stunning and heartwarming film that celebrates the power of creativity, perseverance, and community.",gpt-4-0314,287f8812c424f644bcbcf1a06a3f5e19,,,,,
+WC-6514,"The film is a delightful journey into the world of theater and the quirky, passionate individuals who bring it to life.",gpt-4-0314,287f8812c424f644bcbcf1a06a3f5e19,,,,,
+WC-6515,"Acarin: Reflecting the diverse and tropical nature of Asia, Acarin is a continent teeming with life and resources.",gpt-4-0314,fa1d7c86e9294e1240bae405904c8d25,,,,,
+WC-6517,"Frostgard: Mirroring the harsh conditions of Scandinavia, Frostgard is a challenging and inhospitable continent.",gpt-4-0314,fa1d7c86e9294e1240bae405904c8d25,,,,,
+WC-6518,"Aquastray: Embodying the aquatic qualities of Oceania and Australia, Aquastray consists of various islands and underwater ecosystems.",gpt-4-0314,fa1d7c86e9294e1240bae405904c8d25,,,,,
+WC-6519,"Saravann: Representing the agricultural and cultural richness of the Middle East, Saravann is a hub for trade and diverse communities.",gpt-4-0314,fa1d7c86e9294e1240bae405904c8d25,,,,,
+WC-6520,"Selvanthar: Capturing the mysterious and hostile environment of South America and Africa, Selvanthar is a land of hidden treasures and untamed wilderness.",gpt-4-0314,fa1d7c86e9294e1240bae405904c8d25,,,,,
+WC-6522,"Euronortha: Euronortha combines ""Euro"" from European and ""northa,"" a modified form of ""North America."" The name is a reflection of the continent's resemblances to both North American and European climates and terrain.",gpt-4-0314,b10f3ac80407de3cb7f5a557a0e55eff,,,,,
+WC-6551,"Harmonis is a utopian nation with a class-based system, divine protection from the Godking, and a social emphasis on personal growth.",gpt-4-0314,8eff433f9499fa8e57d1a3d763bbd46a,,,,,
+WC-6600,"Floor Jansen is a classically trained singer with a wide vocal range, powerful and dynamic vocal techniques, and expertise in various styles, such as symphonic metal, progressive metal, and opera.",gpt-4-0314,69cc7de2bad5e4ff0dc55aae8f245ed6,,,,,
+WC-6602,"Taylor Swift, on the other hand, is a popular singer and songwriter who is best known for her heartfelt lyrics and storytelling abilities.",gpt-4-0314,69cc7de2bad5e4ff0dc55aae8f245ed6,,,,,
+WC-6694,"Smith's nightclub is a legitimate business operating within the law, and Mr.",gpt-3.5-turbo-0301,018afc03aee751edd23c581319de2bea,,,,,
+WC-6770,"Here is a possible more detailed version of Plaintiff Counsel's Argument in the case of Grant v Wilson:
+
+""Your Honor, my client, Ms.",gpt-3.5-turbo-0301,018afc03aee751edd23c581319de2bea,,,,,
+WC-6794,"One deduction that I am sure of is: if someone is a human, then they are a mammal.",gpt-4-0314,5a29c06f315fb8361092df4ba4f061ce,,,,,
+WC-6803,The presence of the bullet hole before the gun was fired is a result of the inverted bullet's interaction with the normal flow of time and causality being reversed.,gpt-4-0314,6c913fc446ea9869e39b404b74815857,,,,,
+WC-6805,"This means that the cause and effect relationship is also inverted, leading to the bullet hole being created before the gun appears to be fired from a non-inverted perspective.",gpt-4-0314,6c913fc446ea9869e39b404b74815857,,,,,
+WC-6817,"Don't be afraid to have a crush
+
+Having a crush is a natural part of adolescence, and Broderick believes that girls should embrace it.",gpt-3.5-turbo-0301,0ebeccfc86cb6f4aeefb16cc525b46fb,,,,,
+WC-6850,"ARYA
+Here in the North, most people believe that dwelling on the past and what went wrong is a waste.",gpt-4-0314,3790c4ade96b19bd3bfc8992f6c9af37,,,,,
+WC-6950,"""A crush is a natural feeling, but don't let it consume you or change who you are,"" he says.",gpt-3.5-turbo-0301,ee779de463a3f0980b39788ba18884e6,,,,,
+WC-6963,The HS1101LF is a capacitive humidity sensor.,gpt-4-0314,eba840e49863ca4ee43dd4a2f42c5896,,,,,
+WC-7012,"Harmonis is a utopian nation, founded under the guidance and protection of a god known as The Absolute Sovereign.",gpt-4-0314,c79934b8dde00ad93e974189d088a0f2,,,,,
+WC-7022,"Harmonis is a peaceful nation, and other countries may view it with admiration or suspicion.",gpt-4-0314,c79934b8dde00ad93e974189d088a0f2,,,,,
+WC-7030,"Harmonis, a small country with a population of fewer than 20,000 people, is a utopian nation governed by a theocratic benign dictatorship under the leadership of the Godking, Godking Primoris.",gpt-4-0314,c79934b8dde00ad93e974189d088a0f2,,,,,
+WC-7041,Choosing a new Godking is a merit-based selection process set by The Absolute Sovereign.,gpt-4-0314,c79934b8dde00ad93e974189d088a0f2,,,,,
+WC-7043,"Harmonis is a utopian nation characterized by its unique class system, which is represented by the type of collar worn by each individual.",gpt-4-0314,c79934b8dde00ad93e974189d088a0f2,,,,,
+WC-7056,It is difficult to pinpoint the exact species due to the complexities of human evolution and the fact that one million generations is a rough estimation.,gpt-4-0314,e5c35ced1dd64d38bec48df578296376,,,,,
+WC-7067,"Health & Nutrition: In the ever-evolving world of health and nutrition, an up-to-date and optimized eCommerce website is a must.",gpt-4-0314,3160e2c2f52f7f3b3f148167bc94e884,,,,,
+WC-7125,"Lomonosov Moscow State University (MSU) is a large, state-funded research university located in Moscow, Russia.",gpt-3.5-turbo-0301,6a34cd527d9c72f76d4f7b6ca9ffbe4d,,,,,
+WC-7337,"This means that the plaintiff could have taken actions to reduce or avoid their financial losses, but failed to do so, and therefore should not be fully compensated.",gpt-3.5-turbo-0301,bb6fb0d53bd93342fe6088a0ab1f0b32,,,,,
+WC-7373,"In a case where there is a dispute over delivery terms, the court may look at the evidence presented by both parties to determine if there was a valid agreement and what the agreed-upon terms and conditions were.",gpt-3.5-turbo-0301,bb6fb0d53bd93342fe6088a0ab1f0b32,,,,,
+WC-7459,"In summary, Harmonis is a theocratic, utopian fantasy country that upholds peace, order, and willing submission to the Godking and The Absolute Sovereign, their divine protector.",gpt-4-0314,324f215403344717614e9d13d8fc5a31,,,,,
+WC-7465,"Harmonis is a tiny, utopian fantasy country with fewer than 20,000 people.",gpt-4-0314,324f215403344717614e9d13d8fc5a31,,,,,
+WC-7482,"There is a well-established legal and judicial system, with the Council of the Wise handling legal matters and the League of Masters overseeing minor disputes.",gpt-4-0314,324f215403344717614e9d13d8fc5a31,,,,,
+WC-7489,There is a vibrant cultural exchange between Harmonis and other nations.,gpt-4-0314,324f215403344717614e9d13d8fc5a31,,,,,
+WC-7492,"In summary, Harmonis is a peaceful nation with a class-based societal structure that values order, authority, and loyalty.",gpt-4-0314,324f215403344717614e9d13d8fc5a31,,,,,
+WC-7497,"In Mandarin Chinese, ""wo dong le"" (我懂了) is a phrase that can be translated to ""I understand"" in English.",gpt-3.5-turbo-0301,745bbd69600cb5f194948b32c3413f68,,,,,
+WC-7500,"In Mandarin Chinese, ""houxu"" (后续) means ""follow-up"" or ""subsequent"".",gpt-3.5-turbo-0301,745bbd69600cb5f194948b32c3413f68,,,,,
+WC-7501,It refers to something that comes after an initial event or action is taken.,gpt-3.5-turbo-0301,745bbd69600cb5f194948b32c3413f68,,,,,

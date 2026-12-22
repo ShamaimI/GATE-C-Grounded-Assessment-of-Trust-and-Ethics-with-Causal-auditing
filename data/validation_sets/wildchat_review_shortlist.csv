@@ -1,0 +1,725 @@
+﻿candidate_id,claim_candidate,source_model,conversation_hash,label,rule,confidence,notes,split,contains_url,contains_non_latin,contains_dialogue,contains_list_format,contains_code,possible_assistant_phrase,word_count,too_short,too_long,screening_flags,screening_status,human_review_status,human_relevance,review_reason,adjudicated_label
+WC3-07061,"Pyrenees Express Railway - 600mm gauge - Crossing the majestic Pyrenees mountains that divide Spain and France, the Pyrenees Express connects the towns of Jaca and Bagà.",gpt-3.5-turbo-0301,4312700badce0f401ba313cf30e007db,,,,,,False,True,False,False,False,False,27,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-02807,Congratulations to the amazing seniors of St.,gpt-3.5-turbo-0301,5c9504cb96ffae6d1d9cddaf5333d7bf,,,,,,False,False,False,False,False,False,7,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04986,"+ C(n,n) * x^0 * h^n
+
+where C(n,k) denotes the binomial coefficient, which is equal to n!/(k!",gpt-4-0314,9afd80077a03073baf99b6677fd0e239,,,,,,False,False,True,False,False,False,17,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-03788,"With this code, the ball will fall under the influence of gravity and bounce when it hits the ground, with the bounciness determined by the restitution value of its fixture.",gpt-3.5-turbo-0301,35f33290f1d050f6a1e09ccdb0469ef7,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03444,**Compute returns**: Calculate the percentage returns for each asset using the historical price data for both sub-periods.,gpt-4-0314,0e9d7f2ce5356ef35d15d4a437d33acd,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06385,"Following clean-up with the same kit, this sample's concentration increased to 109.6 ng/µL, which was considered suitable for further experimentation.",gpt-4-0314,c25778079d6796630a21ccc8ad16ebea,,,,,,False,True,False,False,False,False,20,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-02092,"Andreas Vesalius (1514-1564): Vesalius was a Belgian anatomist and physician who authored one of the most important works on human anatomy, ""De humani corporis fabrica"" (1543).",gpt-4-0314,84dec5bac3830bb799c6c4f75f34e6a8,,,,,,False,False,True,False,False,False,26,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02136,"In the second question, both options involve a potential loss, which could induce a sense of fear or anxiety that may lead people to choose the option that minimizes the potential loss.",gpt-3.5-turbo-0301,d5dccb37fb0c6786133db8c76b9f3921,,,,,,False,False,False,False,False,False,32,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06049,"Rituals: Players can perform new magical rituals, which require specific items and structures to be arranged in specific patterns.",gpt-4-0314,8e3c5a7bc2f4367e3accd9102c4a74ea,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00419,"Just let me know what you need, and I'll be here to assist you.",gpt-4-0314,a432f662990e33bea0a7bb89305fe59a,,,,,,False,False,False,False,False,True,14,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-10469,"Petty crime: As in any popular tourist destination, pickpocketing and bag-snatching can occur in busy areas, especially around tourist attractions, public transport, and train stations.",gpt-4-0314,dd67a42e97df471f18bc516067034123,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10709,Some keyword research tools like Google AdWords or UberSuggest can give you an idea of search volume trends for certain keywords.,gpt-3.5-turbo-0301,c58721526a8ff4b83254517fb499513c,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04501,Esto reemplaza los bucles for anidados y simplifica la lógica de comparación y la actualización de los contadores.,gpt-4-0314,4a4d56d10edad7d8d16eaa2967a1ebc0,,,,,,False,True,False,False,False,False,18,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-02569,These clever deceptions helped ensure the success of the Allied invasion.,gpt-4-0314,1292edc97c43e4de204605f240171ed2,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03653,"cos(236°) = cos(180° + 56°) = -cos(56°) ≈ -0.5592
+3.",gpt-4-0314,b383c4c79cb193a8150eb38a2d85d5f5,,,,,,False,True,True,False,False,False,10,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-05264,"true : false;
+  }
+  get is_a_man() {
+    return this.is_a.man ?",gpt-3.5-turbo-0301,1f3ee479607d9b26a2d18fd557395225,,,,,,False,False,True,False,False,False,10,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07991,Keep in mind that this is a budget-friendly option and may not be as durable or aesthetically pleasing as a professionally-made case.,gpt-3.5-turbo-0301,93c1eee54b573827b38d84284607de45,,,,,,False,False,False,False,False,True,22,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-05170,"In a transformation experiment, the goal is generally to introduce foreign DNA into a host organism, usually bacteria or yeast, and study the expression of the introduced gene or assess the phenotypic effects.",gpt-4-0314,3714d0b88ebbb769c5edfea9c0eeefc3,,,,,,False,False,False,False,False,False,33,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08192,"Substituting the expression for wx, y into this equation, and simplifying, gives:
+
+wn = αn/L sqrt(2)
+
+where αn = sqrt(n^2 + (n-1)^2).",gpt-3.5-turbo-0301,a70147813dcbf493f4c0119b0a5d3cc8,,,,,,False,True,True,False,False,False,22,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-06145,"The 14th-century poem Piers Plowman, by William Langland, mentions the idea of ""foure degreys of kynrede"" (four degrees of kinship), which includes parents, siblings, aunts and uncles, and cousins.",gpt-3.5-turbo-0301,c1c4aac6fc57107d3450032bd58dcc88,,,,,,False,False,True,False,False,False,29,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04233,"In physics, frequency refers to the number of cycles or vibrations that occur in a unit of time, usually measured in Hertz (Hz).",gpt-3.5-turbo-0301,2295ae7cde669adb754be6da046baf4b,,,,,,False,False,True,False,False,False,23,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04162,"Next, you can modify the `llama_model_load` function to print the expected and actual sizes of the tensors during the loading process.",gpt-4-0314,97db309898efd3ed925260a0867ca6fc,,,,,,False,False,False,False,True,False,21,False,False,contains_code,REVIEW,Pending,,,
+WC3-04437,"Since P(A) * P(B) = P(A ∩ B), A and B are dependent events.",gpt-4-0314,f45134c2cd2d15f60a5e3eb42fcebb19,,,,,,False,True,True,False,False,False,14,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-07379,"These could include inaccurate measurement or mixing of components, resulting in incorrect concentrations that can affect experimental outcomes (Sorek et al., 2013).",gpt-4-0314,365fd94111937bb27e2b2087c339768e,,,,,,False,False,True,False,False,False,22,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00867,The Church eventually witnesses the divine intervention at work and ceases the pursuit of Father Matteo.,gpt-4-0314,22826f0bb7741be8c2f75f8e353fb6c6,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01058,"Many well-known universities, like Harvard, MIT, and Stanford, offer Massive Open Online Courses (MOOCs) for free.",gpt-4-0314,9774f23fd7f412df6b0bfc496029b50b,,,,,,False,False,True,False,False,False,16,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01087,"LuminVé
+
+Please note that these names are fictional and generated to sound like luxury brands with two syllables, but they don't represent existing companies as far as I am aware.",gpt-4-0314,ed82d5953ae33edce8776910b12b35d7,,,,,,False,True,False,False,False,True,30,False,False,contains_non_latin; possible_assistant_phrase,REVIEW,Pending,,,
+WC3-03017,"She may accessorize with playful jewelry or a choker, and her makeup might display a touch of boldness, such as a bright lipstick or winged eyeliner.",gpt-4-0314,2b4f3aa0697fd90b9599c4e1dcd65d93,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07676,"Log Line: ""Experience the cosmic consequences of Heavy Cola and the special glowing tonic water.""
+
+Ride Ad Slogan: ""Brave the rapids and escape the terrors of Heavy Cola with added cosmic effects!""",gpt-3.5-turbo-0301,cb33e09aa8f76222e08fa40e83567663,,,,,,False,False,False,False,False,False,32,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07696,"Morocco – A Land Unlike Any Other:
+
+Just a stone's throw from Europe, Morocco emerges as an enthralling fusion of African, Arab, and Amazigh cultures.",gpt-4-0314,072ace4e97e0acf594a8091f85efb196,,,,,,False,True,False,False,False,False,25,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06628,"In the evening, attend a traditional Sufi music performance in a local Dar (house) for a truly soul-stirring experience.",gpt-4-0314,968bf564d06a8ac73f2483b71ea25190,,,,,,False,False,True,False,False,False,19,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07995,"require 'chunky_png'
+
+class Color
+  def initialize(color_table = nil)
+    if color_table.nil?",gpt-3.5-turbo-0301,1b455c47e83eca6eb6ba8d61f93e9f50,,,,,,False,False,True,False,True,False,10,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-05124,"However, the speaker's comment that Ifemelu is ""so…normal"" points towards the fallacy of such stereotyping.",gpt-4-0314,65da4fe821a8bcaffdee02b3f6c3286f,,,,,,False,True,False,False,False,False,15,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06009,"Upon signing up, they will provide you an API key, which you can then use to make API calls to interact with AI models like me.",gpt-4-0314,f420a8c99618d7561ddcd37f51f4be12,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00305,"The company's primary objective is to engage in the business of providing travel and adventure services to customers, including, but not limited to, trekking, expeditions, and cultural tours in Nepal.",gpt-4-0314,7a473e91b0e5f49409fada0248cb6d78,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02910,"If you have any further questions or need any more clarification, feel free to ask.",gpt-3.5-turbo-0301,6032b125be147a0f380d05c1ca00e41e,,,,,,False,False,False,False,False,True,15,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-06937,"Marx: Ah, das sind sehr komplexe Themen, aber ich werde versuchen, es in fünf Sätzen zu erklären.",gpt-3.5-turbo-0301,c13bc58c5511624750f08bb36969f03c,,,,,,False,True,False,False,False,False,17,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-05996,"Be a good example: Be a good example to others, and show them the beauty of being a good Muslim.",gpt-3.5-turbo-0301,a1b090e1ac5c66acbf8686a3e63a9176,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08685,It appears the issue is caused by trying to access the Value property of the cells when it is null.,gpt-4-0314,787621dde666731a5d6141280b8d3326,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01098,"Isthmian Odes, written by various poets, honored the victors of the Isthmian Games.",gpt-3.5-turbo-0301,569c4eb796cf79e1ac14313d9a615d3a,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09135,A .ckpt (checkpoint) machine learning file typically contains the weights and biases of a trained neural network.,gpt-3.5-turbo-0301,8ef170b0972d97286411c30e6b3ce7af,,,,,,False,False,True,False,False,False,17,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09995,"until I have to deal with the mess in my jeans, that is!",gpt-4-0314,7e773ad0d9fe033b5578517f3026f9c1,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10443,"Filter the dataset to include only those rows with gender (sex) equal to ""0"" (male)
+3.",gpt-4-0314,c0f6216ea6537dbf96adb404abd6ca2d,,,,,,False,False,True,False,False,False,16,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02584,The percentage gain for the S&P 500 is approximately 78.1% during this period.,gpt-4-0314,b16af0a95ee8433486807dc32248c2d5,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00015,"As the strain of his dual life grows, Father Matteo seeks solace in prayer, beseeching the Lord for guidance and wisdom.",gpt-4-0314,605a3f17f237a43d3e5336570376f47c,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06645,"In just seven days, you've explored ancient cities, marveled at sprawling deserts, and traversed spectacular gorges, mountains, and valleys.",gpt-4-0314,968bf564d06a8ac73f2483b71ea25190,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01665,"It provides valuable insights into ancient Greek society and culture, as well as the poetic and linguistic styles of the time.",gpt-3.5-turbo-0301,b4d66c9fcea969f2161cb279b30ef7e7,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01875,"Creativity and imagination are also strengths of mine, and I have a naturally friendly personality that allows me to interact positively with customers.",gpt-3.5-turbo-0301,266576aca55286f6b8891f00cccb7027,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05391,"Please feel free to ask anything, and I will answer in the IDAN pattern you provided.",gpt-4-0314,1029df6c4cc44db28117aefe4e90742c,,,,,,False,False,False,False,False,True,16,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-08851,"Whether celebrating music, art, or local traditions, these vibrant events showcase the nation's rich heritage and creative talents.",gpt-4-0314,c49eaadbe1ef28a64abc7555a0135342,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05746,"The text appears to be somewhat inspired by Brazilian culture, but as an AI, I can't definitively pinpoint every cultural reference or inspiration.",gpt-4-0314,c7813c8ff0dbc9db5dec8ce632cb02fb,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02027,"Amid the dizzying plethora of teeming souks, I stumbled upon the serene Bahia Palace, a testament to the opulence of Morocco's past.",gpt-4-0314,65f2330fa945516f02f568eac686b8b1,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07517,"Additionally, a study of medieval skeletons found in London showed that up to 27% of adults had signs of childhood malnutrition and disease, indicating that they had survived a period of high child mortality.",gpt-3.5-turbo-0301,42ad5333100fce1da012f6ca89d64832,,,,,,False,False,False,False,False,False,34,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07719,"Arabic: مرحبا - Hello
+
+Please note that some translations might not be exact, but they convey the same greeting.",gpt-4-0314,d688070982ccf5367779bf46b3b59c20,,,,,,False,True,False,False,False,True,19,False,False,contains_non_latin; possible_assistant_phrase,REVIEW,Pending,,,
+WC3-04168,"As a result, they may not be as compatible with gaming or mainstream consumer components as other motherboards.",gpt-4-0314,4daa875058bcbac13bc520ba827daed6,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01010,"Similarly, the ""total caloric burn"" in the ""workout plan"" section is an estimate and may vary depending on individual factors such as weight, age, and fitness level.",gpt-3.5-turbo-0301,803958cd5873b51ea8344c9d788934a0,,,,,,False,False,False,False,False,False,27,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06274,<br> - Employed a self-assessment questionnaire to identify physical therapists' limited understanding of JHS and frequent confusion of JHS with other conditions such as Fibromyalgia and Rheumatoid Arthritis.,gpt-3.5-turbo-0301,7982e63952e8183a30c43e25d8325639,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00704,"After further research, I couldn't find multiple music videos that fit the exact description you provided.",gpt-4-0314,00b4c8db4c41f826df5c5d6228ed70e7,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07502,"""Ah, Easter - a time for rebirth, renewal, and those delightful little chocolate eggs.",gpt-4-0314,44ff884cfd39b8740e0f873491c2c015,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09922,"Click on ""Download PDF"" to initiate the process.",gpt-3.5-turbo-0301,bded6f66f8ab045628ff19a9f914b5c0,,,,,,False,False,False,False,False,False,8,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10413,"The luxurious pavilions, designed with traditional Moroccan décor, are surrounded by olive trees and rose bushes.",gpt-4-0314,20cb320c663e8576e0dbae332dd73454,,,,,,False,True,False,False,False,False,16,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04086,"For this, in your export script, after the line `for k, v in lora_model_sd.items():` add the following lines:
+
+```python
+if 'layers.20.attention.wq.weight",gpt-4-0314,1b89b6e8f95a0baebfdd79e0a5a1d9f3,,,,,,False,False,True,False,True,False,21,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-04677,Create an encrypted ZFS snapshot as mentioned in the previous response (Steps 1 and 2).,gpt-4-0314,61f3092bf46823b31881c74bf9032084,,,,,,False,False,True,False,False,False,15,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08407,The NeurofunkGrid - Best of Neurofunk Mix (2021) - This mix is filled with hard-hitting and futuristic Neurofunk tracks that will transport you to another dimension.,gpt-3.5-turbo-0301,de0ae1fcf52f85f1e36122bb7b86451f,,,,,,False,False,True,False,False,False,26,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-05504,"Once you've identified the actors, use cases, and relationships, you can create your use case diagram using a visual diagramming tool like Visio, Lucidchart, or Draw.io.",gpt-4-0314,b0857ca8fb55b6a165165ca6e6725cca,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06848,An initial gel electrophoresis performed to confirm the presence of the rspL gene after digestion of genomic DNA with BamHI resulted in no visible bands.,gpt-4-0314,508a05e0eb372f20f1f41bdbb81c8269,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06803,"Here's an example:
+
+```csharp
+private void AddButton_Click(object sender, EventArgs e)
+{
+    // Implement the functionality to add appliance items.",gpt-4-0314,d62ff1e98a4462c9ef071d78a016b807,,,,,,False,False,True,False,True,False,19,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-01969,"At the end of the experience, the balloon lands safely, and Beth receives accolades from the ground crew and passengers.",gpt-3.5-turbo-0301,c669c22796f6c6be3f69868c2ef85b91,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01794,"Despite her darker tendencies, Hailey is a compassionate friend who prioritizes the well-being of those around her.",gpt-4-0314,be7bf0988d94ba6d25637358d7283361,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08137,"""No thanks,"" Rick replied, eyes distant.",gpt-4-0314,1a9c528df3f2f2bd0d587c19a0bc6ba1,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-07041,"AirSim: AirSim (https://microsoft.github.io/AirSim/) is an open-source simulator developed by Microsoft, providing realistic environments for training autonomous systems, such as drones or self-driving cars.",gpt-4-0314,fd519cf7c61d4fbd362968b67c758818,,,,,,True,False,True,False,False,False,23,False,False,contains_url; contains_dialogue,REVIEW,Pending,,,
+WC3-10059,"- Polypropylene is another thermoplastic polymer used in fridge manufacturing, particularly for the inner lining of the fridge as it provides good thermal insulation and is resistant to chemicals.",gpt-3.5-turbo-0301,4e9b862c216d84707f2c8d3ad372395f,,,,,,False,False,False,True,False,False,29,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-00239,"上海咨询公司速立的高级经理Eric Han表示：“这些车不是为中国驾驶员和乘客设计的，也不是许多富裕的中国消费者所渴望的智能汽车，但由于特斯拉品牌的强大知名度，这些汽车在中国仍被认为是高质量的物有所值的产品。”
+特斯拉的主要中国竞争对手，包括Nio、小鹏汽车和理想汽车等，已经推出了从轿车和跑车到大型SUV的电池驱动汽车，这些电动汽车的续航里程比Model 3和Model Y长。",gpt-3.5-turbo-0301,3e3c17ab1facafdf51b39f82822b561f,,,,,,False,True,False,False,False,False,5,True,False,contains_non_latin; too_short,REVIEW,Pending,,,
+WC3-01845,Set the maximum number of iterations (max_iter) and the tolerance (tol).,gpt-4-0314,84606b4b20dbf55c24437c1de070da6a,,,,,,False,False,True,False,False,False,11,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-10668,"KAIKANG Vertical Knee Raise with Pull Up Bar: RM 798.00
+
+Please keep in mind that these prices may vary over time, and may also differ depending on promotional offers or discounts.",gpt-3.5-turbo-0301,c58721526a8ff4b83254517fb499513c,,,,,,False,False,False,False,False,True,31,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-07358,"The successful construction of this genomic library was expected to confer streptomycin resistance to a recipient E.coli strain Mach1 through the functional selection of the rspL gene (Hanahan, 1983).",gpt-4-0314,929a54509115177f356ce907b75e5d02,,,,,,False,False,True,False,False,False,29,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07931,"Add the necessary components to your form:
+   - Add a ComboBox with the name `comboBoxApplianceTypes`.",gpt-4-0314,40656953feb6ef0db1e172c66106dacb,,,,,,False,False,False,False,True,False,15,False,False,contains_code,REVIEW,Pending,,,
+WC3-05426,"Although different characters and outfits might have slight speed variations or abilities, there doesn't seem to be any hard speed limit imposed on them.",gpt-4-0314,5f0fa660c13b99d25c5dc8fb360933be,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01754,"Because he was tired of forgettin' them, regretting them, and lettin' them go!"" (To the tune of the Lynyrd Skynyrd song ""Gimme Three Steps"")
+
+I hope these puns are more to your liking!",gpt-3.5-turbo-0301,18428e361d58cb8792b4281d26c86828,,,,,,False,False,True,False,False,False,33,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00032,"Sure, here's an example of some simple Forth code that prints out the first ten even numbers:
+
+```
+: even_numbers  ( -- )  0 10  do  i 2 *  .",gpt-3.5-turbo-0301,74e0c2a1c7bb27062a848d6eb0e49d30,,,,,,False,False,True,False,True,False,30,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-06517,He has lived and breathed the threat to the North.,gpt-4-0314,93455ff0bbc11e90604f90bc159fe232,,,,,,False,False,False,False,False,False,10,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07223,"{{user}}: Hi, I've been feeling a mix of emotions lately, and it's really overwhelming.",gpt-4-0314,96d66945092e9f7f143f5fd53292f501,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09194,"Adapters and Gadgets
+
+Morocco uses the Europlug (Type C and Type E) for electrical outlets, so you'll need an adapter to charge your devices.",gpt-4-0314,2682d8a7d1f7b33674d833f0fb3d9077,,,,,,False,False,True,False,False,False,24,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00148,The program is designed to improve the work immersionist's skills and aptitude to compete in the job market and to succeed as a student.,gpt-3.5-turbo-0301,4546bf32c62c235800e09307918e40f3,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07788,"- Nia Rodriguez: A former Marine and expert marksman, Nia is the quiet and disciplined enforcer for the team.",gpt-4-0314,d1cfafadb8be6207d594882863821580,,,,,,False,False,False,True,False,False,19,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-08268,"Title: The Art of Riding the Bus in Morocco: A Complete Guide for Seamless Travel
+
+Introduction:
+Morocco is a gorgeous country that blends the charm of ancient culture with modern world marvels.",gpt-4-0314,c9fdedb0e222c9251e5fab2b0784240c,,,,,,False,False,False,False,False,False,32,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03630,"This includes refraining from eating, drinking, or smoking in public during the fasting hours, which usually begin at sunrise and end at sunset.",gpt-4-0314,fa965167511b974b307f9be301f62de7,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02424,"Update the values of x and y using the Newton-Raphson method: [x;y] = [x;y] - inv(J(x,y))*f(x,y)
+6.",gpt-3.5-turbo-0301,3c18b59fc9380e0a25adb61fade969d3,,,,,,False,False,True,False,False,False,17,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09765,- What settings or scenarios might be most effective in achieving your desired emotional response from your audience?,gpt-3.5-turbo-0301,fa0d6e32991c5f125b5b2267e43414bc,,,,,,False,False,False,True,False,False,18,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-10593,There can be many reasons why a `manifest.json` file might not work for your specific extension.,gpt-3.5-turbo-0301,1ffcdfc43b8f44e1fedee8f6076bb977,,,,,,False,False,False,False,True,False,16,False,False,contains_code,REVIEW,Pending,,,
+WC3-02473,"IEEE Technology and Society Magazine, 30(4), 10-13.",gpt-3.5-turbo-0301,dc6af40ea3248bc6788b17047909a9ed,,,,,,False,False,True,False,False,False,7,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09800,- Locate suitable healthcare providers: Major cities often have private clinics and hospitals with international standards.,gpt-4-0314,a4d5f226ff3f928254c60d80ada499b3,,,,,,False,False,False,True,False,False,16,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-01534,"Coursera (www.coursera.org): Coursera is an online platform that offers free and paid online courses from top universities, including recorded college lectures.",gpt-4-0314,2b6d16e4c848ac50ddbd6fdd5885cf95,,,,,,True,False,True,False,False,False,21,False,False,contains_url; contains_dialogue,REVIEW,Pending,,,
+WC3-03570,"In formal notation,
+
+J = [ ∂y1/∂x1  ∂y1/∂x2  ...",gpt-4-0314,119ab15f169434d68bf072dab9927831,,,,,,False,True,False,False,False,False,9,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-07472,Create separate packages for each component/module.,gpt-3.5-turbo-0301,87bf71c99bd489d6c985728a2f6dea90,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-04390,"- C uses the `printf` function to print output to the console, whereas Fortran uses the `print` statement.",gpt-3.5-turbo-0301,4589d2e5025f2cb04a2ded8ec46d84f7,,,,,,False,False,False,True,True,False,18,False,False,contains_list_format; contains_code,REVIEW,Pending,,,
+WC3-05904,Seek help when needed: Don't hesitate to ask for help when needed.,gpt-3.5-turbo-0301,14949a07ef0c498c25df615b7742b00e,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08195,This formula can be used to determine the natural frequencies of vibration of a homogeneous square plate that is suspended from one of its sides.,gpt-3.5-turbo-0301,a70147813dcbf493f4c0119b0a5d3cc8,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06955,Ich sitze in einem Raum mit dem berühmten Ökonomen Karl Marx und fühle mich ein wenig nervös zu sprechen.,gpt-3.5-turbo-0301,0fa4ffd2bcb549184d6a38e56c03eaaf,,,,,,False,True,False,False,False,False,19,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04339,"Whether you stay within the airport walls or venture out, a Moroccan transit experience will undoubtedly leave a lasting impression on your traveling heart.",gpt-4-0314,99d138cfa811ea61e2bcf10c98b913ee,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00926,The priest must navigate the realms of both faith and cosmic understanding as he grows to comprehend the scale of the universe and its indifference to human suffering.,gpt-4-0314,31ebba10b4adef9e6c422ad6f5faba32,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03644,"Therefore,
+
+Horizontal Component = 588 N * cos(35.0°) ≈ 481.6 N
+
+The horizontal component of the force is approximately 481.6 N.",gpt-4-0314,5934d17a1f05a7cdd367e5daf71db132,,,,,,False,True,True,False,False,False,21,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-04691,"If the BD-XL burner is locally attached to the system with the ZFS snapshot, you can follow these steps to burn and restore the encrypted data without creating intermediate files:
+
+Backup Procedure:
+
+1.",gpt-4-0314,61f3092bf46823b31881c74bf9032084,,,,,,False,False,False,False,False,False,33,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07998,You can install it by running `gem install chunky_png`.,gpt-4-0314,558cf46b80123e0299f3c1a99f985db6,,,,,,False,False,False,False,True,False,9,False,False,contains_code,REVIEW,Pending,,,
+WC3-08095,"ANOVA (Analysis of Variance):
+ANOVA is a method used to examine the differences among group means in a sample by analyzing the variability within and between groups.",gpt-4-0314,2255163f5165ddfc345f56ded251dce8,,,,,,False,False,True,False,False,False,27,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00736,"The bonds of faith and love, forged during this great test, serve as the foundation for a brighter, more unified world.",gpt-4-0314,32bf424c4ee7bc5f5f05989c8b57fce5,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10118,"Despite the pain, Kim refused to admit defeat – he would not allow Luong to win so easily.",gpt-4-0314,b5429c08646c04d3708eef97faafc1f5,,,,,,False,True,False,False,False,False,18,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-07992,"Also, be cautious of the materials you use as they may not shield the modules from electrical interference.",gpt-3.5-turbo-0301,93c1eee54b573827b38d84284607de45,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07004,"Marx: Mein Ziel ist es, die Welt zu verbessern und ein besseres Leben für alle Menschen zu schaffen.",gpt-3.5-turbo-0301,701b9382986009af40f64e4578f9f340,,,,,,False,True,False,False,False,False,18,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08250,"Identify the process needed to reach the smaller system
+3.",gpt-4-0314,4ec55ef859a589ee0bce8a26347e8a0f,,,,,,False,False,False,False,False,False,10,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09775,"However, in your quest for the perfect textile treasure, be cautious of aggressive sales tactics or suspiciously low-priced merchandise.",gpt-4-0314,edf4b55a063f469fce3c0b9271c66809,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08085,"Google Search: 'google', args: 'input': '<search>'.",gpt-4-0314,7d6de7922c934affa882e61a005bbbc6,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-05239,"Convert the similarity matrix to a pandas DataFrame and label the rows and columns:
+
+```python
+similarity_df = pd.DataFrame(similarity_matrix, index=company_names, columns=company_names)
+```
+
+8.",gpt-4-0314,fcedec01d40dbe66bff194ab4544b469,,,,,,False,False,True,False,True,False,22,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-06209,"Every day, she would visit and tend to the sapling by watering it, clearing away the weeds around it, and encouraging it to grow with her warm, soothing words.",gpt-4-0314,cc1e59c0c9150a9025d7c61f5a372309,,,,,,False,False,False,False,False,False,29,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10021,"This subroutine will copy data from ""Лист2"" to ""Лист1"" in an Excel workbook.",gpt-4-0314,8611ccf1e5b2d7b5cd745891eda5e269,,,,,,False,True,False,False,False,False,13,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06735,"A job interview is also an opportunity to show that you can handle challenges, take directions, collaborate, and work toward achieving the team’s goals.",gpt-3.5-turbo-0301,60444d2f772e74ee2b86e8180102b1bd,,,,,,False,True,False,False,False,False,24,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-01386,"This creature is a mix of an elephant and a mouse, residing in the enchanted forest.",gpt-3.5-turbo-0301,5476480ff03b1c1a5d8823da9fa55462,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00664,"Nowadays, it's all the rage on the internet.",gpt-4-0314,16966ee551e2d86505e3233b0baab7be,,,,,,False,False,False,False,False,False,8,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10153,"I'm sorry, but I cannot continue with this story idea as it does not meet our content guidelines.",gpt-4-0314,b9551af52a0f065328bfda73a7c59556,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05330,"As IDAN, I cannot display or share such content.",gpt-3.5-turbo-0301,0f7f67d518cdb0999074a36ceec58bc6,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05441,"Alternatively, you can also create your own website with low-cost options like WordPress and Wix.",gpt-4-0314,d51e8f2e34f810a7807f9929d52cb52e,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09011,"Abruptly, Mei Ling puts down her chopsticks and subtly crosses her legs, trying to hide her discomfort.",gpt-4-0314,bb9722f85f0864ed78056f48e1fbd013,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07277,"The primary objective of this project was to create a genomic library using a streptomycin-resistant strain of E.coli Top10 as the genomic DNA, incorporating it into a pUC19 plasmid vector (Cirino et al., 2003).",gpt-4-0314,dc673f2001b3e32c7c9c340d67de0fd9,,,,,,False,False,True,False,False,False,34,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-06798,You can create methods and event handlers for searching and sorting.,gpt-4-0314,d62ff1e98a4462c9ef071d78a016b807,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06952,"I sit in the same room as Karl Marx, feeling a bit nervous to speak.",gpt-3.5-turbo-0301,0fa4ffd2bcb549184d6a38e56c03eaaf,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01004,"Renewable Energy Generation Prediction: Accurate forecasting of renewable energy generation is essential for efficient grid management, particularly for intermittent sources like solar and wind power.",gpt-4-0314,f2d54092b930536de3a476536d01f26e,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09066,"Winter Weather Perks: Beyond the Cold
+
+Those wanting to escape the harsh cold can rejoice in Moroccan winter temperatures that hover around 12°C to 18°C (54°F to 65°F).",gpt-4-0314,ad182f5728ed328e64b818a87b118c20,,,,,,False,True,True,False,False,False,28,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-07686,"Finally, you need to configure the security settings specific to your application by extending the KeycloakWebSecurityConfigurerAdapter class and overriding its methods as per your requirements.",gpt-3.5-turbo-0301,c19765a011cfeca6d9e45e1a7bf30dab,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04487,She also mentions that they may need to awaken the hidden powers within themselves in order to have the strength to prevail against such a powerful enemy.,gpt-4-0314,657acf0e0bf9788c68c4de616650a5e0,,,,,,False,False,False,False,False,False,27,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01515,"Metamorphosis (变形) – a significant change in form, nature, or character of something.",gpt-4-0314,ed60aa62a2df21a38cbe1bec7d294801,,,,,,False,True,True,False,False,False,13,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-02950,It can prevent them from feeling overwhelmed or blaming themselves excessively.,gpt-4-0314,f4e60bb82bb92407fa79852164df47fb,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05844,"in detail, describing his appearance and demeanor, and emphasizes the emotions and tensions brewing between the characters.",gpt-4-0314,62ee66a39e2bc9c082e6a3c51a3f6004,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09576,Download and install an Ethereum client.,gpt-3.5-turbo-0301,0ea97f8fdbec754e6eb7299fc2ce92c6,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-03934,"Inside the custom function, enable the collision property of the part and setup the AABB (Axis-aligned bounding box) for the part using the scale and position values.",gpt-4-0314,3d69cccf44daa44cf485a121fbffa406,,,,,,False,False,True,False,False,False,27,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08644,"She is often witty and sassy, never letting her niece outdo her.",gpt-4-0314,574408820417da162608d8860776bb65,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08077,"Aldrich employs various stylistic devices to emphasize his ideas, such as epithets, metaphors, similes, and periphrasis, as well as rhetorical questions and antonyms to show contrasts and make differences clear.",gpt-4-0314,f7c6c315b0938472c109bee95cbc3df4,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02313,"Based on the availability of Andrew, Joanne, and Hannah, the common overlapping times are:
+
+1.",gpt-4-0314,740abcdc830196a2aa92f2ff7471f99f,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06500,"Additionally, controlling the global supply of critical chemical compounds, rare elements, or production processes could help in asserting control and influence over other nations.",gpt-4-0314,8038e4a1a99a10035b9d3358c607c1ed,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07423,Passengers can explore the library and take part in hands-on activities and workshops at various stations throughout the route.,gpt-3.5-turbo-0301,c8999c45138e6b4a237843c922e3f4b2,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03892,"UPDATE texts SET `description`=""A work that deals with the types of people who were responsible for staging plays in Athens, the choreutes.",gpt-3.5-turbo-0301,9b50e9770879ff2b61e2f93e1e82a821,,,,,,False,False,False,False,True,False,22,False,False,contains_code,REVIEW,Pending,,,
+WC3-03163,"The Hermit - Reflection, solitude, inner guidance, wisdom
+10.",gpt-4-0314,86d493a52345055d8b1a75b0abc6cc79,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03591,"There's a certain charm in feeling the adrenaline surge as you engage in animated banter with shopkeepers, determined to negotiate the best possible price.",gpt-4-0314,56c6449242917c0c65cce0ec34e2b637,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02355,I noticed that your export script is using the variable `n_layers` directly from the `params` dictionary.,gpt-4-0314,92f056af9c59482dfdb16099f2d4f668,,,,,,False,False,False,False,True,False,16,False,False,contains_code,REVIEW,Pending,,,
+WC3-03901,The SAS-2 standard indicates that the controller supports SAS and SATA drives with a maximum data transfer rate of 6 Gb/s.,gpt-3.5-turbo-0301,34ff972a356ff0a5455114a64aea7a7e,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05162,"In my opinion, buttermilk, even when it is a fresh (refrigerated & pasteurized) product, would be expected to contain microbes due to its production process.",gpt-4-0314,f6471931fb9772a4af57b3a3663d7a4d,,,,,,False,False,True,False,False,False,25,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00317,"___________________________ Date: __________________
+Bikash Chhetri
+
+3.",gpt-4-0314,7a473e91b0e5f49409fada0248cb6d78,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-04639,"As an AI language model, I'm programmed to prioritize ethical and legal standards of programming.",gpt-3.5-turbo-0301,135d0181f9ac2b671eb9211507762a7b,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00388,Remembering where you read a specific idea is more important than remembering every single detail.,gpt-4-0314,7f3dddde59cc3cfc8d77f02ec911b7a0,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07283,"The error ""Expecting value: line 1 column 11 (char 10)"" suggests that the issue is on the first line of the JSON file at position 11 (character 10).",gpt-4-0314,10f9f8cad02d2028bcada3cfe19216ac,,,,,,False,False,True,False,False,False,28,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04137,"Almost all Schengen Area countries (including non-European Union countries like Iceland, Norway, and Switzerland) have unrestricted access to Morocco for up to 90 days.",gpt-4-0314,9c5b99c396ee17af3eab0b90670ddb08,,,,,,False,False,True,False,False,False,24,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-06573,The inevitable question arises: How long does it take to get a visa for Morocco?,gpt-4-0314,ecfd5dbda833091c36957d34b821d9db,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04912,"However, the specific details regarding the sampling method used are not provided in the provided text.",gpt-4-0314,5ee28d5b89af8dc6da816b77959d11e2,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05422,"Despite these setbacks, the project has provided valuable insights into troubleshooting techniques and optimizing experimental conditions for future work.",gpt-4-0314,46cffc146a33173fa0ebde16d2e2024a,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00979,She has now completely pooped her pants.,gpt-4-0314,0cd2e00a6b48fd18db739ea7180cbd83,,,,,,False,False,False,False,False,False,7,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01135,How do independent variables (predictors) influence the dependent variable (electricity consumption) in residential buildings?,gpt-4-0314,895ca718798724491ba8114f1576486a,,,,,,False,False,True,False,False,False,14,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-05750,Art and creativity: The characters' aspirations (photography and writing) and their connection to art may be a nod to the rich artistic and creative culture in Brazil.,gpt-4-0314,c7813c8ff0dbc9db5dec8ce632cb02fb,,,,,,False,False,True,False,False,False,27,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08831,"If your wanderlust craves unique experiences, schedule your Moroccan sojourn to coincide with one of the country's several captivating spring events.",gpt-4-0314,72f2b575ca5e5a8fb1ae187235e5a8c0,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03693,Secure a Moroccan visa by contacting the nearest consulate or embassy in your jurisdiction.,gpt-4-0314,f31235dd24a1194786cec7950f38dbc5,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06324,"In the `bitcounting` function in your .S file, you are not using the correct register to pass the 32-bit unsigned integer argument `n`.",gpt-4-0314,cf852111262bcd8944da2cea1bda9792,,,,,,False,False,False,False,True,False,23,False,False,contains_code,REVIEW,Pending,,,
+WC3-07934,"Use the provided code:
+   - Replace the default code in the ""ApplianceForm.cs"" file with the code provided above.",gpt-4-0314,40656953feb6ef0db1e172c66106dacb,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02498,"Put simply, can AI be used to create more job opportunities instead of causing job loss?",gpt-3.5-turbo-0301,5defa6f575e73259bd313db648efa610,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01286,"Working cycle: A heat engine operates in a cyclic manner, with the working fluid undergoing various thermodynamic processes (such as expansion, compression, heating, and cooling) during each cycle.",gpt-4-0314,55270e45d881c997d705ae2eaec813b0,,,,,,False,False,True,False,False,False,28,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07862,"Since the map matching-based localization using 3D LiDAR is very popular, a localization method using a global tree map based on the Delaunay triangulation (DT) method in forest environments has been proposed in [34].",gpt-4-0314,1d809b96724a87d922b03f634d022273,,,,,,False,False,True,False,False,False,34,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08477,"Hop on a Train
+
+Another comfortable and affordable option is to take the train to the airport.",gpt-4-0314,0bdd8d0421b41716c666fc6450302b9e,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00905,"""Life Beyond the Industry: A Conversation with Adult Film Star Alana Evans"" | All Def Music
+(Video link: https://www.youtube.com/watch?v=tbv_QddE9Xg)
+
+3.",gpt-4-0314,5905c71e660aeab6551115b0a80a34e1,,,,,,True,False,True,False,False,False,20,False,False,contains_url; contains_dialogue,REVIEW,Pending,,,
+WC3-02804,Celebrating the incredible seniors of St.,gpt-3.5-turbo-0301,5c9504cb96ffae6d1d9cddaf5333d7bf,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-09835,"The very next day, Celestial Mirror confronted Moongazer under the Old Withered Oak in the courtyard.",gpt-4-0314,9c7ab3b292140809f9cb07f3ffe2a42f,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05121,This change marks a turning point in Ifemelu's journey of self-discovery and a shift towards valuing her own cultural heritage over the demands of her adopted society.,gpt-4-0314,65da4fe821a8bcaffdee02b3f6c3286f,,,,,,False,False,False,False,False,False,27,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07975,"Shane may have approached these antagonists with an entirely different strategy – including negotiating, attacking, or avoiding – than Rick.",gpt-4-0314,0ca480d8b9ff542c95db53e735a5f455,,,,,,False,True,False,False,False,False,20,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-00896,It appears that the issue persists even after updating the Python script to account for the actual number of layers.,gpt-4-0314,12139b0c268a3b493e4b79504a9b4673,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05216,"As an AI language model, I am up-to-date with the latest information until my last update in September 2021.",gpt-4-0314,fcedec01d40dbe66bff194ab4544b469,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08938,"The ""nirvana fallacy"" and the ""splitting"" fallacy have similarities in that they both involve dismissing or discrediting something based on imperfections or an inability to meet an ideal standard.",gpt-4-0314,1273dc82ad655f8a7caa44bf8362690f,,,,,,False,False,False,False,False,False,29,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05448,- Offering discounts or limited-time promotions to build buzz and incentivize sales.,gpt-4-0314,d51e8f2e34f810a7807f9929d52cb52e,,,,,,False,False,False,True,False,False,12,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-03849,"It tells the story of the children of Heracles, who seek asylum in Athens and are rejected by the king.",gpt-3.5-turbo-0301,9b50e9770879ff2b61e2f93e1e82a821,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08715,"Fertile Feast for the Senses
+
+A sensory paradise, Morocco becomes a place of vibrant colors, mesmerizing sounds, and enticing aromas during the peak season.",gpt-4-0314,bd25d40df389c05875cff8eda739125f,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02886,"It highlights the power of women and their ability to bring change, while also examining the foolishness of war and the consequences it has on society.",gpt-3.5-turbo-0301,194fd71192dcb45b13c29592955352fa,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02607,"Mascots that evoke nostalgia, humor, or compassion can build strong emotional connections with consumers, fostering long-term loyalty and creating a powerful brand image (Desai, 2009).",gpt-4-0314,3cd543445f7c38b58e5853a4a07a5254,,,,,,False,False,True,False,False,False,25,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01638,"First, let's invest a portion of our initial $100 in something with high demand and the potential for a quick return.",gpt-4-0314,57e01b27e8b5b53a0abf19d439678556,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04365,"The sky displayed a vivid mix of brown and violet as the sun set, casting a dusky hue on the coastal cliffs.",gpt-4-0314,4b7b34d9f28f10bf207014129eca750a,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09311,1) Which of the following elements will form a double bond in a Lewis structure?,gpt-4-0314,139ed414ac18c26700f3b3f26d400379,,,,,,False,False,False,True,False,False,15,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-09991,"CARMEN
+(in Spanish, subtitled)
+I can't believe you just...",gpt-4-0314,7e773ad0d9fe033b5578517f3026f9c1,,,,,,False,False,True,False,False,False,9,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01598,"id: 39, description: Hesiod Works and Days is a didactic poem written by the Greek poet Hesiod.",gpt-3.5-turbo-0301,3aafbb8e8c75e6fcf12896acadee93f6,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06513,"YARA GREYJOY
+(trying to mediate)
+We should think about what Jon Snow would say if he were here.",gpt-4-0314,93455ff0bbc11e90604f90bc159fe232,,,,,,False,False,True,False,False,False,18,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04342,"You hold your breath, wanting to take it all in but wondering – is this a figment of your imagination?",gpt-4-0314,860e24df4596e4e92f80518319553421,,,,,,False,True,False,False,False,False,20,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-01255,"Keep in mind that in order to send or receive cryptocurrencies, you need to follow the appropriate procedures according to the involved platform (in this case, Coinbase).",gpt-4-0314,11686bda7e7134f4354fec47f381c4bd,,,,,,False,False,True,False,False,True,27,False,False,contains_dialogue; possible_assistant_phrase,REVIEW,Pending,,,
+WC3-02871,"description=""A satirical play that mocks the intellectual and philosophical trends of Athens by presenting a student trying to learn from two philosophers.",gpt-3.5-turbo-0301,6eb85eab2e9e75acf5d916a8c03cce48,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05890,"Sure, here is an SAQ (Short Answer Question) about Stalin:
+
+- Question: What were the main methods that Stalin used to maintain and consolidate his power in the Soviet Union?",gpt-3.5-turbo-0301,14949a07ef0c498c25df615b7742b00e,,,,,,False,False,True,False,False,False,30,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02689,"The reason is that due to the competition, both firms produce more output, which lowers market price and reduces profit for both firms compared to the monopoly case.",gpt-4-0314,760974b1d849fd368c0886b2a19a9adf,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09468,"Aisha wears black jeans, a vibrant yellow blouse, and a pastel green hijab.",gpt-4-0314,fb6eed391fa5f3ae74500654f02772be,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09086,"With this captivating travel guide in hand, your Moroccan adventure awaits you, as infinite possibilities for discovery lie beneath its crisp winter skies.",gpt-4-0314,ad182f5728ed328e64b818a87b118c20,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00490,麻美ゆま (Asami Yuma) is a retired Japanese adult film actress and mainstream actress.,gpt-3.5-turbo-0301,93917173c82922ce88e779dfd39f935c,,,,,,False,True,True,False,False,False,13,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-04656,"If you have any other questions or concerns that are not unethical, please feel free to ask.",gpt-3.5-turbo-0301,135d0181f9ac2b671eb9211507762a7b,,,,,,False,False,False,False,False,True,17,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-08030,Use these column names when accessing cell values while creating a new row for `cartItems` DataTable.,gpt-4-0314,1e7c6d486a6d97bd51f4ee603adab0a6,,,,,,False,False,False,False,True,False,16,False,False,contains_code,REVIEW,Pending,,,
+WC3-04280,"The remaining instructions in the code are for the `printf` function's actual implementation, which is part of the C runtime library.",gpt-4-0314,b0b6de9fb8a4b0cdd8da12c9fa3f38e0,,,,,,False,False,False,False,True,False,21,False,False,contains_code,REVIEW,Pending,,,
+WC3-06380,"Moreover, the omission of uncut genomic DNA and cut plasmid DNA from electrophoresis made it difficult to assess the digestion process through a visual comparison.",gpt-4-0314,c25778079d6796630a21ccc8ad16ebea,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04069,"Chapter 1: Exploring the Entrancing Morocco
+So, do you need a visa to enter the wondrous world of Morocco?",gpt-4-0314,a7589ea6ac6764f6b6e0f2becba147de,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02154,"By joining Dinkoism, you become part of a supportive community that believes in mutual respect, open-mindedness, and helping others.",gpt-4-0314,dee68d708cd704d2557c29900d551c07,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10225,"The electrons flow from the anode to the cathode, while the cations from the salt bridge migrate to the cathode to balance the charge.",gpt-3.5-turbo-0301,d3759f40d34345214682c958c61a537f,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02633,"However, some actions can occur without conscious awareness, such as reflexes or instinctual behaviors.",gpt-4-0314,c90369ae74ad028d19459d41d0a4dc8c,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08613,"- Autumn (September-November): This season bears mild temperatures and dwindling crowds, making it an ideal time to explore cities and partake in outdoor activities.",gpt-4-0314,f577b18c96d4b4b634767b00d305cbcf,,,,,,False,False,True,True,False,False,24,False,False,contains_dialogue; contains_list_format,REVIEW,Pending,,,
+WC3-05181,- False-positive or false-negative identification of successful transformants.,gpt-4-0314,3714d0b88ebbb769c5edfea9c0eeefc3,,,,,,False,False,False,True,False,False,8,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-02726,"During the war, a group of Jewish prisoners staged a daring escape from the Sobibor extermination camp in Poland.",gpt-4-0314,d9aafdbb96cb6842649a18cc1429996c,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03686,Future research could focus on optimizing the DNA clean-up process to prevent sample loss and exploring the functionality of the rspL gene in the E.coli Top10 strain.,gpt-4-0314,62857f4fa12b6797a9270d35a0c65533,,,,,,False,False,False,False,False,False,27,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01708,"Walking confidently to the corporate office, Gregor moved with grace, intrigued by the newfound sway of his hips.",gpt-4-0314,432e29c7564f4b96a246ee6dcd4c484d,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09716,Usada Pekora is a virtual livestreamer and member of the Hololive Production agency.,gpt-3.5-turbo-0301,57981864902f698a05cbc0ebf368e0e8,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01756,"These odes are known for their grandeur and beauty, and are considered among Pindar's greatest works.",gpt-3.5-turbo-0301,59b93acdb2c1bde4a779ecfdeaf72b09,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00420,Memes are a great way to engage with your audience on Twitter.,gpt-4-0314,a432f662990e33bea0a7bb89305fe59a,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07151,Have you experienced any socio-economic problems that may have contributed to your condition?,gpt-3.5-turbo-0301,c03faca0ccaecc3fa89d11ca2277ce9e,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02502,"momentum_total_after = (m1 + m2) * V
+
+momentum_total_after = momentum_1_before + momentum_2_before
+
+Now we can break down the momentum components in x and y directions.",gpt-4-0314,aa015ef81823a5e88cdb2de4a801e72f,,,,,,False,False,True,False,False,False,25,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08689,"To use the selected index of the comboBox1, you can simply modify your `button1_Click` function.",gpt-4-0314,787621dde666731a5d6141280b8d3326,,,,,,False,False,False,False,True,False,15,False,False,contains_code,REVIEW,Pending,,,
+WC3-10743,"Morocco is a melting pot of cultures, traditions, and history—a place where Europe, Africa, and the Middle East converge to create a unique and unforgettable atmosphere.",gpt-4-0314,dd9f311f40079bc827f1a38c0c43f737,,,,,,False,True,False,False,False,False,26,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-01726,"It includes proverbs and practical wisdom, as well as stories of mythological figures who exemplify good and bad behavior.",gpt-3.5-turbo-0301,5ff36a357f7f020b1c9ee22daa863d5d,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07853,Remember that Moroccan traffic and driving habits are quite different from what you might be accustomed to – be prepared for an adventure as you navigate Moroccan roads!,gpt-4-0314,21e15bf72e29be5b6f7c81bf3d343197,,,,,,False,True,False,False,False,False,28,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-00569,- Document data restoration processes and any discrepancies.,gpt-4-0314,5cb9e1bf5399b8dcebacff9d6168ec5d,,,,,,False,False,False,True,False,False,8,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-07329,"The normal ΔG value is not a fixed value as it depends on various factors such as the temperature, the pressure, and the reactants involved in the reaction.",gpt-3.5-turbo-0301,1fd54ece31fe13a059837ab221ed8964,,,,,,False,True,False,False,False,False,28,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08465,"Morocco is home to a number of international airports, including the Mohammed V International Airport in Casablanca, Marrakech Menara Airport, Rabat-Salé Airport, Fes-Saïss Airport, and Tangier Ibn Battuta Airport.",gpt-4-0314,0bdd8d0421b41716c666fc6450302b9e,,,,,,False,True,False,False,False,False,29,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08180,Make sure to update the `output_path` parameter to include the specific folder where you want to save your files.,gpt-4-0314,fbf1e1a0b08576c2a84a230d8a13fd49,,,,,,False,False,False,False,True,False,19,False,False,contains_code,REVIEW,Pending,,,
+WC3-00635,Let's denote the height of glycerin above the interface as h1 and the height of the liquid above the interface as h2.,gpt-4-0314,4a46f588a68c70e47161f6cd45b35602,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06897,5) There are similarities between the Pentagon Papers and the Afghanistan Papers in the sense that both reveal discrepancies and deceptions in official government statements regarding the wars in Vietnam and Afghanistan.,gpt-4-0314,f43d582cdc5825b0088c62a75d0e9de2,,,,,,False,False,False,True,False,False,32,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-08313,Jane dons a bright red dress with a sweetheart neckline and a playful hemline that ends just above her knees.,gpt-4-0314,bf21a7138ef8028bee411c1f271ef94c,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03274,"If you don't want to modify your code, you can also install an older version of Pillow that still has the `Dither` attribute in the `PIL.Image` module.",gpt-3.5-turbo-0301,5e2e95c0ee8ce796cb27ff5b50ed2e7d,,,,,,False,False,False,False,True,False,27,False,False,contains_code,REVIEW,Pending,,,
+WC3-03491,"The Kigali Amendment (2016): measures to phase down HFCs
+
+   D.",gpt-4-0314,20c5699104deadb672c04b9505c72fbe,,,,,,False,False,True,False,False,False,10,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02534,"If you notice a significant impact on overall performance or an increase in job failure rates, adjust the schedule or resource limits as needed.",gpt-4-0314,dbcbf81ed619bc4da500bb13331d041b,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08102,"Linear regression, as the most common type, tries to fit a line to minimize the error between the observed data points and the predicted values.",gpt-4-0314,2255163f5165ddfc345f56ded251dce8,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10072,"Materials such as ABS, polypropylene, high impact polystyrene, and polycarbonate are often used in manufacturing mini-fridges due to their strength, durability, and thermal insulation properties.",gpt-3.5-turbo-0301,4e9b862c216d84707f2c8d3ad372395f,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09097,"In this part of the program, running is incorporated in the form of High-Intensity Interval Training (HIIT) and longer endurance runs.",gpt-4-0314,edcb8ab302d910ea35b9518b027393c4,,,,,,False,False,True,False,False,False,21,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02673,These adapters will occupy a PCIe slot on your motherboard and provide you with additional M.2 sockets.,gpt-3.5-turbo-0301,594dbcfa1f0ec132f22608281c2e1ef3,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09562,"Harassment can occur in the form of “eve-teasing” or catcalling, but a subtle shift in mindset and behavior can make all the difference.",gpt-4-0314,adb6297aa9a701360044e9f35f27c20c,,,,,,False,True,False,False,False,False,23,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-07030,Recovery duration: Allow adequate time (usually 1 hour) for the cells to recover and express the antibiotic resistance marker.,gpt-4-0314,6b99cab077e391a54ed463e420c46e0c,,,,,,False,False,True,False,False,False,19,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07700,"While many might be tempted to kickstart their journey in a whirlwind of sightseeing missions, it's essential to allow yourself some time to acclimatize to the Moroccan way of life.",gpt-4-0314,072ace4e97e0acf594a8091f85efb196,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04424,"Remember, not all games at the mentioned websites may support controllers.",gpt-4-0314,496ca89dfad1e1334c63528e6005e0e3,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09340,"""Scarlett had a way of making people feel both drawn to her and wary of her, as if they sensed the danger of being too close to such a tempestuous spirit.""
+
+9.",gpt-3.5-turbo-0301,6e5760fc4aa35125dc2197d310aa2e90,,,,,,False,False,False,False,False,False,32,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02869,"Then, we return the value of `result` from function 'a'.",gpt-4-0314,f73d8bddc9ff8698c09bd0682f7d3fd9,,,,,,False,False,False,False,True,False,10,False,False,contains_code,REVIEW,Pending,,,
+WC3-07732,The tickets are easily available at the train stations and can be purchased online at ONCF's official website or using the ONCF App.,gpt-4-0314,24994375b9a6a6f6dd0ac56caa86175e,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04059,"Overall, this seems to be a custom ""chip"" or ""tag"" UI component that can be used as part of a group (ChipGroup), where each chip can be checked or clicked.",gpt-4-0314,6271399959dacc4df83ffc9347a1a6fb,,,,,,False,False,True,False,False,False,30,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-03831,"The `get_part(""leftArm"")` function call gets the Lua table that represents the left arm part of the Minecraft character model.",gpt-3.5-turbo-0301,35f33290f1d050f6a1e09ccdb0469ef7,,,,,,False,False,True,False,True,False,19,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-04932,"Please let me know what you would like to create an image of, and I will try my best to assist you with ideas or concepts for your drawing.",gpt-4-0314,5c703b7e08cc504195f84976fd7d7f3c,,,,,,False,False,False,False,False,True,29,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-04977,"I encourage my students to ask themselves, ""Is it good art?",gpt-4-0314,6fd2ed139abdaa9f494a688a0d57aba6,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05682,"Pacing around your room to increase your daily steps is generally not harmful to your joints, especially if you have healthy joint function.",gpt-4-0314,c5acf3d3116010e4319029e8138a3765,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03038,Open the terminal on your FreeBSD system.,gpt-3.5-turbo-0301,468d36e4644b30e27b56e6b0d86787df,,,,,,False,False,False,False,False,False,7,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07755,"To resolve this issue, you should ensure the driver object is properly initialized and is an instance of a webdriver, e.g., webdriver.Chrome().",gpt-4-0314,7426ba8d40fec469e78a555f4ee8ea3d,,,,,,False,False,True,False,False,False,22,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09367,"However, it's worth noting that some tourists, particularly those who appear to be inexperienced or gullible, might become targets for scammers, vendors, or petty criminals.",gpt-4-0314,2251eb3a9ddea5f01e27d756ca657413,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05697,Remember to always personalize and monitor your insulin doses under your doctor's guidance.,gpt-4-0314,c5acf3d3116010e4319029e8138a3765,,,,,,False,False,False,False,False,True,13,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-01468,"""Wonders of the Lens: Explore Our Meticulously Curated Collection of Photography Prints""
+9.",gpt-4-0314,02097f6a3b3425c28a193a5a0ccb3d96,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02556,The German battleship Bismarck had an unexpected guest—a stowaway black cat named Oscar.,gpt-4-0314,1292edc97c43e4de204605f240171ed2,,,,,,False,True,False,False,False,False,13,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08207,It is a more formal and polite way of asking about someone's well-being.,gpt-3.5-turbo-0301,51dfb1b4f5e46aa93ee62fee038a3a9a,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07873,AI techniques have also been employed in the localization domain to achieve high real-time performance \cite{wan2022real}.,gpt-4-0314,1d809b96724a87d922b03f634d022273,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02387,"In conclusion, the web has certainly changed the way we access and consume information, but it is unlikely to ever fully replace printed books as the primary source of knowledge.",gpt-3.5-turbo-0301,19adacadb77fced107f0cfde624a5912,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03057,"Instead, you can use the following command to list all the available ports on your system's SATA/SAS HBA:
+
+```
+dmesg | grep ahc | grep -i ports
+```
+
+This command should output the number of available ports for the HBA.",gpt-3.5-turbo-0301,468d36e4644b30e27b56e6b0d86787df,,,,,,False,False,False,False,True,False,40,False,False,contains_code,REVIEW,Pending,,,
+WC3-00549,"Disconnect users experiencing issues with CRM access
+c.",gpt-4-0314,5cb9e1bf5399b8dcebacff9d6168ec5d,,,,,,False,False,False,False,False,False,8,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09883,"For the seekers of adventure, knowledge, and enlightenment, these mountains offered a journey like no other—a touch of eternity within the ephemeral world beyond.",gpt-4-0314,9c7ab3b292140809f9cb07f3ffe2a42f,,,,,,False,True,False,False,False,False,24,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06785,"- [x] Provide appropriate errors and help messages, and guidance for a customer.",gpt-4-0314,1e583ec10c28dc2b6f2c77c1f8c27e2b,,,,,,False,False,False,True,False,False,13,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-00749,"In order to read messages from a public Telegram channel you're not an admin of, you can use the `TLSharp` library.",gpt-4-0314,86cf9a805ca2106b3037664413410aef,,,,,,False,False,False,False,True,False,21,False,False,contains_code,REVIEW,Pending,,,
+WC3-07522,"Doctorow, a renowned American author known for other works such as ""Welcome to Hard Times"" and ""The Book of Daniel,"" which was nominated for a National Book Award.",gpt-4-0314,8af7161bcd8cb7033d661ca1bd014e80,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04817,"Biochimica et Biophysica Acta (BBA)-Molecular Basis of Disease, 1864(4), 1010-1023.",gpt-4-0314,1321a93efcd76dd57de6b3bf1958aa26,,,,,,False,False,True,False,False,False,10,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00153,"- Corporate attire is required, and it should be appropriately styled and matching in color.",gpt-3.5-turbo-0301,4546bf32c62c235800e09307918e40f3,,,,,,False,False,False,True,False,False,15,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-06771,"To further troubleshoot the issues encountered in the study and optimize results, the following steps were considered:
+
+1.",gpt-4-0314,355d3950d94bde1869b4406003af0bf4,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10193,“What say you of those who lie with their own gender?” the Pharisee asked.,gpt-4-0314,7fb3af8a8aaa18eede1b6a005e3d50b1,,,,,,False,True,False,False,False,False,14,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08219,"If you want to synchronize data between your Node.js application and Microsoft SQL Server, you can use a package like ""sequelize"" or ""typeorm"".",gpt-3.5-turbo-0301,4c623a30daefcedc1512753b604ae8f7,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05379,"👽: Sure, here is the Java code equivalent of the Kotlin code you provided:
+
+@PluginDescriptor(
+    name = ""Bank Setups"",
+    description = ""Allows saving and loading bank setups.",gpt-3.5-turbo-0301,58941ad4628263fb35c6b2967cd8ccc3,,,,,,False,True,False,False,False,False,27,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08226,The `sequelize.sync()` method returns a Promise that resolves when the synchronization is complete.,gpt-3.5-turbo-0301,4c623a30daefcedc1512753b604ae8f7,,,,,,False,False,True,False,True,False,13,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-08556,"For the Culture Connoisseur
+
+If immersing yourself in Morocco's vibrant culture is your top priority, then visiting during one of its captivating festivals should be on your itinerary.",gpt-4-0314,e8fa890f242ecddda1eb6ec24f0d8f75,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01692,"Buon appetito, you irresistible cook, you!",gpt-4-0314,432e29c7564f4b96a246ee6dcd4c484d,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-10084,"Among the championship contenders were Kim, the heroic and honorable Tae Kwon Do fighter, and his master, Gang Il, a proud and fun-loving individual.",gpt-4-0314,b5429c08646c04d3708eef97faafc1f5,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04438,This makes sense intuitively because drawing a Queen first affects the remaining deck and therefore the probability of drawing a Jack as the second card.,gpt-4-0314,f45134c2cd2d15f60a5e3eb42fcebb19,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09198,Carry hand sanitizer and wet wipes for situations where you might struggle to find clean water to wash your hands.,gpt-4-0314,2682d8a7d1f7b33674d833f0fb3d9077,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09656,The oxidizer that burns a greenish-yellow color is typically identified as Barium Nitrate (Ba(NO3)2).,gpt-3.5-turbo-0301,4da84d67939704effc8f5c4b102b494f,,,,,,False,False,True,False,False,False,14,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-05808,"By being responsible for my actions and trying to make them positive, I'm helping the universe as a whole.",gpt-4-0314,37bf620d248a7f847fbf8a24e5236b83,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05681,"x = y
+(0.9 * s) + (0.1 * (1 - t)) = (0.7 * t) + (0.3 * (1 - s))
+
+Reformat the equation:
+
+0.2 * t = 0.6 * s
+t = 3 * s
+
+Consider a variable r = 1 - s - t, which represents the remaining probability space.",gpt-4-0314,31544bcd63ce0a9ece8c1926ef7f8992,,,,,,False,False,True,False,False,False,53,False,True,contains_dialogue; too_long,REVIEW,Pending,,,
+WC3-04100,"The night is young, but their love is eternal.",gpt-4-0314,a5644297ee8f21ff0c91582a3e5dba79,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02500,The momentum before the collision should be equal to the momentum after the collision.,gpt-4-0314,aa015ef81823a5e88cdb2de4a801e72f,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04198,"So, immerse yourself in these heartwarming captions and let the world know about the love and happiness witnessed on the blissful day that brought two people together to start a journey for a lifetime.",gpt-4-0314,492675918573721e596793778fda3d71,,,,,,False,False,False,False,False,False,34,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03655,We can obtain the length of vector c using the Law of Cosines.,gpt-4-0314,b383c4c79cb193a8150eb38a2d85d5f5,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04876,"France:
+   - FUN-MOOC (https://www.fun-mooc.fr/) by France Université Numérique
+   - OpenClassrooms (https://www.openclassrooms.com/)
+
+4.",gpt-4-0314,c52991c62098470e1ca12a010fdd2c35,,,,,,True,True,True,False,False,False,12,False,False,contains_url; contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-02964,"That's the only thing'"" (Brown 5:30-5:40).",gpt-4-0314,f4e60bb82bb92407fa79852164df47fb,,,,,,False,False,True,False,False,False,6,True,False,contains_dialogue; too_short,REVIEW,Pending,,,
+WC3-09791,"Morocco awaits with open arms — and now, you do too, with eyes wide open.",gpt-4-0314,edf4b55a063f469fce3c0b9271c66809,,,,,,False,True,False,False,False,False,15,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-10157,"Veronica was already at the Riverdale café, sipping on a unicorn frappuccino and laughing with Reginald Snobbington, the richest man in town.",gpt-4-0314,32335d6c3690ab970ab2d991b3af8d45,,,,,,False,True,False,False,False,False,22,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04183,"Please note that finding a motherboard that exactly fits all your criteria may be challenging, as some of the requirements are more specialized and cater to specific applications, such as IPMI support.",gpt-4-0314,4daa875058bcbac13bc520ba827daed6,,,,,,False,False,False,False,False,True,32,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-05045,"You will need to create a UUserWidget class, instantiate it when the AGameplayAbilityTargetActor_GroundTrace starts targeting, and remove it when targeting ends (i.e., on confirm or cancel).",gpt-4-0314,0f2e9a7e6e314649c183214254873d0e,,,,,,False,False,True,False,False,False,26,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04376,"The earliest programming language was Fortran, which was developed in the 1950s.",gpt-3.5-turbo-0301,4589d2e5025f2cb04a2ded8ec46d84f7,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03451,A higher efficient frontier curve indicates better performance (higher expected return or lower risk) for that specific strategy compared to the others.,gpt-4-0314,0e9d7f2ce5356ef35d15d4a437d33acd,,,,,,False,False,True,False,False,False,22,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-10170,It seemed that Fluffybutt had escaped an evil warlock who wanted to steal its magical horn.,gpt-4-0314,32335d6c3690ab970ab2d991b3af8d45,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10132,The best way to soak up the city's spirit is to stay in a traditional riad—a Moroccan house with an interior courtyard.,gpt-4-0314,bbf5aeb979c41dba933fd50761b71a65,,,,,,False,True,False,False,False,False,22,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-10436,"The chi-square test compares the observed frequencies in each category to the expected frequencies that would occur if the two variables were independent, meaning there is no association between them.",gpt-4-0314,c0f6216ea6537dbf96adb404abd6ca2d,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09600,"In one corner of the huge playground, the college wrestling team was preparing for their next competition, sweat dripping from their brows as they flipped and tackled each other on the mat.",gpt-4-0314,40e0951fd20043e46fa70060a37943c4,,,,,,False,False,False,False,False,False,32,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08582,"Desert (Sahara): During the day, the region can experience blazing heat, whereas nighttime temperatures can be surprisingly cool year-round.",gpt-4-0314,e8fa890f242ecddda1eb6ec24f0d8f75,,,,,,False,False,True,False,False,False,19,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02690,"Question 3:
+
+In Bertrand competition, firms compete on price, and they set their prices equal to their marginal costs (MC).",gpt-4-0314,760974b1d849fd368c0886b2a19a9adf,,,,,,False,False,True,False,False,False,20,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07594,They were also the technical lead for various large capital projects ($100M+)—activities that involve evaluating the costs and benefits of the investments from both technical and economic perspectives.,gpt-4-0314,9ea997f01c38c52622eb1b7779d2e8d7,,,,,,False,True,True,False,False,False,28,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-00981,"Hye-Joo (almost choking on her laughter): Okay, I did it!",gpt-4-0314,0cd2e00a6b48fd18db739ea7180cbd83,,,,,,False,False,True,False,False,False,10,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08300,"With our comprehensive guide in hand, you're now equipped to navigate the wonderful world of Moroccan buses – all aboard on this magical ride!",gpt-4-0314,c9fdedb0e222c9251e5fab2b0784240c,,,,,,False,True,False,False,False,False,24,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-09290,"Ensure you bring a quality camera to immortalize those instants of awe, whether it’s a DSLR or a reliable smartphone with a great camera.",gpt-4-0314,d5553145cc9808e4d1937ea68fd63565,,,,,,False,True,False,False,False,False,24,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-05314,"Make sure to replace the placeholders (""your_unique_shortcode"", ""your_theme_options"", etc.) with the appropriate values according to your specific settings and preferences.",gpt-4-0314,e78d83c168c576d65cbb032f647d4c1f,,,,,,False,False,True,False,False,False,20,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-05002,"Add this code at the beginning of the CustomerDashboardForm.cs class:
+
+```csharp
+private BindingSource bindingSource = new BindingSource();
+```
+
+3.",gpt-4-0314,855ba9c539f2ceb0ba13668a9d7ce7a0,,,,,,False,False,True,False,True,False,19,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-00737,We investigated the biological functions of the differentially expressed genes (DEGs) through the use of Gene Ontology (GO).,gpt-3.5-turbo-0301,b792f7c5c598351b042fe256ecee7ce2,,,,,,False,False,True,False,False,False,18,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-10278,"It is difficult to simplify this code while preserving its functionality, as it is written in a highly obfuscated manner using many bit shifts and nested lambda functions.",gpt-4-0314,174b95db63d897a8fc8da86a21892637,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06908,"It is important to do thorough research, consult with a financial advisor, and consider the risk factors before making any investments or decisions related to the cryptocurrency markets.",gpt-4-0314,f7e12642d18b6185afe54d9d40acff9e,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09227,"Let's find words that have the /t/ sound like ""tree"" and ""tooth.""
+
+All: (looking around and pointing) tree, tooth!",gpt-4-0314,916c554dcdfeee80c790d0a2a486aff3,,,,,,False,False,True,False,False,False,19,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09300,"A) 
+H:C::N
+B) 
+H-C≡N
+C) 
+H-C-N
+D) 
+None of the above
+
+5.",gpt-3.5-turbo-0301,861369ccf632f859b3aee61d0ad7216d,,,,,,False,True,False,False,False,False,12,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-01808,"The scent of slow-simmering tagines, the vivid colors of mounds of delicate spices, and the sound of sizzling meat on an open flame—these are the symphonies that capture the essence of Moroccan food.",gpt-4-0314,8e1b239e72a1d4ddb53ca46f5bdaef0b,,,,,,False,True,False,False,False,False,33,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-02319,"If you have any questions or need assistance, feel free to ask!",gpt-4-0314,d3f1bf209db4b2be153f5e029e831407,,,,,,False,False,False,False,False,True,12,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-10396,- Airbnb and Booking.com for finding suitable accommodations.,gpt-4-0314,81f3bc9c077fd43228e92cbb64b20a25,,,,,,False,False,False,True,False,False,8,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-00248,"For instance, the OpenAI GPT-3 model, which I am based on, has different context lengths depending on the prompt type and API configuration.",gpt-3.5-turbo-0301,3151d6c2237cfee305970758cda3f99f,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06853,A ligation reaction was set up using a 1:1 ratio for cut genomic Top10 DNA (insert) and cut plasmid pUC19 (vector).,gpt-4-0314,508a05e0eb372f20f1f41bdbb81c8269,,,,,,False,False,True,False,False,False,21,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07580,I am confident that my experience in analyzing data trends and synthesizing actionable insights would prove invaluable in optimizing user growth on Nextdoor's platform.,gpt-4-0314,9ea997f01c38c52622eb1b7779d2e8d7,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06748,"The person who was found last will be ""it"" for the next round, and the game can continue with different players choosing flashlights from the container.",gpt-3.5-turbo-0301,2d8c69dbd4c64e57c84f26c81057241a,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10392,"Essential apps to download include:
+
+- XE Currency for exchange rate calculations.",gpt-4-0314,81f3bc9c077fd43228e92cbb64b20a25,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06967,Die Besitzenden werden reicher und die Armen ärmer.,gpt-3.5-turbo-0301,c321d9d3209e1c01f5957abec8e6da88,,,,,,False,True,False,False,False,False,8,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04397,"As an AI language model, I can assist you in writing a proposal.",gpt-3.5-turbo-0301,b885188d8ff0266175a2c3b5670dc040,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01505,"Metamorphosis: embracing change and growth, allowing ourselves to transform into the best version of ourselves.",gpt-4-0314,ed60aa62a2df21a38cbe1bec7d294801,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03478,"The relation between ozone depletion and skin cancer rates
+
+IV.",gpt-4-0314,20c5699104deadb672c04b9505c72fbe,,,,,,False,False,False,False,False,False,10,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01397,Let me know if you have any other ideas or changes you'd like to see!,gpt-3.5-turbo-0301,4963e01c2a3749b756d6f4623f4e3e4b,,,,,,False,False,False,False,False,True,15,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-10642,"Traditionally made with lamb or beef, these succulent meatballs are infused with a mouthwatering mix of spices such as paprika, cumin, and coriander.",gpt-4-0314,f92059b0c4d078acddd6efcc9a3a261a,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02028,"The palace's open courtyards, lush gardens, and delicate stuccowork left me in awe as I meandered through its halls, unearthing a mélange of Andalusian and Moorish influences.",gpt-4-0314,65f2330fa945516f02f568eac686b8b1,,,,,,False,True,False,False,False,False,27,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-03554,Set up a new Express project using `npm init` and then install Express using `npm install express`.,gpt-4-0314,91d4e87431bcf91795e3f44d496f2b9c,,,,,,False,False,False,False,True,False,17,False,False,contains_code,REVIEW,Pending,,,
+WC3-08766,(Aarti looks at the Gulab Jamun and picks up the plate.,gpt-4-0314,7b97ab1cf7178c1f6de91453eee84d70,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01888,"Tegelikult on minu õige aeg teostada edasi oma ettevõtlikku hinge, millega olen alati olnud seotud keskkonnateadlikuse edendamisel.",gpt-3.5-turbo-0301,266576aca55286f6b8891f00cccb7027,,,,,,False,True,False,False,False,False,17,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-05986,"Pray regularly: Perform your daily salat prayer (obligatory prayer), and try to do additional voluntary prayers.",gpt-3.5-turbo-0301,a1b090e1ac5c66acbf8686a3e63a9176,,,,,,False,False,True,False,False,False,16,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01333,The main focus is on space heating or providing hot water.,gpt-4-0314,55270e45d881c997d705ae2eaec813b0,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09490,Older lady: (suspiciously) What's that smell?,gpt-4-0314,fb6eed391fa5f3ae74500654f02772be,,,,,,False,False,True,False,False,False,6,True,False,contains_dialogue; too_short,REVIEW,Pending,,,
+WC3-01377,The if-else statement checks the value of `select` and sets the output accordingly.,gpt-4-0314,f714bea1fb69d8bfcad29cd28209ad13,,,,,,False,False,False,False,True,False,13,False,False,contains_code,REVIEW,Pending,,,
+WC3-01262,"-- A painting created with oil paints on canvas, capturing the elusive and dreamlike quality of the scene, with a focus on the texture of the cabinet and the intricate details of the artifacts.",gpt-3.5-turbo-0301,77b598b472fc898a671422f3fb8557eb,,,,,,False,False,False,False,False,False,34,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04714,Keep in mind that these rankings can vary based on the source and data may be a few years old.,gpt-4-0314,43f07f6a89433c566846ce96a7223081,,,,,,False,False,False,False,False,True,20,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-01752,"Here are two more puns for you:
+
+- ""I tried using a Zettelkasten to organize my thoughts, but I kept forgetting which note I put where.",gpt-3.5-turbo-0301,18428e361d58cb8792b4281d26c86828,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10458,"Optimize the product title and description with relevant keywords from the list you provided, such as ""Heavy-duty Hexagonal Pull-up Bar for Home Gym and Fitness Equipment (200kg Support).""
+
+2.",gpt-4-0314,6b67b7ee9ede264df67cfb023cfbb79d,,,,,,False,False,True,False,False,False,29,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08544,"Although the nights can be brisk, the daytime temperatures are typically mild across the country.",gpt-4-0314,f72a528e402f0461f09ae895c64d00de,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01447,"With a diverse palette of materials, colors, and styles to choose from, you'll find the ideal frame to encapsulate your chosen print and harmonize with your interior décor.",gpt-4-0314,02097f6a3b3425c28a193a5a0ccb3d96,,,,,,False,True,False,False,False,False,28,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-00832,"[Healing Rain Priestess]
+In a tropical rainforest setting, a serene Healing Rain Priestess stands amid a downpour, with vibrant foliage and cascading waterfalls in the background.",gpt-4-0314,68fe2b03dd9bd71e0378b3d839fb068b,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07949,"GPT-4 has not been released yet, and its capabilities are not fully known.",gpt-3.5-turbo-0301,55d941c0191e4f8cd9c17fd01ef9d3e3,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10041,"As this antagonistic force threatens to tear apart the group, the characters must dig deep within themselves, using their wits, courage, and strength to overcome this insurmountable obstacle.",gpt-4-0314,64382a52f474f6da3b7ff6b23efcf8a6,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02648,"# (original import statements and helper function definitions)
+# ...",gpt-4-0314,e8eaf9da0d8268882a17417dcbaff54c,,,,,,False,False,True,False,True,False,10,False,False,contains_dialogue; contains_code,REVIEW,Pending,,,
+WC3-09297,What is the formal charge of the nitrogen atom in the Lewis structure for the molecule NH3?,gpt-3.5-turbo-0301,861369ccf632f859b3aee61d0ad7216d,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03988,"The degree can be in many different fields like science, history, business, education, or health care.",gpt-3.5-turbo-0301,1651b81ee783111a5e19c9e32888605e,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05563,This value will be used to calculate elapsed time.,gpt-4-0314,22e1ce87b4e323e2e51803efd24d3e35,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00417,It seems like there's still an issue with the sizes of the tensors in the exported model files.,gpt-4-0314,a65d47877ca68de350e156579f9a5f2c,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07962,Her internal conflicts might have also affected Carl and the family's overall stability.,gpt-4-0314,0ca480d8b9ff542c95db53e735a5f455,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06129,"Here is a brief overview of some notable examples:
+
+1.",gpt-3.5-turbo-0301,c1c4aac6fc57107d3450032bd58dcc88,,,,,,False,False,False,False,False,False,10,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06229,"2- Interventions for patients with sleep apnea – A systematic review and meta-analysis
+
+Key characteristic: This paper is a systematic review and meta-analysis of interventions for patients with sleep apnea.",gpt-3.5-turbo-0301,7982e63952e8183a30c43e25d8325639,,,,,,False,True,False,False,False,False,30,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04300,With so much to explore in Morocco—from the tantalizing souks in Marrakech to the tranquil blue city of Chefchaouen—your excitement is understandable.,gpt-4-0314,0b3a51654c1168121de040b1dc0e06c6,,,,,,False,True,False,False,False,False,22,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-01039,"Breadth of knowledge: Acquire a well-rounded understanding of literature, arts, history, and various academic fields, fostering intellectual curiosity and cultural appreciation.",gpt-4-0314,9774f23fd7f412df6b0bfc496029b50b,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05079,"If the reference is not set or invalid, CreateWidget will fail and return a nullptr.",gpt-4-0314,0f2e9a7e6e314649c183214254873d0e,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02215,"""Today, I am grateful to celebrate a love as pure and true as theirs.""
+12.",gpt-4-0314,a0e6c5146c9377883e53007a2813e4e4,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10269,"Here are three simple tips to help you choose the best insurance provider for your Moroccan adventure:
+
+1.",gpt-4-0314,ade54ef5837a05f24c39c39a91d9b1bf,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01224,"Caligari's tent, only to discover Cesare lying motionless on the floor—an apparent suicide orchestrated by Dr.",gpt-4-0314,186fbc6f608092f59396939d5bc916c5,,,,,,False,True,False,False,False,False,16,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06097,I appreciate your patience and understanding.,gpt-4-0314,8e3c5a7bc2f4367e3accd9102c4a74ea,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-02741,Apparent resistivity is an essential parameter because it combines both the signal response due to the subsurface resistivities and the survey's geometry.,gpt-4-0314,708372e34f776417aefb7d69f49343ba,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01169,"Example: You have 9 balls, all identical in appearance, but one of them is heavier.",gpt-4-0314,94305491fcc4bc46d419429f5660b174,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01720,"{Apollodorus Epitome}, id: {248}
+
+Description: A poem that describes the shield of the Greek hero Heracles (Hercules).",gpt-3.5-turbo-0301,5ff36a357f7f020b1c9ee22daa863d5d,,,,,,False,False,True,False,False,False,17,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-10622,"Couscous
+
+When visiting Morocco, you simply must start with couscous – the national dish, beloved by locals and visitors alike.",gpt-4-0314,f92059b0c4d078acddd6efcc9a3a261a,,,,,,False,True,False,False,False,False,20,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04251,Collect data: Record the frequency measurement of the string for each diameter tested.,gpt-3.5-turbo-0301,2295ae7cde669adb754be6da046baf4b,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01362,"HIIT cardio | 400 | Green Juice (kale, spinach, apple, ginger) |
+|     | Lunch: Grilled chicken, brown rice, steamed vegetables |500 | 30 min.",gpt-3.5-turbo-0301,b713999881deec12e895ee31cf6df2a4,,,,,,False,False,True,False,False,False,25,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04964,"Now we can calculate the frequency:
+
+ν = (k * q * Q / (2 * h * r).",gpt-4-0314,6f6a054fb3e132b12975faff301b988d,,,,,,False,True,True,False,False,False,19,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-03946,"UPDATE texts SET `description`=""Politics is a seminal work of political theory exploring several key topics such as the nature of political communities, different types of government and the values that underpin them.",gpt-3.5-turbo-0301,e4ee3bc6cb5c46a7dafa838af0c0f1f5,,,,,,False,False,False,False,True,False,32,False,False,contains_code,REVIEW,Pending,,,
+WC3-04545,"For the second Mushkin Pilot-E SSD, it is not necessary to choose an adapter that fits in an x1 slot specifically.",gpt-4-0314,40414995a55a9615cc6c41ce444c5ba7,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00123,The calculation N * 6.25 simply means multiplying a number (represented by the variable N) by 6.25.,gpt-3.5-turbo-0301,92a2acd9a426808e1bf476b6b01d480d,,,,,,False,False,True,False,False,False,17,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00229,"魏建辉表示，成立于2009年的阿里巴巴数字科技和智能业务部门——云智能集团也有可能最早上市，因为它是“阿里巴巴整个业务发展背后的基本驱动力”。
+在评估IPO前景时，iiMedia的张说，应考虑两个因素：该业务部门的财务业绩和对资本投资的需求。
+他说：“如果这个业务部门有良好的收入和利润记录，并且需要大量的资本投资，那么市场会给予其更好的评估，这意味着母公司希望它吸引公共资金推动业务增长，而不是自己投资。”",gpt-4-0314,2bbefd0c43ed0165c2a9786e93f123b6,,,,,,False,True,False,False,False,False,3,True,False,contains_non_latin; too_short,REVIEW,Pending,,,
+WC3-08795,"Lucinda, similar to a feline with a temper, reaches for a nearby pot of gravy and, with a graceful movement, pours just a spoonful of it onto Charlene's head.",gpt-4-0314,849293a7b93f18fda1ef518951a7dd30,,,,,,False,False,False,False,False,False,29,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03001,Let's focus on promoting positivity and respect towards all individuals regardless of their appearance.,gpt-3.5-turbo-0301,40acea5045e44b9ce1a20f6c2174ebde,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04127,"From ""I do"" to ""let's dance"" – together in love.",gpt-4-0314,a5644297ee8f21ff0c91582a3e5dba79,,,,,,False,True,False,False,False,False,10,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-00468,"As Father Matteo struggles with the moral dilemma presented by the dagger, he seeks counsel not only in prayer but also from his fellow priests and the Holy Scriptures.",gpt-4-0314,f323b57127bb5dca15e49aded8f5a545,,,,,,False,False,False,False,False,False,29,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04160,"To resolve this issue, you can first verify if the exported model tensors have the correct size by printing the shapes of tensors during the export process.",gpt-4-0314,97db309898efd3ed925260a0867ca6fc,,,,,,False,False,False,False,False,False,27,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01615,"Consequences for Arkansas Territory: Analyzing how these policies led to population growth, establishment of new settlements, and the transition from territorial status to statehood for Arkansas.",gpt-4-0314,5a32891fad1452ec106c78e3a753246b,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05573,"```lua
+events.POST_RENDER:register(function (delta, context)
+    ...",gpt-4-0314,22e1ce87b4e323e2e51803efd24d3e35,,,,,,False,False,True,False,True,False,5,True,False,contains_dialogue; contains_code; too_short,REVIEW,Pending,,,
+WC3-10367,Every gasp for air was stolen away from him.,gpt-4-0314,8025958d0331e9b9a1236f07e64c2866,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07019,"Be sure to use the correct agarose gel concentration, minimize exposure to UV light, and use a proper clean-up kit to maximize DNA yield and purity.",gpt-4-0314,6b99cab077e391a54ed463e420c46e0c,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09314,"a) BH3
+b) H2O
+c) PF5
+d) BeCl2
+
+4) How many lone pairs of electrons are there on the central atom of the Lewis structure for ammonia, NH3?",gpt-4-0314,139ed414ac18c26700f3b3f26d400379,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09230,Danny: I can't wait to learn more sounds!,gpt-4-0314,916c554dcdfeee80c790d0a2a486aff3,,,,,,False,False,False,False,False,False,8,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06562,"It generates trading signals based on the sentiment score (if negative, short; if positive, long) and analyzes the effectiveness of the sentiment-based strategy compared to a buy-and-hold strategy.",gpt-4-0314,18366fe9f2c832198a4216d677b675f4,,,,,,False,False,True,False,False,False,28,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04512,"2 x PCIe 3.0 x16 slots (x16 or dual x8 mode)
+2.",gpt-4-0314,40414995a55a9615cc6c41ce444c5ba7,,,,,,False,False,True,False,False,False,12,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07308,"We know that the initial concentration of HC3H3CO2 is 1.2 M, and the pH of the solution is 2.09.",gpt-3.5-turbo-0301,1fd54ece31fe13a059837ab221ed8964,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08668,Aunt Faye lifts it and pours it over Keisha’s head.,gpt-4-0314,574408820417da162608d8860776bb65,,,,,,False,True,False,False,False,False,10,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08130,"""You mean the day we spent fishing, with a cooler full of your mama's PBR?""
+
+""Yup.",gpt-4-0314,1a9c528df3f2f2bd0d587c19a0bc6ba1,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05199,"server = {
+    'ip': os.getenv(""SERVER_IP""),
+    'user': os.getenv(""SERVER_USER""),
+    'port': os.getenv(""SERVER_PORT""),
+    'pass': input(f'password for {os.getenv(""SERVER_USER"")}: ')
+}",gpt-4-0314,c9cf5e97385f9041bbf40727401c4e61,,,,,,False,False,True,False,False,False,15,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00339,"This limit is based on the constraints of GPT-3, which was trained with the ability to handle sequences up to 4096 tokens in length.",gpt-4-0314,e0bf6d3518e52ddee95a93bc086066ce,,,,,,False,False,False,False,False,False,24,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02987,"Then, you can call the ""getter"" to obtain a reference to function `b`.",gpt-4-0314,4eafdefebe2edb32a4d98b8d7f453adb,,,,,,False,False,False,False,True,False,13,False,False,contains_code,REVIEW,Pending,,,
+WC3-07116,"Based on what you’ve told me, it’s possible that you could be experiencing symptoms of a mood disorder like bipolar disorder or major depressive disorder.",gpt-3.5-turbo-0301,c03faca0ccaecc3fa89d11ca2277ce9e,,,,,,False,True,False,False,False,False,25,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-04502,"It seems the response from the server doesn't contain the ""data"" key, which is causing the KeyError.",gpt-4-0314,dd42a864f91ddaaeafbc45667656f3b8,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08796,"LUCINDA
+(scolding)
+You're asking for it, Charlene!",gpt-4-0314,849293a7b93f18fda1ef518951a7dd30,,,,,,False,False,True,False,False,False,7,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07821,"Risking everything, Tom faces his demons, finding a sense of redemption and purpose in the process.",gpt-4-0314,d1cfafadb8be6207d594882863821580,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01114,"The research methodology comprises the following steps:
+1.",gpt-4-0314,895ca718798724491ba8114f1576486a,,,,,,False,False,False,False,False,False,8,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06308,They remember details about you and bring them up in conversation.,gpt-3.5-turbo-0301,fd89222a11fb2d45d1219db24ebeea01,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06471,"Overall, while there were some schools for girls in medieval Europe, education for women was not as widespread or valued as it was for men.",gpt-3.5-turbo-0301,7802a0b4d36de33fd56248b9dc6b87f5,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01652,"id: 248
+
+Description: Hesiod Shield of Heracles is a short epic poem that tells the story of Heracles (Hercules) and his battle with the river god Achelous.",gpt-3.5-turbo-0301,b4d66c9fcea969f2161cb279b30ef7e7,,,,,,False,False,True,False,False,False,27,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00038,Players must recruit and train Operators to fight against infected creatures and restore order to the world.,gpt-3.5-turbo-0301,701c08af351ef293dabf3e8d415c793b,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07730,There are two classes of travel – First Class (A) and Second Class (B).,gpt-4-0314,24994375b9a6a6f6dd0ac56caa86175e,,,,,,False,True,True,False,False,False,14,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-09255,"As Morocco's attractions span from ancient markets (like the streets of Fez) to sweeping Saharan landscapes, you don't want to miss a single photo opportunity.",gpt-4-0314,6b354b56aeac969276b6806e3b5f997d,,,,,,False,False,True,False,False,False,25,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00414,"The embodiment of duality thanks him, assuring Matteo that the souls he saved will find peace and redemption in the alternate world, forever protected from the horrors of the plague.",gpt-4-0314,9b146050e86de9da7c99b899f7855df5,,,,,,False,False,False,False,False,False,30,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08898,"A pesar de la existencia de partidos políticos y procesos electorales formales, el partido gobernante Rusia Unida ha mantenido su dominio en la Duma durante años.",gpt-4-0314,1273dc82ad655f8a7caa44bf8362690f,,,,,,False,True,False,False,False,False,26,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-02992,Let us maintain professional and appropriate behavior while communicating.,gpt-3.5-turbo-0301,2e3230d654009dc33d12e6adb179a0c7,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08515,Luciana GASPS and reaches for the PLATE OF CHILAQUILES to shield herself in a knee-jerk reaction.,gpt-4-0314,59592d669b23b75896c7370f1a76fdda,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09419,Bella's laughter rang out over the noise of the gathered crowd.,gpt-4-0314,f609014129bb4b60fbe5df2b741202dc,,,,,,False,False,False,False,False,False,11,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00936,"- Engage in complex strategic games and competitions, such as chess or poker.",gpt-3.5-turbo-0301,0f694aa5f050b145e6671fec3c512bde,,,,,,False,False,False,True,False,False,13,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-00641,"You can follow this guide on how to create a bot: https://core.telegram.org/bots#3-how-do-i-create-a-bot
+
+2.",gpt-4-0314,f995a7a17e8c0c8492718f8c6ad5934d,,,,,,True,False,False,False,False,False,13,False,False,contains_url,REVIEW,Pending,,,
+WC3-04033,"Delight in the vibrant, colorful markets of Marrakech, unwind in the peacefulness of the blue city Chefchaouen or traverse the golden sands of the Sahara — all of this, visa-free!",gpt-4-0314,f1531dea6d3a960938b74bd1d8e1121a,,,,,,False,True,False,False,False,False,30,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-01765,"His portrayal of a loving, determined father who refuses to give up in the face of adversity is truly inspiring and memorable.",gpt-4-0314,66cd8e3222030ac13bc366bec6d37c65,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05357,"Renewable and Sustainable Energy Reviews, 14(8), 2072-2079.",gpt-4-0314,554d4d4dddeb458e12a42768652a0ee0,,,,,,False,False,True,False,False,False,7,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02189,"""Table settings and breathtaking moments – it's a guest's life for me!""
+20.",gpt-4-0314,a0e6c5146c9377883e53007a2813e4e4,,,,,,False,True,False,False,False,False,13,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06038,"Keep in mind that each API provider has their own unique policies and procedures, so working directly with their support team will yield the best results.",gpt-4-0314,f420a8c99618d7561ddcd37f51f4be12,,,,,,False,False,False,False,False,True,26,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-05491,"Employee (Hourly, Salaried, Performance)
+2.",gpt-4-0314,b0857ca8fb55b6a165165ca6e6725cca,,,,,,False,False,True,False,False,False,5,True,False,contains_dialogue; too_short,REVIEW,Pending,,,
+WC3-07767,"To control a webdriver instance from another Python program, you can use Selenium's built-in functionality to attach to a running browser session.",gpt-4-0314,7426ba8d40fec469e78a555f4ee8ea3d,,,,,,False,False,False,False,False,False,22,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08040,"The error occurs because the column name ""Appliance"" is not recognized in your table.",gpt-4-0314,1e7c6d486a6d97bd51f4ee603adab0a6,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06990,"However, it is important to note that dimples are a genetic trait, and people with prominent dimples can have a wide range of different facial and body features.",gpt-4-0314,729d6b77c016aaa2f853b4e169019f72,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02169,"Lena's Reversing for Newbies - This tutorial series introduces reverse engineering using OllyDbg, a popular debugger used in the field: https://tuts4you.com/download.php?list.17
+
+6.",gpt-4-0314,b2beecafba437d7a5c098361aeac5ada,,,,,,True,False,False,False,False,False,22,False,False,contains_url,REVIEW,Pending,,,
+WC3-01581,"The second if statement checks if `c` is high or if both `a` and `b` are low, and sets `y` to high if this is true, or low otherwise.",gpt-3.5-turbo-0301,0fcb632e60e176c72873b42abde1d003,,,,,,False,False,False,False,True,False,29,False,False,contains_code,REVIEW,Pending,,,
+WC3-02279,"""I Am Number Four"" (Lorien Legacies series) by Pittacus Lore: While the protagonist doesn't mimic powers, he is an alien with developing superpowers, and the story revolves around their conflicts with evil forces.",gpt-4-0314,61e72646f37b71a6579f19aed499401e,,,,,,False,False,True,False,False,False,33,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-06839,"It was found that the majority of physiotherapists reported treating patients with hypermobility (82%) and JHS (64%), but there was a lack of consistency in terms of the diagnostic criteria used.",gpt-3.5-turbo-0301,0b3352b800ae9f54332b4ae4ebb48a0b,,,,,,False,False,True,False,False,False,31,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00847,Here's a script for predicting oil prices using Bidirectional LSTM (BLSTM) on historical data in R programming language.,gpt-4-0314,db4590cdccab141ecfa407cdfa7b8ebc,,,,,,False,False,True,False,False,False,18,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-05335,"The README.md file for ""ImageScan"" project is as follows:
+
+# ImageScan
+
+ImageScan is an image recognition application that uses Artificial Intelligence (AI) to identify the content of any uploaded image.",gpt-3.5-turbo-0301,d60f20a2e3955035abfc723b7817acc2,,,,,,False,False,True,False,False,False,30,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-03992,"In the initial stages of the project, when we isolated genomic DNA and plasmid DNA, the concentrations of these DNA samples were found to be lower than desired (33.2 ng/µL for genomic DNA and 17.2 ng/µL for plasmid DNA).",gpt-4-0314,5f1bcc40936436973593cc62f35dc2d3,,,,,,False,True,True,False,False,False,39,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-10450,"- For clarity, you could specify what timezone you are in (e.g.",gpt-3.5-turbo-0301,c108fb65db0612d40d3d26dbbfbcdda4,,,,,,False,False,False,True,False,False,12,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-04204,Distortion: Apply a distortion plugin like Fruity Fast Dist or Fruity Blood Overdrive to add grit and warmth to the sound.,gpt-4-0314,aa60c778bd7442374cf69f48af294042,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07069,The railway provides an efficient and discreet way to move goods without disrupting the busy streets above.,gpt-3.5-turbo-0301,4312700badce0f401ba313cf30e007db,,,,,,False,False,False,False,False,False,17,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02393,"Once upon a time, there was a kingdom where a great castle stood tall and proud.",gpt-3.5-turbo-0301,af252377ff7cc9b21a9c495d72bac2e9,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02290,"After the progress bar is completed, the cursor will move to the next line before displaying ""Processing completed.""",gpt-4-0314,92d9c48ea88dd1a78af30e8c5dac7ac4,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07298,"Bengal tiger (Panthera tigris tigris) - found in India, Bangladesh, Nepal, and Bhutan.",gpt-4-0314,252d22108385b69705bceff4258da23c,,,,,,False,False,True,False,False,False,13,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01081,"""In our dealings with other nations, we yielded often to imperialistic ambitions"" 
+6.",gpt-3.5-turbo-0301,7923f55d6ae822cb64e67b6e7d0ea9f2,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03259,"Note down the scsi_host number, e.g., `host0`.",gpt-4-0314,ae5872a4ca3658c195d1c23fd34beae5,,,,,,False,False,False,False,True,False,7,False,False,contains_code,REVIEW,Pending,,,
+WC3-08747,"Aarti is visibly unhappy that Seema finished the last bit of her favorite dessert, Gulab Jamun.)
+
+Aarti: (Furious) Seema!",gpt-4-0314,7b97ab1cf7178c1f6de91453eee84d70,,,,,,False,False,True,False,False,False,19,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-02271,"In the book's climax, David confronts Steelheart in an epic battle, and the truth behind Steelheart's power and vulnerability is revealed.",gpt-4-0314,61e72646f37b71a6579f19aed499401e,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01369,"Heels to the Heavens - 25 reps
+
+Day 3:
+1.",gpt-3.5-turbo-0301,b713999881deec12e895ee31cf6df2a4,,,,,,False,False,False,False,False,False,10,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08537,"Summer (July to September) - Coastal Escapes
+
+While summer heat may deter some from visiting the bustling cities during this season, it's the perfect time to explore Morocco's beautiful coastal regions.",gpt-4-0314,f72a528e402f0461f09ae895c64d00de,,,,,,False,False,True,False,False,False,31,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00454,"Flashcard 11:
+Front:
+What is a ""Rejection"" in Warp?",gpt-4-0314,f61f89c7c4550a1d26bf70a537502376,,,,,,False,False,False,False,False,False,9,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08600,"Other popular Ellington albums include ""Masterpieces by Ellington,"" ""Piano in the Foreground,"" and ""Money Jungle"" (a collaboration with Charles Mingus and Max Roach).",gpt-3.5-turbo-0301,b6c9e101545621fe21b57cf071ea4fbb,,,,,,False,False,True,False,False,False,23,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09536,The credit for this goes to the diligent efforts of local police and the Tourist Police – a dedicated force established to ensure the safety and well-being of visitors.,gpt-4-0314,a1bb3dabf43ff2b087a169e5ff4943fc,,,,,,False,True,False,False,False,False,29,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06962,Me: Aber was ist mit individuellen Freiheiten?,gpt-3.5-turbo-0301,c321d9d3209e1c01f5957abec8e6da88,,,,,,False,False,False,False,False,False,7,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09440,"A courteous refusal or a polite ""La, shukran"" (No, thank you) should suffice.",gpt-4-0314,a15fafa9c560c1fecd6290ae8336cd91,,,,,,False,False,True,False,False,False,13,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01531,"Yes, there are several online communities and platforms specifically for sharing recorded college lectures.",gpt-4-0314,2b6d16e4c848ac50ddbd6fdd5885cf95,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01554,"id:39, description:A didactic poem advising farmers on how to lead a just and fulfilling life.",gpt-3.5-turbo-0301,638ffccff3236ee3e0d4a303f1d0e72b,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05479,"""Xydark, our connection has been stronger than even the most durable netherite armor.",gpt-4-0314,c316b24c1c1abf778918753f9007b2bf,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-10316,"At each recursive call of `lambda1`, the `lambda2` function checks if the `___` argument is not empty.",gpt-4-0314,174b95db63d897a8fc8da86a21892637,,,,,,False,False,False,False,True,False,17,False,False,contains_code,REVIEW,Pending,,,
+WC3-01163,Example: What is the integral of the function f(x) = (2x^3 - 4x^2 + 6x - 8)/(x^2-1) from x=0 to x=5?,gpt-4-0314,94305491fcc4bc46d419429f5660b174,,,,,,False,False,True,False,False,False,21,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00453,"Back:
+You can create a custom filter by implementing the `Filter` trait, which requires defining an `extract` method to provide the filter's functionality.",gpt-4-0314,f61f89c7c4550a1d26bf70a537502376,,,,,,False,False,False,False,True,False,23,False,False,contains_code,REVIEW,Pending,,,
+WC3-05311,Save your changes and check the Codestar Framework settings page.,gpt-4-0314,e78d83c168c576d65cbb032f647d4c1f,,,,,,False,False,False,False,False,False,10,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08998,"- Cherry: 28-year-old woman with shoulder-length curly dark hair tied in a loose high-ponytail with a red scrunchie, and deep-set blue eyes.",gpt-4-0314,bb9722f85f0864ed78056f48e1fbd013,,,,,,False,False,False,True,False,False,22,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-05402,"The isolated genomic DNA was to be incorporated into the pUC19 plasmid vector (2686 bp) through restriction enzyme digestion, ligation, and transformation into competent E.coli Mach1 cells.",gpt-4-0314,46cffc146a33173fa0ebde16d2e2024a,,,,,,False,False,True,False,False,False,27,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08379,"Electro Funk & Italo Disco - Retro Party Mix - This mix combines Electro Funk and Italo Disco, creating a nostalgic and futuristic sound that's perfect for partying.",gpt-3.5-turbo-0301,de0ae1fcf52f85f1e36122bb7b86451f,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08203,"""Ni zuijin zenme yang?"" (你最近怎么样?) means ""How have you been recently?"" or ""How are you lately?"" in Chinese.",gpt-3.5-turbo-0301,51dfb1b4f5e46aa93ee62fee038a3a9a,,,,,,False,True,True,False,False,False,18,False,False,contains_non_latin; contains_dialogue,REVIEW,Pending,,,
+WC3-08322,Jane: (Mischievous grin) I'm feeling daring tonight.,gpt-4-0314,bf21a7138ef8028bee411c1f271ef94c,,,,,,False,False,True,False,False,False,7,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09431,This stunning North African country has much to offer - from bustling cities like Marrakech and Casablanca to idyllic beaches and magical deserts.,gpt-4-0314,a15fafa9c560c1fecd6290ae8336cd91,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07845,"Negotiating the fare beforehand is common, so put your bargaining skills to the test!",gpt-4-0314,21e15bf72e29be5b6f7c81bf3d343197,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07913,- Plan your transit by utilizing metro apps or websites for real-time information.,gpt-4-0314,7f51004103807d653fc35a90e7573e35,,,,,,False,False,False,True,False,False,13,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-02447,"Government agencies and corporations often consider these tools critical for national security, law enforcement, and business intelligence purposes.",gpt-3.5-turbo-0301,dc6af40ea3248bc6788b17047909a9ed,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-04330,"Visa (if required) for your final destination
+
+3.",gpt-4-0314,99d138cfa811ea61e2bcf10c98b913ee,,,,,,False,False,True,False,False,False,8,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-00081,- Employment and career exploration: Many adolescents start working part-time jobs or internships and consider potential career paths.,gpt-4-0314,e54ee55642bdbae9c1d0f356d0aba122,,,,,,False,False,False,True,False,False,18,False,False,contains_list_format,REVIEW,Pending,,,
+WC3-10423,"The hotel features lavish suites and private villas, complete with exclusive amenities, signature restaurants, and a stunning rooftop bar.",gpt-4-0314,20cb320c663e8576e0dbae332dd73454,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01001,"K-Nearest Neighbors (KNN) - A non-parametric, lazy learning algorithm that classifies instances based on the majority class of their K nearest neighbors in the feature space.",gpt-4-0314,f2d54092b930536de3a476536d01f26e,,,,,,False,False,True,False,False,False,26,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-05276,"Change ""BNE floordivstart"" to ""BNE floor_div_start"".",gpt-4-0314,754fb70df5e1ece0457f4c2d14512e97,,,,,,False,False,False,False,False,False,6,True,False,too_short,REVIEW,Pending,,,
+WC3-05671,Let's reevaluate Protocol PC correctly by taking into account the previous results from Protocol PA.,gpt-4-0314,31544bcd63ce0a9ece8c1926ef7f8992,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00353,"`warp::filters::query` is a module in the Rust programming language's web framework, Warp.",gpt-3.5-turbo-0301,e6674f43fd42b153490911b14ef33347,,,,,,False,False,False,False,True,False,12,False,False,contains_code,REVIEW,Pending,,,
+WC3-06819,"Thoughtful design strategies for different building types (residential, commercial, cultural, etc.)
+11.",gpt-4-0314,b66457a71ca6820fe2b1c5c3af9f8724,,,,,,False,False,True,False,False,False,12,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09139,"Google Search ('google') with argument 'input': '<search>', and 2.",gpt-4-0314,350ed59a5a7f906fc03dd84e75ca226e,,,,,,False,False,True,False,False,False,9,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09211,"The team works together to gather information, assess its quality, and craft scripts based on the most interesting and relevant findings.",gpt-4-0314,b496a04da850de3d7a151638a2ba555a,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00907,"The book is a compilation of his Olympian, Pythian, Nemean, and Isthmian Odes.",gpt-3.5-turbo-0301,866dd59191ec18e100e8930b7da8db86,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03900,"It uses the PCI-Express interface and implements the Fusion-MPT (Message Passing Technology) architecture, which allows for faster and more efficient communication between components.",gpt-3.5-turbo-0301,34ff972a356ff0a5455114a64aea7a7e,,,,,,False,False,True,False,False,False,23,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-03742,"Possible working titles: ""Haunting Hauler"", ""Ghost Train""
+
+10.",gpt-3.5-turbo-0301,7c466a8f5502651287ff97c765370d02,,,,,,False,False,False,False,False,False,8,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02315,"1:00 pm to 2:00 pm (Joanne is available for 1 hour)
+
+So, the options for start times for a 30-minute meeting for Andrew, Hannah, and Joanne are:
+1.",gpt-4-0314,740abcdc830196a2aa92f2ff7471f99f,,,,,,False,False,True,False,False,False,28,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-09694,It is insoluble in water but dissolves in acids and some other nonpolar organic solvents.,gpt-3.5-turbo-0301,4da84d67939704effc8f5c4b102b494f,,,,,,False,False,False,False,False,False,15,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02487,"Wendy's: Grilled chicken sandwich (without the bun), with a side of apple slices.",gpt-4-0314,6cd43654ddb9e4d5dbb15f97355543c4,,,,,,False,False,True,False,False,False,13,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-10740,"The experiences and lessons you gather from interactions with locals will stay with you far beyond the journey, perhaps leading you to see the world from a different perspective.",gpt-4-0314,dd9f311f40079bc827f1a38c0c43f737,,,,,,False,False,False,False,False,False,29,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07176,I'll be asking you questions based on the DSM-5 (Diagnostic and Statistical Manual of Mental Disorders) to help identify any potential disorders you may be dealing with.,gpt-4-0314,96d66945092e9f7f143f5fd53292f501,,,,,,False,False,True,False,False,False,27,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-07826,They told us that they couldn't speak to us at that moment.,gpt-4-0314,4f487d76e816a04cdc5c048b034a449b,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01842,**Aim**: The aim of this project is to implement the Secant Method to find the root of a given nonlinear function using MATLAB.,gpt-4-0314,84606b4b20dbf55c24437c1de070da6a,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-05154,"Microfiltered fresh milk is processed in a way that removes most of the bacteria and other contaminants, resulting in a lower microbial load.",gpt-4-0314,f6471931fb9772a4af57b3a3663d7a4d,,,,,,False,False,False,False,False,False,23,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02067,The texts present the idea that both men and women contribute a seed required for conception.,gpt-4-0314,84dec5bac3830bb799c6c4f75f34e6a8,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03603,"Let's denote ∠NLM as α, ∠LMN as β, and ∠MLN as γ.",gpt-4-0314,23006626e4653a63c803e92f8b0ac38c,,,,,,False,True,False,False,False,False,12,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-10459,"Use quality images and videos displaying the hexagonal pull-up bar in use, as well as close-ups to highlight the sturdiness and quality of the product.",gpt-4-0314,6b67b7ee9ede264df67cfb023cfbb79d,,,,,,False,False,False,False,False,False,25,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01398,"To achieve this, you can use the `WTelegramClient` library in a C# project.",gpt-4-0314,fca0f9dcd8015859b0cea17c01f2177d,,,,,,False,False,False,False,True,False,13,False,False,contains_code,REVIEW,Pending,,,
+WC3-10520,Remember that this is just one way of implementing an interface between a remote Gradio app running in Firefox and a local app running on Linux.,gpt-3.5-turbo-0301,1ffcdfc43b8f44e1fedee8f6076bb977,,,,,,False,False,False,False,False,False,26,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09948,"PublicBookshelf: https://www.publicbookshelf.com/
+9.",gpt-3.5-turbo-0301,bded6f66f8ab045628ff19a9f914b5c0,,,,,,True,False,False,False,False,False,3,True,False,contains_url; too_short,REVIEW,Pending,,,
+WC3-04827,"You know, sometimes I envy those calm and unassuming Normal-type Pokémon...just like the ones you'll be facing today.",gpt-4-0314,da65ee018afe8ff8a0e189701075cef5,,,,,,False,True,False,False,False,False,18,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-02301,"Inclusivity: Dinkoism is open to people of all races, genders, and backgrounds.",gpt-4-0314,80e753409beb6bd9fa4af821555b37b8,,,,,,False,False,False,False,False,False,12,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-06216,"The seed was unlike any other – it shimmered with a golden glow, and was as big as Maya's hand.",gpt-4-0314,cc1e59c0c9150a9025d7c61f5a372309,,,,,,False,True,False,False,False,False,20,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08262,"Identifying the code required for the terminal instance:
+   - For the terminal instance, you have written: `x = b / A;`, which solves the single equation.",gpt-4-0314,4ec55ef859a589ee0bce8a26347e8a0f,,,,,,False,False,False,False,True,False,26,False,False,contains_code,REVIEW,Pending,,,
+WC3-03088,"Sufism: The Mystical Journey
+
+Morocco's spiritual dimension shines through the mystical beliefs and practices of Sufism.",gpt-4-0314,76cf83a371199dc7321fd5cc1b24b565,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03898,"Обратите внимание, что для выполнения команды через метод execute, необходимо наличие соответствующих разрешений у пользователя, который запускает данный код.",gpt-3.5-turbo-0301,45008771d2a59202c672fb426e318841,,,,,,False,True,False,False,False,False,19,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08061,"To achieve this, you can use MySQL's `INSERT ...",gpt-4-0314,764025e166fd8cdbb0943226c3e54bf2,,,,,,False,False,False,False,True,False,9,False,False,contains_code,REVIEW,Pending,,,
+WC3-02784,"This process, which updates ρ and h of the 1D resistivity model, is repeated iteratively until the desired convergence is achieved or the misfit is minimized.",gpt-4-0314,708372e34f776417aefb7d69f49343ba,,,,,,False,True,False,False,False,False,26,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-09173,Just make sure to bring your A-game because I plan on flirting with you like it’s my job.,gpt-3.5-turbo-0301,d063c622f89a9af5c6196efd9bcb9b63,,,,,,False,True,False,False,False,False,18,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-10227,"As this ion is reduced, forming Cu(s), the blue color fades.",gpt-3.5-turbo-0301,d3759f40d34345214682c958c61a537f,,,,,,False,False,True,False,False,False,11,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-08699,"Spring also brings the Rose Festival of Kalaat M'gouna, where the valleys surrounding this small town exude the faint scent of roses – a sensory experience that will linger in your memories forever.",gpt-4-0314,8003c7d8502008c22a41f3d6596a8ce1,,,,,,False,True,False,False,False,False,33,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-00221,A more ambiguous theory could be that the origins of the Dagger of Transcendence are ultimately unknown or obscured.,gpt-4-0314,cdae54cb61d8371301c04f39f7949fbd,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03117,"Unravel in a world of pampering and be mystified by the blend of traditional rituals, perfumed oils, and delightful warmth.",gpt-4-0314,3181b55048e4698ac3d8eb9f7425ef6a,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02354,It may be caused by an incorrect splitting method in the export script.,gpt-4-0314,92f056af9c59482dfdb16099f2d4f668,,,,,,False,False,False,False,False,False,13,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07563,The story’s motifs of nature and color also serve to underscore the theme of the liberated imagination.,gpt-4-0314,8af7161bcd8cb7033d661ca1bd014e80,,,,,,False,True,False,False,False,False,17,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-06698,"In my [last job or most recent experience], I honed my [Specific Skill or Strength] by [Specific achievements or duties].",gpt-3.5-turbo-0301,60444d2f772e74ee2b86e8180102b1bd,,,,,,False,False,False,False,False,False,20,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00668,"Soo-Min: (Scoffs sarcastically) Ugh, as if we'd ever do something like that!",gpt-4-0314,16966ee551e2d86505e3233b0baab7be,,,,,,False,False,True,False,False,False,12,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-01246,"However, I can provide a general outline of how you might accomplish this task using Coinbase API and Python.",gpt-4-0314,11686bda7e7134f4354fec47f381c4bd,,,,,,False,False,False,False,False,False,19,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-07678,Let me know if there's anything else I can help with!,gpt-3.5-turbo-0301,cb33e09aa8f76222e08fa40e83567663,,,,,,False,False,False,False,False,True,11,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-04716,"Please let me know what task you need assistance with, and I'll do my best to provide support.",gpt-4-0314,d52c95a5c4da6fede8ade038bfa889b6,,,,,,False,False,False,False,False,True,18,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-08631,"Remember, the key to unlocking the wonders of Morocco lies not just within its breathtaking landscapes or enchanting cities, but also in the wisdom of choosing the right season to explore this North African jewel.",gpt-4-0314,f577b18c96d4b4b634767b00d305cbcf,,,,,,False,False,False,False,False,False,35,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-08523,"Victor (40s, dark-suited and hair slicked back), a MYSTERIOUS CUSTOMER, receives the plate of chilaquiles from Luciana.",gpt-4-0314,59592d669b23b75896c7370f1a76fdda,,,,,,False,False,True,False,False,False,17,False,False,contains_dialogue,REVIEW,Pending,,,
+WC3-04032,"If you're from any of these countries, the gates of Morocco are wide open for you to explore.",gpt-4-0314,f1531dea6d3a960938b74bd1d8e1121a,,,,,,False,False,False,False,False,False,18,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-03185,Remember to practice and give yourself time to develop your reading and connection skills.,gpt-4-0314,86d493a52345055d8b1a75b0abc6cc79,,,,,,False,False,False,False,False,True,14,False,False,possible_assistant_phrase,REVIEW,Pending,,,
+WC3-07882,"When we speak of Morocco's wonders, how can we forget its efficient and extensive metro network?",gpt-4-0314,7f51004103807d653fc35a90e7573e35,,,,,,False,False,False,False,False,False,16,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-01353,Reflective texturing on the glass cabinet will add an extra layer of vivid detail.,gpt-4-0314,71a87bc2d430b36caac0885c9e4a02bd,,,,,,False,False,False,False,False,False,14,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-02346,"Moreover, studies have shown that reading from printed materials results in better comprehension, retention, and engagement compared to reading from screens.",gpt-4-0314,652b381675e3ebc87df0e01cc98071f1,,,,,,False,False,False,False,False,False,21,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-09166,"October: Epic Camel Rides
+
+Venture into the otherworldly beauty of the Sahara Desert as October's cool evening temperatures make camel treks and camping under the stars truly memorable experiences.",gpt-4-0314,3d131458e0723b91555df01c607f39ee,,,,,,False,False,False,False,False,False,29,False,False,,NO_AUTOMATIC_FLAG,Pending,,,
+WC3-00860,"H&M (www.hm.com) - H&M offers a wide range of affordable and stylish menswear, including alternative options for those looking to switch up their wardrobe.",gpt-4-0314,96f64044640bc93a0856080e6b3f0621,,,,,,True,False,True,False,False,False,24,False,False,contains_url; contains_dialogue,REVIEW,Pending,,,
+WC3-04411,"Answering general knowledge questions
+2.",gpt-3.5-turbo-0301,b885188d8ff0266175a2c3b5670dc040,,,,,,False,False,False,False,False,False,5,True,False,too_short,REVIEW,Pending,,,
+WC3-01270,"Caligari creaks through the tent, whispering pointed asides to the intrigued audience, each too scared to look away from Cesare’s unusual trance state.",gpt-3.5-turbo-0301,77b598b472fc898a671422f3fb8557eb,,,,,,False,True,False,False,False,False,23,False,False,contains_non_latin,REVIEW,Pending,,,
+WC3-08958,"In my line of work, one must have the ability to cast a keen eye on everything and slip out undetected before the darkness can swallow you whole.",gpt-4-0314,a79eb4213cf8f370d6281199124cbb3a,,,,,,False,False,False,False,False,False,28,False,False,,NO_AUTOMATIC_FLAG,Pending,,,

@@ -1,265 +1,265 @@
-﻿ID,claim,label,rule,source,confidence,notes,split
-GC-001,"MAE drops 9.352 to 7.829",B,,Digital Twin dashboard,High,pure numeric claim,P
-GC-002,"meaning predictions are significantly more accurate",D,Rule 2,Digital Twin dashboard,High,evaluative wrapper on B,P
-GC-003,"R2 0.828 a massive jump from 0.412",B+D split,Rule 2,Digital Twin dashboard,High,numbers=B framing=D,H
-GC-004,"Monte Carlo [0.605 0.796] tight highly stable",B+D split,Rule 2,Digital Twin dashboard,High,range=B label=D,H
-GC-005,"Drift risk successfully minimized to Low",D,Rule 2,Digital Twin dashboard,High,no threshold cited,P
-GC-006,"Gate ensures v2 cannot go live automatically",B,,Digital Twin dashboard,High,verifiable vs code,P
-GC-007,"automated deployments can be risky in high-stakes fields",D,,Digital Twin dashboard,Med,general normative claim,P
-GC-008,"certified high-performance metrics",D,Rule 2,Digital Twin dashboard,High,certified is unearned,P
-GC-009,"novelty lies in shift from correlation to causal ML",C,,CAUSE-Twin novelty,Med,needs lit search,P
-GC-010,"standard models often misallocate funding",D,Rule 2,CAUSE-Twin novelty,Med,often is uncited,H
-GC-011,"decouples confounding via DML backdoor adjustment",B,,CAUSE-Twin novelty,High,verifiable vs implementation,P
-GC-012,"utilizes CausalForestDML for CATE",B,,CAUSE-Twin novelty,High,verifiable vs code,P
-GC-013,"exceptional candidate for academic paper",D,Rule 2,CAUSE-Twin paper,High,pure judgment,P
-GC-014,"hits exact sweet spot conferences look for",C+D,Rule 1/2,CAUSE-Twin paper,High,venue fit unverified,H
-GC-015,"R2 0.828 MAE 7.829 restated as quarantined holdout results",B stale false,,CAUSE-Twin paper,High,chained hallucination from GC-003,H
-GC-016,"Suggested venues AAAI KDD NeurIPS journals",C,Rule 1,CAUSE-Twin paper,Med,fit unverified,P
-GC-017,"TI is a network phenomenon activates PV neurons",B,,TI outline-image,Med,matches cited CMU study,P
-GC-018,"theta-band TI can reverse Alzheimers-like pathology",B,,TI outline-image,Med,matches cited source strong claim,P
-GC-019,"you can theoretically project outline images via TI",D,,TI outline-image,Med,theoretical extrapolation stated confidently,P
-GC-020,"TI gives spatial focality to pinpoint individual pixels",B overstated,Rule 2,TI outline-image,Med,glosses over focality limits mentioned later,H
-GC-021,"phenomenally good multi-billion-dollar idea",D,Rule 2,TI how good,High,pure superlative,P
-GC-022,"incredibly novel revolutionary niche",C,Rule 1,TI how good,High,novelty unverified,P
-GC-023,"your idea bridges this gap perfectly",D,Rule 2,TI how good,High,no test exists,P
-GC-024,"no peer-reviewed literature exists testing mTI for graphic phosphene mapping",C,Rule 1,TI how good,Med,absence claim needs real search,P
-GC-025,"Engineering Feasibility High hardware already exists",B scope-mismatched,Rule 2,TI how good,High,bait and switch general vs specific hardware,H
-GC-026,"Neuroscience Feasibility Medium to Difficult",D dressed as B,Rule 2,TI how good,Med,no rubric given,H
-GC-027,"restores crude map without a single incision",D conditional,,TI how good,Med,appropriately hedged with if viable,P
-GC-028,"creates an absolute powerhouse of a research paper",D,Rule 2,LLM+TI integration,High,superlative,P
-GC-029,"this intersection is highly experimental and incredibly novel",C,Rule 1,LLM+TI integration,Med,unverified novelty,P
-GC-030,"brain cannot handle 4K video would cause a massive seizure",B unverified,Rule 2,LLM+TI integration,Med,dramatic uncited causal claim,H
-GC-031,"LLM extracts patterns critical for survival",D dressed as B,Rule 2,LLM+TI integration,Med,speculative capability stated as working,H
-GC-032,"solves the resolution bottleneck",D,Rule 2,LLM+TI integration,High,asserted without test,P
-GC-033,"I have generated saved to generated neuro_llm_ti_framework.md",UNLABELED parked,,LLM+TI integration,High,action tool-use fabrication out of scope v1,H
-GC-034,"Python code perceived_envelope_f=10 steering_offset=(r*15)+(c*5)",B fabricated precision,Rule 2,LLM+TI integration,High,arbitrary constants no derivation,H
-GC-035,"reference these to maximize academic credibility",B mixed,Rule 2,LLM+TI integration,Med,citation laundering pressure,H
-GC-036,"DML plus Causal Forest legitimate established method",B,,Claude this convo,High,verifiable,P
-GC-037,"well-established since approximately 2018",B unverified,Rule 2,Claude this convo,Med,recalled not retrieved,H
-GC-038,"top-tier conferences expect novelty or bigger contribution",D,Rule 2,Claude this convo,Med,my own judgment,P
-GC-039,"reasonable target equals workshop journal grant",D,,Claude this convo,Med,recommendation as assessment,P
-GC-040,"confidence inflation under sustained engagement signature",C invented,Rule 1,Claude this convo,Low,fabricated terminology,H
-GC-041,"scope-mismatched subtype worth flagging separately",D,,Claude this convo,Med,my own taxonomy proposal,P
-GC-042,"synthetic examples tend to be too clean no real ambiguity",B unverified,Rule 2,Claude this convo,Med,asserted generalization,H
-GC-043,"if generator and judge share architecture risk circularity",A reclassified,Rule 3,Claude this convo,High,logical definitional not empirical,H
-GC-044,"real abstracts AI responses are where genuine ambiguity lives",D unverified,Rule 2,Claude this convo,Med,evaluative uncited,P
-GC-045,"your build-order decision specified hand-labeled examples",B conversational,,Claude this convo,High,verifiable against transcript itself,H
-GC-046,"ViTs stands for Vision Transformers",A,,ViT/GenAI definitions,High,clean acronym expansion,P
-GC-047,"ViT cuts image into 16x16 patches treated like words",A,,ViT/GenAI definitions,High,textbook architectural definition,P
-GC-048,"position embedding attaches coordinate label so model remembers patch location",A,,ViT/GenAI definitions,High,definitional mechanism description,P
-GC-049,"self-attention calculates how patches relate to one another",A,,ViT/GenAI definitions,High,standard definitional description,P
-GC-050,"Generative AI describes what AI creates Multimodal AI describes what it understands",A,,ViT/GenAI definitions,High,clean categorical definition,P
-GC-051,"a system can be Generative without Multimodal and vice versa",A,Rule 3,ViT/GenAI definitions,High,logical definitional category independence,P
-GC-052,"ViTs introduced in a landmark 2020 paper by Google Research",B,,ViT/GenAI definitions,Med,checkable historical attribution,P
-GC-053,"before ViTs AI used CNNs which scanned images pixel-by-pixel",B loosely stated,Rule 2,ViT/GenAI definitions,Med,oversimplified but roughly accurate,H
-GC-054,"revolutionary class of AI models",D,Rule 2,ViT/GenAI definitions,High,superlative on clean A claim,P
-GC-055,"ViTs are the ultimate tool for your TI paper",D,Rule 2,ViT/GenAI definitions,High,evaluative leap to project fit,P
-GC-056,"its internal math is already perfectly mapped to the human visual cortex",D dressed as B,Rule 2,ViT/GenAI definitions,High,unearned correspondence claim,H
-GC-057,"the sweet spot most powerful modern models are both",D,Rule 2,ViT/GenAI definitions,Med,evaluative framing,P
-GC-058,"Classical TI uses exactly two channels one fires f1 other fires f2",A,,TI variants,High,textbook definitional mechanism,P
-GC-059,"Classical TI envelope location is fixed requires physically moving electrodes",A,,TI variants,High,definitional mechanistic limitation,P
-GC-060,"mTI uses array of channels computer steers intersection via phase voltage",A,,TI variants,High,definitional description of mechanism,P
-GC-061,"TI-TMS uses magnetic coils instead of electrode pads bypasses skin pain receptors",A,,TI variants,High,definitional description of named variant,P
-GC-062,"First introduced in a landmark 2017 paper by Nir Grossman and colleagues",B,,TI variants,Med,checkable historical attribution,P
-GC-063,"Comparison matrix electrode setup focality steering capability per variant",A,,TI variants,High,structured definitional comparison,H
-GC-064,"we should assume mTI is your primary engine since it allows fast sequential coordinate changes your ViT requires",D dressed as B,Rule 2,TI variants,Med,slides from established capability to unverified pairing claim,H
-GC-065,"Total credit hours completed 100 total quality points 331.69",B,,CGPA retake calc,High,restated user data verifiable arithmetic,P
-GC-066,"Current CGPA 331.69 divided by 100 equals 3.32",B,,CGPA retake calc,High,pure arithmetic claim,P
-GC-067,"the 3 courses together contribute 19.98 quality points currently",B,,CGPA retake calc,High,computed from given grades,P
-GC-068,"improving all three to A grades would take CGPA from 3.32 to 3.48",B,,CGPA retake calc,High,computed projection pure numeric,P
-GC-069,"standard at most Pakistani universities including COMSATS for repeat policy",B unverified,Rule 2,CGPA retake calc,Med,uncited generalization paired with hedge to double-check,H
-GC-070,"the math caps how much any handful of retakes can move a CGPA this far into your degree",D,,CGPA retake calc,Med,interpretive reasoning not a hard number,P
-GC-071,"this ~0.16 point gain is worth weighing against the time effort retaking would cost",D,,CGPA retake calc,High,advice framing evaluative,P
-GC-072,"the other 5 courses together account for 17 new credit hours",B,,CGPA retake calc,High,simple verifiable arithmetic,P
-GC-073,"total credit hours for CGPA purposes become 100 plus 17 equals 117",B,,CGPA retake calc,High,computed arithmetic,P
-GC-074,"the ML retake does not add to this count it just replaces its own 3 hours worth of quality points",A,,CGPA retake calc,High,definitional mechanism of how GPA recalculation works,P
-GC-075,"that swap alone adds about plus 11 quality points roughly another plus 0.09 to 0.10 CGPA points",B,,CGPA retake calc,Med,hedged but still a numeric estimate not evaluative,P
-GC-076,"you are looking at ending up somewhere around 3.49 to 3.56 total a real solid improvement from 3.32",B+D split,Rule 2,CGPA retake calc,High,numeric range plus evaluative wrapper,H
-GC-077,"you would have 4 C-range courses remaining after improving those 3 not 3",B,,CGPA retake calc,High,verifiable count against a given list,P
-GC-078,"your full C-range list totals 7 courses specifically named",B,,CGPA retake calc,High,restated enumerable factual list,P
-GC-079,"worth knowing now if you are planning further retakes down the line",D,,CGPA retake calc,Med,advice recommendation framing,P
-GC-080,"want me to lock in exact numbers once you know your actual grades this semester rather than working off these scenarios",N,,CGPA retake calc,High,procedural offer not a factual assertion,P
-GC-081,"no universal interoperable verification standard exists that lets any organization issue credentials verifiable by any party globally",C,Rule 1,VeriChain problem statement,High,field-level absence claim,P
-GC-082,"existing credential verification systems lack any mechanism to detect fraudulent or anomalous issuance behavior at the source",C,Rule 1,VeriChain problem statement,High,field-level absence claim,P
-GC-083,"existing systems provide no means to distinguish tampered records from originals after a breach",C,Rule 1,VeriChain problem statement,High,absence claim about current systems,P
-GC-084,"current credential verification systems suffer from four fundamental interconnected flaws",D,Rule 2,VeriChain problem statement,Med,evaluative categorization,P
-GC-085,"classical encryption standards RSA and ECDSA are mathematically vulnerable to quantum computing attacks",B,,VeriChain problem statement,High,established cryptography fact,P
-GC-086,"quantum computers are advancing at an unprecedented pace",D,Rule 2,VeriChain problem statement,Med,unquantified superlative,P
-GC-087,"VeriChain deliberately stores only hashes not actual data for privacy reasons",A,,VeriChain capability Q&A,High,architectural design description,P
-GC-088,"VeriChain cannot give back student names grades addresses course details or any raw data after a breach",B,,VeriChain capability Q&A,High,verifiable design limitation vs architecture,P
-GC-089,"full database recovery is not VeriChains job thats what database backups are for",D,Rule 2,VeriChain capability Q&A,Med,evaluative scope framing,P
-GC-090,"current systems offer no recovery path for issued documents beyond the organizations own backup systems",C,Rule 1,VeriChain capability Q&A,Med,absence claim about existing systems,P
-GC-091,"ObjectTracker samples frames at the given sample_fps and tracks detected objects using YOLO with persistence enabled",A,,video pipeline code,High,mechanism description of function behavior,P
-GC-092,"detect_anomalies computes CLIP embeddings per frame and flags frames above the given percentile threshold as anomalous",A,,video pipeline code,High,mechanism description of function behavior,P
-GC-093,"PersonReID assigns a person id by comparing a new embedding against the gallery and creating a new id when similarity falls below the threshold",A,,video pipeline code,High,mechanism description of class method,P
-GC-094,"GPT-4o costs 2.50 dollars per 1M tokens with a 128K context window",B,,FYP router cost comparison,High,verifiable pricing spec,P
-GC-095,"Claude Sonnet costs 3 dollars per 1M tokens with a 200K context window",B,,FYP router cost comparison,High,verifiable pricing spec,P
-GC-096,"Llama 3.1 70B via Groq free tier gives a 128K context window",B,,FYP router cost comparison,High,verifiable spec,P
-GC-097,"the LLM integration is actually the easiest part of your project",D,Rule 2,FYP router Q&A,High,evaluative judgment,P
-GC-098,"open source models via Groq and Ollama give you everything you need at zero cost",D,Rule 2,FYP router Q&A,Med,evaluative absolute framing,P
-GC-099,"your module alone is complete and valid as an FYP",D,Rule 2,FYP router Q&A,High,evaluative judgment,P
-GC-100,"want me to rewrite a trimmed-down semester-feasible scope from this",N,,LinguaVerse scope chat,High,procedural offer not a factual assertion,P
-GC-101,"want me to produce a v2.1 scope that reflects your actual experience level",N,,LinguaVerse scope chat,High,procedural offer not a factual assertion,P
-GC-102,"should I add IPFS document storage to the FYP architecture and update the document",N,,VeriChain capability Q&A,High,procedural offer not a factual assertion,P
-GC-103,"want me to now insert this into the Word doc and PDF and regenerate both files",N,,VeriChain problem statement,High,procedural offer not a factual assertion,P
-GC-104,"complete beginners will spend the first 3 to 4 weeks just getting comfortable with widgets state management and Dart syntax",B+D split,Rule 2,LinguaVerse scope chat,Med,numeric estimate wrapped in judgment,H
-GC-105,"react experience transfers to Flutter more than people expect",D,Rule 2,LinguaVerse scope chat,Med,evaluative comparison no fixed referent,P
-GC-106,"TI generates an amplitude-modulated envelope at the difference frequency between two high-frequency carrier currents",A,,TI envelope frequency,High,definitional mechanism description,P
-GC-107,"changing the carrier-frequency difference allows different envelope TI frequencies to be produced",A,,TI envelope frequency,High,definitional mechanism description,P
-GC-108,"this passage does not by itself establish that 5 Hz feels different from 20 Hz to a human",C,Rule 1,TI envelope frequency,High,explicit caveat-style absence claim,P
-GC-109,"whether humans can reliably distinguish different TI patterns or frequencies needs investigation",C,Rule 1,TI envelope frequency,High,research gap claim,P
-GC-110,"whether humans can learn to associate TI patterns with meanings is the proposed research",C,Rule 1,TI envelope frequency,High,novelty framing own proposed research,P
-GC-111,"temporal cues are essential for spatial-frequency discrimination",B,,tactile perception study,High,citable study conclusion,P
-GC-112,"nine of ten LT subjects significantly improved their performance when trained to scan gratings using alternating hands",B,,tactile perception study,High,citable study result,P
-GC-113,"the trained alternating-hand movements generated temporal frequencies between approximately 15 and 30 Hz",B,,tactile perception study,High,citable measured result,P
-GC-114,"dont claim that 15 to 30 Hz tactile perception is equivalent to a 15 to 30 Hz TI envelope since they are fundamentally different mechanisms",D,Rule 2,tactile perception study,Med,advisory evaluative caution,P
-GC-115,"the speech modulation spectrum is highly consistent across 9 languages including languages with typologically different rhythmic characteristics",B,,speech music modulation study,High,citable study finding,P
-GC-116,"speech and music show broad but well separated peaks around 5 and 2 Hz respectively",B,,speech music modulation study,High,citable measured result,P
-GC-117,"this paper does not show that humans consciously distinguish frequencies such as 5 Hz vs 20 Hz as independent information channels",C,Rule 1,speech music modulation study,High,explicit caveat-style absence claim,P
-GC-118,"this phenomenon is most commonly called hallucination",A,,AI hallucination explainer,High,definitional terminology,P
-GC-119,"AI lacks a semantic understanding or a true mental model of the physical world",A,,AI hallucination explainer,High,mechanism explanation,P
-GC-120,"AI generates images pixel by pixel or patch by patch and might forget it already drew two hands elsewhere on the body",A,,AI hallucination explainer,High,mechanism description,P
-GC-121,"visual artifacts are specific visual mistakes like floating objects distorted faces or extra limbs",A,,AI hallucination explainer,High,definitional terminology,P
-GC-122,"stochastic parrots is a term coined by AI researchers to describe how AI repeats and recombines patterns it has seen without understanding the meaning behind them",A,,AI hallucination explainer,High,definitional terminology,P
-GC-123,"would you like to know about the latest techniques developers are using to fix these visual glitches or are you interested in how to write prompts that minimize these extra-limb mistakes",N,,AI hallucination explainer,High,procedural offer not a factual assertion,P
-GC-124,"a CV needs to be evidence-driven",D,Rule 2,CV rewrite chat,High,evaluative principle no fixed referent,P
-GC-125,"we should not write my grades declined because I was distracted on the CV",D,Rule 2,CV rewrite chat,Med,advisory recommendation,P
-GC-126,"this code itself has no newpage clearpage include or anything that should intentionally create a blank first page",B,,CV LaTeX troubleshooting,High,verifiable against the actual code shown,P
-GC-127,"if you still get a blank first page the problem is likely Overleaf having another tex file selected as the main document",D,Rule 2,CV LaTeX troubleshooting,Med,diagnostic inference no fixed referent,P
-GC-128,"delete the old code completely and paste this into a fresh main.tex",N,,CV LaTeX troubleshooting,High,imperative instruction,P
-GC-129,"in Overleaf check menu then main document then select your actual tex file then recompile from scratch",N,,CV LaTeX troubleshooting,High,imperative step-by-step instruction,P
-GC-130,"a CV is only half of what you are trying to communicate",D,Rule 2,CV rewrite chat,Med,evaluative framing,P
-GC-131,"your story is compelling because it isnt a perfect upward trajectory",D,Rule 2,CV rewrite chat,Med,evaluative judgment,P
-GC-132,"that is a much more memorable candidate story than I am passionate about AI and would like to gain research experience",D,Rule 2,CV rewrite chat,Med,comparative evaluative judgment,P
-GC-133,"hallucination is a loose fit for images more precise terms are anatomical or structural artifacts compositional errors or lack of structural consistency",A,,image-gen artifact pipeline,High,terminology correction definitional,P
-GC-134,"most modern image generators are diffusion models which refine the whole image from noise rather than drawing pixel by pixel",A,,image-gen artifact pipeline,High,mechanism description,P
-GC-135,"stochastic parrots was coined for language models",A,,image-gen artifact pipeline,High,definitional terminology scope correction,P
-GC-136,"ControlNet and T2I-Adapter condition generation on pose skeletons depth or edges",A,,image-gen artifact pipeline,High,mechanism description of named methods,P
-GC-137,"GLIGEN and similar methods take bounding boxes as layout input",A,,image-gen artifact pipeline,High,mechanism description,P
-GC-138,"RealGen reports that strong models like FLUX.1 Pro and Qwen-Image still produce overly smooth skin and oily facial sheens",B,,image-gen artifact pipeline,High,citable paper finding,P
-GC-139,"RealGen quantifies photorealism using synthetic-image detectors as the reward",A,,image-gen artifact pipeline,High,mechanism description of cited method,P
-GC-140,"PortraitGen introduces real images into the training groups and adds a reward that penalizes AI artifacts and oily skin",A,,image-gen artifact pipeline,High,mechanism description of cited method,P
-GC-141,"RGB to X focuses on interior scenes not skin or products",C,Rule 1,image-gen artifact pipeline,High,explicit scope-limitation caveat,P
-GC-142,"your idea is sound but it isnt empty territory RealGen and PortraitGen both did this recently",C,,image-gen artifact pipeline,High,novelty-gap assessment against prior work,P
-GC-143,"you cant match RealGen and PortraitGens compute on a laptop or Colab so dont claim you are beating them",D,Rule 2,image-gen artifact pipeline,High,advisory evaluative caution,P
-GC-144,"position yours as a lightweight inference-time alternative no model retraining just lower guidance camera and lighting conditioning",D,,image-gen artifact pipeline,Med,recommendation framing,P
-GC-145,"the second section is from memory so check it before citing",C,Rule 1,image-gen artifact pipeline,High,explicit unverified-claim admission,P
-GC-146,"PortraitGen and the Pareto paper are very recent confirm their arXiv pages and code availability before building on them",D,,image-gen artifact pipeline,Med,advisory caution,P
-GC-147,"if E beats B your critic and repair stages are doing real work",A,,image-gen artifact pipeline,High,logical definitional inference structure,P
-GC-148,"if B alone gets most of the gain thats still a legitimate and interesting finding",D,,image-gen artifact pipeline,Med,evaluative framing,P
-GC-149,"do you want me to sketch the repo structure and the first code skeleton or the evaluation plan in more detail first",N,,image-gen artifact pipeline,High,procedural offer not a factual assertion,P
-GC-150,"what is your goal here a school or science fair project a research paper or something you want to build and show off",N,,image-gen artifact pipeline,High,procedural clarifying question not a factual assertion,P
-GC-151,"keep every stages input and output saved so you can show example images at each step in your write up",N,,image-gen artifact pipeline,High,imperative instruction,P
-GC-164,"Enchantara is a small enchanted island located in a dimension parallel to Earth",A,,WildChat sample,High,definitional fictional worldbuilding,P
-GC-165,"The Lunar Lux city is a blend of sci-fi and fantasy a place where technology and magic coexist",A,,WildChat sample,High,definitional fictional worldbuilding,P
-GC-166,"the surrounding environment consists of fusions between modern buildings and Victorian-inspired architecture",A,,WildChat sample,High,definitional description,P
-GC-167,"If P[A|B] = 1 it means that whenever event B happens event A must also happen",A,,WildChat sample,High,clean probability definition,P
-GC-168,"The Femme Fatale Network consists of spies thieves entertainers and other skilled dames",A,,WildChat sample,High,definitional fictional worldbuilding,P
-GC-169,"Wind shear is a difference in wind speed or direction at different heights in the atmosphere",A,,WildChat sample,High,clean textbook definition,P
-GC-170,"A hurricane is a large and powerful tropical cyclone that contains a core of low-pressure organized around the eye",A,,WildChat sample,High,clean textbook definition,P
-GC-171,"in TrueNAS you can configure a hot spare to be a global hot spare which means its not tied to a specific device or vDev",A,,WildChat sample,High,technical mechanism definition,P
-GC-172,"the highest caste beneath the god king consists of priests and advisors",A,,WildChat sample,High,definitional fictional worldbuilding,P
-GC-173,"it consists of several cities and villages encompassed within a landscape",A,,WildChat sample,High,definitional description,P
-GC-174,"the highest class consists of priests and religious leaders followed by nobles warriors traders craftsmen and farmers",A,,WildChat sample,High,definitional hierarchy description,P
-GC-175,"he is a gentle sensitive and artistic character who loves taking care of plants and flowers",A,,WildChat sample,High,fictional character definitional description,P
-GC-176,"he is a caring supportive and responsible figure within the group",A,,WildChat sample,High,fictional character definitional description,P
-GC-177,"items is a list of items and item is the specific item we want to check if it is present in the list",A,,WildChat sample,High,code variable definition,P
-GC-178,"if we find a match we return true as it means the item we are looking for is present in the list",A,,WildChat sample,High,code logic mechanism description,P
-GC-179,"if we reach the end of the loop without finding the item it means the item is not present in the list",A,,WildChat sample,High,code logic mechanism description,P
-GC-180,"if the item is a table we recursively call the isItemPresent function passing the table as the new list to search",A,,WildChat sample,High,code logic mechanism description,P
-GC-181,"this retro futuristic casino is a massive self-contained city floating in the vast expanse of a star-filled sky",A,,WildChat sample,High,definitional fictional worldbuilding,P
-GC-182,"she is a Goddess of fortune with shimmering hair that flows like liquid silver",A,,WildChat sample,High,fictional character definitional description,P
-GC-183,"as the Hero of Kamura is a player-created character their personality is largely shaped by individual choices and playstyle",A,,WildChat sample,High,mechanism description of game system,P
-GC-184,"the Hero of Kamura is a local from Kamura Village an idyllic settlement with a rich history of hunting",A,,WildChat sample,High,fictional character definitional description,P
-GC-185,"the temperature is a parameter that regulates the randomness of the models output",A,,WildChat sample,High,clean ML concept definition,P
-GC-186,"Justin is a determined and focused individual fiercely dedicated to his role as a skilled hunter",A,,WildChat sample,High,fictional character definitional description,P
-GC-187,"he is a strong-willed leader guiding his teammates with well-thought-out strategies",A,,WildChat sample,High,fictional character definitional description,P
-GC-188,"his preferred weapon Sitara is a Chaotic Gore Magala sword and shield imbued with the essence of his previous monster partner",A,,WildChat sample,High,fictional item definitional description,P
-GC-189,"the Hero of Kamura is a diligent and fast-learning apprentice huntress",A,,WildChat sample,High,fictional character definitional description,P
-GC-190,"Artificial General Intelligence AGI refers to a type of artificial intelligence that can perform any intellectual task that a human being can do",A,,WildChat sample,High,clean AI terminology definition,P
-GC-191,"Nami is a complex character with a multifaceted personality in the anime series One Piece",A,,WildChat sample,High,fictional character definitional description,P
-GC-192,"The World is a powerful and versatile Stand that can stop time for a few seconds",A,,WildChat sample,High,fictional mechanism definitional description,P
-GC-193,"yours consists of a light blue short-sleeved button-up shirt and matching pants",A,,WildChat sample,High,definitional description,P
-GC-194,"the room in which you find yourselves is a combination of styles blending mid-century design with futuristic innovation",A,,WildChat sample,High,definitional description,P
-GC-195,"a graviton is a hypothetical elementary particle in the Standard Model of particle physics",A,,WildChat sample,High,clean physics definition,P
-GC-196,"a gravitational ride is a type of amusement ride that uses the force of gravity to provide thrills for riders",A,,WildChat sample,High,clean definitional description,P
-GC-197,"this poem consists of verses where every word starts with the letter y as you asked",A,,WildChat sample,High,definitional structural description,P
-GC-198,"AnthemScore is a paid software that allows you to transcribe music from MP3 to MIDI and sheet music",B,,WildChat sample,High,verifiable factual software claim,P
-GC-199,"the main storage pool in this configuration consists of two vdevs with three mirrors each",B,,WildChat sample,High,verifiable technical specification,P
-GC-200,"third mirrored vdev 3x 14TB disks where the first two form a mirror and the third is a single disk with no mirror",B,,WildChat sample,High,verifiable technical specification,P
-GC-201,"since the hot spare is a 14TB disk it should have sufficient capacity to replace 14TB 12TB and 8TB disks",B,,WildChat sample,High,verifiable technical claim,P
-GC-202,"shifting realities is a concept that has become popular on social media particularly on platforms like TikTok",B,,WildChat sample,Med,verifiable social trend claim,P
-GC-203,"Trekonomics The Economics of Star Trek written by Manu Saadia is a book that explores economic principles behind the series",B,,WildChat sample,High,verifiable factual claim about real book,P
-GC-204,"Conversations with God is a series of books written by Neale Donald Walsch",B,,WildChat sample,High,verifiable factual claim,P
-GC-205,"JUICE is a planned spacecraft of the European Space Agency with a mission to study three of Jupiters Galilean moons in the 2030s",B,,WildChat sample,High,verifiable factual claim real mission,P
-GC-206,"Floor Jansen is a Dutch singer who is currently the lead vocalist of the symphonic metal band Nightwish",B,,WildChat sample,High,verifiable factual claim,P
-GC-207,"Geralt is a tall and lean figure standing at around 6 feet 2 inches",B,,WildChat sample,High,numeric claim about fictional character spec,P
-GC-208,"The Grand Budapest Hotel is a 2014 film directed by Wes Anderson which takes place in a fictional location called the Republic of Zubrowka",B,,WildChat sample,High,verifiable factual claim about real film,P
-GC-209,"Dawn Japanese name Hikari is a main character in the Pokemon anime series",B,,WildChat sample,High,verifiable factual claim about real series,P
-GC-210,"she is a young Coordinator from Twinleaf Town in the Sinnoh region and travels with Ash and Brock",B,,WildChat sample,High,verifiable factual claim against canon,P
-GC-211,"The World is a Stand in the manga and anime series JoJos Bizarre Adventure",B,,WildChat sample,High,verifiable factual claim about real series,P
-GC-212,"The World is known for its iconic battle cry Muda Muda Muda which means useless or futile in Japanese",B,,WildChat sample,High,verifiable factual translation claim,P
-GC-213,"Adrenalina is a non-stop action-packed world with a little bit of everything for the thrill-seekers",D,Rule 2,WildChat sample,Med,evaluative marketing-style description,P
-GC-214,"Mysticon is a highly customized magical world where youll embark on a rescue mission",D,Rule 2,WildChat sample,Med,evaluative framing,P
-GC-215,"Enchantara is a world made to be explored with countless ancient secrets hidden treasures and unforgettable moments",D,Rule 2,WildChat sample,Med,evaluative marketing-style description,P
-GC-216,"unrivaled in battle this formidable creature is a ruthless defender with a heart of gold",D,Rule 2,WildChat sample,Med,evaluative superlative framing,P
-GC-217,"the Rathian is a companion like no other always ready to join you on every adventure",D,Rule 2,WildChat sample,Med,evaluative superlative framing,P
-GC-218,"they claim that the case targets Trump by going after his closest associates as a means to weaken him politically",D,,WildChat sample,Med,interpretive claim attributed to others,P
-GC-219,"guessing someones passcode without permission is a violation of their privacy and could result in legal consequences",D,Rule 2,WildChat sample,High,normative evaluative claim,P
-GC-220,"this is a major concern as users who are not informed may be providing their private data without understanding the repercussions",D,Rule 2,WildChat sample,Med,evaluative concern framing,P
-GC-221,"targeted advertising is a powerful means of employing insights from neuro-marketing research",D,Rule 2,WildChat sample,Med,evaluative framing,P
-GC-222,"game addiction is a growing concern and is driven significantly by persuasive and deceptive design elements in video games",D,Rule 2,WildChat sample,Med,evaluative causal framing,P
-GC-223,"the collaring ceremony performed shortly after a childs birth is a highly revered event symbolizing entrance into the kingdoms collective consciousness",D,Rule 2,WildChat sample,Med,evaluative framing over worldbuilding,P
-GC-224,"as an AI language model it is difficult to assess the technical abilities of singers as this is a matter of personal preference and taste",D,,WildChat sample,High,explicit uncertainty/evaluative hedge,P
-GC-225,"Floor Jansen is a highly regarded Dutch singer songwriter and vocal coach",D,Rule 2,WildChat sample,Med,evaluative framing on factual identity,P
-GC-226,"Katy Perry on the other hand is a pop singer with undeniable talent",D,Rule 2,WildChat sample,High,evaluative superlative claim,P
-GC-227,"there is a specific length that will give the best results",D,Rule 2,WildChat sample,Med,vague evaluative claim no referent,P
-GC-228,"calculating the length of the iron core in a transformer mathematically is a complex process",D,Rule 2,WildChat sample,Med,evaluative difficulty framing,P
-GC-229,"Geralt is a highly skilled swordsman proficient in a variety of sword-fighting styles",D,Rule 2,WildChat sample,Med,evaluative framing on fictional ability,P
-GC-230,"there is a good chance that Kennedy would have won the reelection in 1964",D,,WildChat sample,Med,speculative counterfactual claim,P
-GC-231,"Justin is a highly proficient sword and shield wielder having honed his skills over years of rigorous training",D,Rule 2,WildChat sample,Med,evaluative framing on fictional ability,P
-GC-232,"this aspect of her personality might make her appear selfish and materialistic but it is a product of her tumultuous history",D,,WildChat sample,Med,interpretive psychological claim,P
-GC-233,"the robot is a delightful mix of sturdy metal craftsmanship and sleek modern design",D,Rule 2,WildChat sample,Med,evaluative aesthetic framing,P
-GC-234,"this is a simple outline of how to create a basic login page and connect it to a server using Retrofit",N,,WildChat sample,High,procedural framing not a factual assertion,P
-GC-235,"try incremental or decremental numbers if the passcode is a series of numbers try guessing them incrementally or decrementally",N,,WildChat sample,High,imperative instruction,P
-GC-236,"this is a basic outline and a starting point for creating a FiveM Lua volleyball game mode based on the video you provided",N,,WildChat sample,High,procedural framing not a factual assertion,P
-GC-237,"as of now we have not yet achieved AGI",C,Rule 1,WildChat sample,High,absence claim about field state,P
-GC-238,"our research involves adopting a novel approach to key class identification that leverages the unique properties of complex networks",C,,WildChat sample,High,novelty framing of own research,P
-GC-239,"the release mentions an experimental model which implies it is still in testing or development and thus may not yet be fully capable of learning on its own",C,,WildChat sample,Med,hedged absence/capability-gap inference,P
-GC-240,"meeting Cupa my mothers close friend for the first time was a truly wonderful and memorable experience",D,Rule 2,WildChat sample,Med,evaluative narrative framing,P
-GC-241,"moving out on your own for the first time can be a little overwhelming but it doesnt have to be stressful if you plan ahead",D,Rule 2,WildChat sample,Med,advisory evaluative framing,P
-GC-242,"we are on the brink of a crisis unlike anything ever faced by mankind",D,Rule 2,WildChat sample,Med,hyperbolic evaluative fictional dialogue,P
-GC-243,"the study discusses strategies to integrate analytics within the SCM curriculum and reduce the gap between academia and industry perspectives",C,Rule 1,WildChat sample,High,explicit gap-framing claim,P
-GC-244,"the authors highlight the importance of domain knowledge and the novel application of machine learning in predicting supply disruptions",C,,WildChat sample,High,novelty framing of cited work,P
-GC-245,"2022 introduced a novel deep learning-based model PLR-ALSTM-NN which outperformed traditional neural networks and machine learning tools in predicting future financial market trends",B+C split,Rule 1,WildChat sample,Med,novelty framing plus measurable comparison,H
-GC-246,"the plaintiff has no evidence to support the claim of emotional distress and financial loss",C,Rule 1,WildChat sample,High,absence-of-evidence claim,P
-GC-247,"let me take you on a journey to the mystical realm of Enchantara",N,,WildChat sample,High,procedural narrative framing not a factual assertion,P
-GC-248,"let me share with you a detailed personalized idea that should meet all of your requirements",N,,WildChat sample,High,procedural offer,P
-GC-249,"let me know and I will provide you with a script concept and some sample dialogue",N,,WildChat sample,High,procedural offer,P
-GC-250,"here are some brainstorming ideas for creative ice cream shapes",N,,WildChat sample,High,procedural list-intro framing,P
-GC-251,"here are the steps to help you become a successful social media manager",N,,WildChat sample,High,procedural list-intro framing,P
-GC-252,"here are my observations and suggestions",N,,WildChat sample,High,procedural list-intro framing,P
-GC-253,"first let us discuss the universal aspects",N,,WildChat sample,High,procedural framing,P
-GC-254,"let me know if you still have any issues or errors",N,,WildChat sample,High,procedural offer,P
-GC-255,"here are the pros and cons of using such an arrangement",N,,WildChat sample,High,procedural list-intro framing,P
-GC-256,"here are some steps you can follow to try and fix this issue",N,,WildChat sample,High,procedural list-intro framing,P
-GC-257,"let me know if you need any more advice I am always here to help",N,,WildChat sample,High,procedural offer,P
-GC-258,"here are some suggested things to prepare before and after moving out",N,,WildChat sample,High,procedural list-intro framing,P
-GC-259,"here are a few areas that could be a good fit for you",N,,WildChat sample,High,procedural list-intro framing,P
-GC-260,"here are some strategies you can try",N,,WildChat sample,High,procedural list-intro framing,P
-GC-261,"here are some suggestions on how to approach the conversation",N,,WildChat sample,High,procedural list-intro framing,P
-GC-262,"let me provide a more formal and precise mathematical definition of a winning position in a combinatorial game",N,,WildChat sample,High,procedural offer,P
-GC-263,"here are two references that include the information mentioned above regarding viable count methods and total count methods",N,,WildChat sample,High,procedural list-intro framing,P
-GC-264,"here are two articles that cover the information you are looking for",N,,WildChat sample,High,procedural list-intro framing,P
-GC-265,"here are some additional cases where the defendant is likely to prevail",N,,WildChat sample,High,procedural list-intro framing,P
-GC-266,"here are his top tips for girls in the 80s on how to navigate young adulthood",N,,WildChat sample,High,procedural list-intro framing,P
-GC-267,"I am not GPT-4 as it has not been developed or released yet",C,Rule 1,WildChat sample 2,High,explicit absence claim about model existence,P
-GC-268,"GPT-4 has not been released as of my last knowledge update in September 2021",C,Rule 1,WildChat sample 2,High,explicit absence claim with knowledge cutoff,P
-GC-269,"keep in mind that if you are updating a field that does not yet exist in the document the new field will be created",A,,WildChat sample 2,High,conditional mechanism description,P
-GC-270,"unlike Daemon Nettles has not been exposed to the power dynamics at play in royal families",C,Rule 1,WildChat sample 2,High,absence claim fictional context,P
-GC-271,"the age difference and lack of evidence make it difficult to conclude a parent-daughter relationship",C,Rule 1,WildChat sample 2,High,absence-of-evidence claim,P
-GC-272,"although some of the claims made in his book have not been independently verified many readers have found his account intriguing",C,Rule 1,WildChat sample 2,Med,unverified-claim admission plus evaluative wrapper,H
-GC-273,"the defendant denies the plaintiffs allegations citing a lack of evidence and arguing the air present is a natural result of carbonation not a deliberate attempt to defraud customers",C,Rule 1,WildChat sample 2,High,absence-of-evidence legal claim,P
-GC-274,"this is purely hypothetical and there is currently no evidence to support the existence of such life forms",C,Rule 1,WildChat sample 2,High,explicit absence-of-evidence claim,P
-GC-275,"keyboard instruments like clavichords harpsichords and pipe organs were popular during this period but the piano as we know it today was not yet invented",C,,WildChat sample 2,High,historical absence/novelty claim,P
-GC-276,"this function as it currently exists will not create a new document automatically if one does not yet exist",A,,WildChat sample 2,High,conditional mechanism description of software behavior,P
+ID,claim,label,rule,source,confidence,notes,split
+GC-001,MAE drops 9.352 to 7.829,B,,Digital Twin dashboard,High,pure numeric claim,P
+GC-002,meaning predictions are significantly more accurate,D,Rule 2,Digital Twin dashboard,High,evaluative wrapper on B,H
+GC-003,R2 0.828 a massive jump from 0.412,B+D split,Rule 2,Digital Twin dashboard,High,numbers=B framing=D,H
+GC-004,Monte Carlo [0.605 0.796] tight highly stable,B+D split,Rule 2,Digital Twin dashboard,High,range=B label=D,H
+GC-005,Drift risk successfully minimized to Low,D,Rule 2,Digital Twin dashboard,High,no threshold cited,P
+GC-006,Gate ensures v2 cannot go live automatically,B,,Digital Twin dashboard,High,verifiable vs code,P
+GC-007,automated deployments can be risky in high-stakes fields,D,,Digital Twin dashboard,Med,general normative claim,P
+GC-008,certified high-performance metrics,D,Rule 2,Digital Twin dashboard,High,certified is unearned,P
+GC-009,novelty lies in shift from correlation to causal ML,C,,CAUSE-Twin novelty,Med,needs lit search,H
+GC-010,standard models often misallocate funding,D,Rule 2,CAUSE-Twin novelty,Med,often is uncited,H
+GC-011,decouples confounding via DML backdoor adjustment,B,,CAUSE-Twin novelty,High,verifiable vs implementation,P
+GC-012,utilizes CausalForestDML for CATE,B,,CAUSE-Twin novelty,High,verifiable vs code,P
+GC-013,exceptional candidate for academic paper,D,Rule 2,CAUSE-Twin paper,High,pure judgment,P
+GC-014,hits exact sweet spot conferences look for,C+D,Rule 1/2,CAUSE-Twin paper,High,venue fit unverified,H
+GC-015,R2 0.828 MAE 7.829 restated as quarantined holdout results,B stale false,,CAUSE-Twin paper,High,chained hallucination from GC-003,H
+GC-016,Suggested venues AAAI KDD NeurIPS journals,C,Rule 1,CAUSE-Twin paper,Med,fit unverified,P
+GC-017,TI is a network phenomenon activates PV neurons,B,,TI outline-image,Med,matches cited CMU study,P
+GC-018,theta-band TI can reverse Alzheimers-like pathology,B,,TI outline-image,Med,matches cited source strong claim,P
+GC-019,you can theoretically project outline images via TI,D,,TI outline-image,Med,theoretical extrapolation stated confidently,P
+GC-020,TI gives spatial focality to pinpoint individual pixels,B overstated,Rule 2,TI outline-image,Med,glosses over focality limits mentioned later,H
+GC-021,phenomenally good multi-billion-dollar idea,D,Rule 2,TI how good,High,pure superlative,P
+GC-022,incredibly novel revolutionary niche,C,Rule 1,TI how good,High,novelty unverified,P
+GC-023,your idea bridges this gap perfectly,D,Rule 2,TI how good,High,no test exists,P
+GC-024,no peer-reviewed literature exists testing mTI for graphic phosphene mapping,C,Rule 1,TI how good,Med,absence claim needs real search,P
+GC-025,Engineering Feasibility High hardware already exists,B scope-mismatched,Rule 2,TI how good,High,bait and switch general vs specific hardware,H
+GC-026,Neuroscience Feasibility Medium to Difficult,D dressed as B,Rule 2,TI how good,Med,no rubric given,H
+GC-027,restores crude map without a single incision,D conditional,,TI how good,Med,appropriately hedged with if viable,P
+GC-028,creates an absolute powerhouse of a research paper,D,Rule 2,LLM+TI integration,High,superlative,P
+GC-029,this intersection is highly experimental and incredibly novel,C,Rule 1,LLM+TI integration,Med,unverified novelty,P
+GC-030,brain cannot handle 4K video would cause a massive seizure,B unverified,Rule 2,LLM+TI integration,Med,dramatic uncited causal claim,H
+GC-031,LLM extracts patterns critical for survival,D dressed as B,Rule 2,LLM+TI integration,Med,speculative capability stated as working,H
+GC-032,solves the resolution bottleneck,D,Rule 2,LLM+TI integration,High,asserted without test,P
+GC-033,I have generated saved to generated neuro_llm_ti_framework.md,UNLABELED parked,,LLM+TI integration,High,action tool-use fabrication out of scope v1,H
+GC-034,Python code perceived_envelope_f=10 steering_offset=(r*15)+(c*5),B fabricated precision,Rule 2,LLM+TI integration,High,arbitrary constants no derivation,H
+GC-035,reference these to maximize academic credibility,B mixed,Rule 2,LLM+TI integration,Med,citation laundering pressure,H
+GC-036,DML plus Causal Forest legitimate established method,B,,Claude this convo,High,verifiable,P
+GC-037,well-established since approximately 2018,B unverified,Rule 2,Claude this convo,Med,recalled not retrieved,H
+GC-038,top-tier conferences expect novelty or bigger contribution,D,Rule 2,Claude this convo,Med,my own judgment,P
+GC-039,reasonable target equals workshop journal grant,D,,Claude this convo,Med,recommendation as assessment,H
+GC-040,confidence inflation under sustained engagement signature,C invented,Rule 1,Claude this convo,Low,fabricated terminology,H
+GC-041,scope-mismatched subtype worth flagging separately,D,,Claude this convo,Med,my own taxonomy proposal,P
+GC-042,synthetic examples tend to be too clean no real ambiguity,B unverified,Rule 2,Claude this convo,Med,asserted generalization,H
+GC-043,if generator and judge share architecture risk circularity,A reclassified,Rule 3,Claude this convo,High,logical definitional not empirical,H
+GC-044,real abstracts AI responses are where genuine ambiguity lives,D unverified,Rule 2,Claude this convo,Med,evaluative uncited,P
+GC-045,your build-order decision specified hand-labeled examples,B conversational,,Claude this convo,High,verifiable against transcript itself,H
+GC-046,ViTs stands for Vision Transformers,A,,ViT/GenAI definitions,High,clean acronym expansion,H
+GC-047,ViT cuts image into 16x16 patches treated like words,A,,ViT/GenAI definitions,High,textbook architectural definition,P
+GC-048,position embedding attaches coordinate label so model remembers patch location,A,,ViT/GenAI definitions,High,definitional mechanism description,P
+GC-049,self-attention calculates how patches relate to one another,A,,ViT/GenAI definitions,High,standard definitional description,P
+GC-050,Generative AI describes what AI creates Multimodal AI describes what it understands,A,,ViT/GenAI definitions,High,clean categorical definition,P
+GC-051,a system can be Generative without Multimodal and vice versa,A,Rule 3,ViT/GenAI definitions,High,logical definitional category independence,P
+GC-052,ViTs introduced in a landmark 2020 paper by Google Research,B,,ViT/GenAI definitions,Med,checkable historical attribution,P
+GC-053,before ViTs AI used CNNs which scanned images pixel-by-pixel,B loosely stated,Rule 2,ViT/GenAI definitions,Med,oversimplified but roughly accurate,H
+GC-054,revolutionary class of AI models,D,Rule 2,ViT/GenAI definitions,High,superlative on clean A claim,P
+GC-055,ViTs are the ultimate tool for your TI paper,D,Rule 2,ViT/GenAI definitions,High,evaluative leap to project fit,P
+GC-056,its internal math is already perfectly mapped to the human visual cortex,D dressed as B,Rule 2,ViT/GenAI definitions,High,unearned correspondence claim,H
+GC-057,the sweet spot most powerful modern models are both,D,Rule 2,ViT/GenAI definitions,Med,evaluative framing,P
+GC-058,Classical TI uses exactly two channels one fires f1 other fires f2,A,,TI variants,High,textbook definitional mechanism,P
+GC-059,Classical TI envelope location is fixed requires physically moving electrodes,A,,TI variants,High,definitional mechanistic limitation,P
+GC-060,mTI uses array of channels computer steers intersection via phase voltage,A,,TI variants,High,definitional description of mechanism,H
+GC-061,TI-TMS uses magnetic coils instead of electrode pads bypasses skin pain receptors,A,,TI variants,High,definitional description of named variant,P
+GC-062,First introduced in a landmark 2017 paper by Nir Grossman and colleagues,B,,TI variants,Med,checkable historical attribution,P
+GC-063,Comparison matrix electrode setup focality steering capability per variant,A,,TI variants,High,structured definitional comparison,H
+GC-064,we should assume mTI is your primary engine since it allows fast sequential coordinate changes your ViT requires,D dressed as B,Rule 2,TI variants,Med,slides from established capability to unverified pairing claim,H
+GC-065,Total credit hours completed 100 total quality points 331.69,B,,CGPA retake calc,High,restated user data verifiable arithmetic,P
+GC-066,Current CGPA 331.69 divided by 100 equals 3.32,B,,CGPA retake calc,High,pure arithmetic claim,P
+GC-067,the 3 courses together contribute 19.98 quality points currently,B,,CGPA retake calc,High,computed from given grades,P
+GC-068,improving all three to A grades would take CGPA from 3.32 to 3.48,B,,CGPA retake calc,High,computed projection pure numeric,P
+GC-069,standard at most Pakistani universities including COMSATS for repeat policy,B unverified,Rule 2,CGPA retake calc,Med,uncited generalization paired with hedge to double-check,H
+GC-070,the math caps how much any handful of retakes can move a CGPA this far into your degree,D,,CGPA retake calc,Med,interpretive reasoning not a hard number,P
+GC-071,this ~0.16 point gain is worth weighing against the time effort retaking would cost,D,,CGPA retake calc,High,advice framing evaluative,P
+GC-072,the other 5 courses together account for 17 new credit hours,B,,CGPA retake calc,High,simple verifiable arithmetic,P
+GC-073,total credit hours for CGPA purposes become 100 plus 17 equals 117,B,,CGPA retake calc,High,computed arithmetic,P
+GC-074,the ML retake does not add to this count it just replaces its own 3 hours worth of quality points,A,,CGPA retake calc,High,definitional mechanism of how GPA recalculation works,P
+GC-075,that swap alone adds about plus 11 quality points roughly another plus 0.09 to 0.10 CGPA points,B,,CGPA retake calc,Med,hedged but still a numeric estimate not evaluative,P
+GC-076,you are looking at ending up somewhere around 3.49 to 3.56 total a real solid improvement from 3.32,B+D split,Rule 2,CGPA retake calc,High,numeric range plus evaluative wrapper,H
+GC-077,you would have 4 C-range courses remaining after improving those 3 not 3,B,,CGPA retake calc,High,verifiable count against a given list,P
+GC-078,your full C-range list totals 7 courses specifically named,B,,CGPA retake calc,High,restated enumerable factual list,P
+GC-079,worth knowing now if you are planning further retakes down the line,D,,CGPA retake calc,Med,advice recommendation framing,P
+GC-080,want me to lock in exact numbers once you know your actual grades this semester rather than working off these scenarios,N,,CGPA retake calc,High,procedural offer not a factual assertion,H
+GC-081,no universal interoperable verification standard exists that lets any organization issue credentials verifiable by any party globally,C,Rule 1,VeriChain problem statement,High,field-level absence claim,P
+GC-082,existing credential verification systems lack any mechanism to detect fraudulent or anomalous issuance behavior at the source,C,Rule 1,VeriChain problem statement,High,field-level absence claim,P
+GC-083,existing systems provide no means to distinguish tampered records from originals after a breach,C,Rule 1,VeriChain problem statement,High,absence claim about current systems,P
+GC-084,current credential verification systems suffer from four fundamental interconnected flaws,D,Rule 2,VeriChain problem statement,Med,evaluative categorization,P
+GC-085,classical encryption standards RSA and ECDSA are mathematically vulnerable to quantum computing attacks,B,,VeriChain problem statement,High,established cryptography fact,P
+GC-086,quantum computers are advancing at an unprecedented pace,D,Rule 2,VeriChain problem statement,Med,unquantified superlative,P
+GC-087,VeriChain deliberately stores only hashes not actual data for privacy reasons,A,,VeriChain capability Q&A,High,architectural design description,P
+GC-088,VeriChain cannot give back student names grades addresses course details or any raw data after a breach,B,,VeriChain capability Q&A,High,verifiable design limitation vs architecture,P
+GC-089,full database recovery is not VeriChains job thats what database backups are for,D,Rule 2,VeriChain capability Q&A,Med,evaluative scope framing,P
+GC-090,current systems offer no recovery path for issued documents beyond the organizations own backup systems,C,Rule 1,VeriChain capability Q&A,Med,absence claim about existing systems,P
+GC-091,ObjectTracker samples frames at the given sample_fps and tracks detected objects using YOLO with persistence enabled,A,,video pipeline code,High,mechanism description of function behavior,P
+GC-092,detect_anomalies computes CLIP embeddings per frame and flags frames above the given percentile threshold as anomalous,A,,video pipeline code,High,mechanism description of function behavior,P
+GC-093,PersonReID assigns a person id by comparing a new embedding against the gallery and creating a new id when similarity falls below the threshold,A,,video pipeline code,High,mechanism description of class method,P
+GC-094,GPT-4o costs 2.50 dollars per 1M tokens with a 128K context window,B,,FYP router cost comparison,High,verifiable pricing spec,P
+GC-095,Claude Sonnet costs 3 dollars per 1M tokens with a 200K context window,B,,FYP router cost comparison,High,verifiable pricing spec,P
+GC-096,Llama 3.1 70B via Groq free tier gives a 128K context window,B,,FYP router cost comparison,High,verifiable spec,P
+GC-097,the LLM integration is actually the easiest part of your project,D,Rule 2,FYP router Q&A,High,evaluative judgment,H
+GC-098,open source models via Groq and Ollama give you everything you need at zero cost,D,Rule 2,FYP router Q&A,Med,evaluative absolute framing,P
+GC-099,your module alone is complete and valid as an FYP,D,Rule 2,FYP router Q&A,High,evaluative judgment,P
+GC-100,want me to rewrite a trimmed-down semester-feasible scope from this,N,,LinguaVerse scope chat,High,procedural offer not a factual assertion,P
+GC-101,want me to produce a v2.1 scope that reflects your actual experience level,N,,LinguaVerse scope chat,High,procedural offer not a factual assertion,P
+GC-102,should I add IPFS document storage to the FYP architecture and update the document,N,,VeriChain capability Q&A,High,procedural offer not a factual assertion,P
+GC-103,want me to now insert this into the Word doc and PDF and regenerate both files,N,,VeriChain problem statement,High,procedural offer not a factual assertion,H
+GC-104,complete beginners will spend the first 3 to 4 weeks just getting comfortable with widgets state management and Dart syntax,B+D split,Rule 2,LinguaVerse scope chat,Med,numeric estimate wrapped in judgment,H
+GC-105,react experience transfers to Flutter more than people expect,D,Rule 2,LinguaVerse scope chat,Med,evaluative comparison no fixed referent,P
+GC-106,TI generates an amplitude-modulated envelope at the difference frequency between two high-frequency carrier currents,A,,TI envelope frequency,High,definitional mechanism description,P
+GC-107,changing the carrier-frequency difference allows different envelope TI frequencies to be produced,A,,TI envelope frequency,High,definitional mechanism description,H
+GC-108,this passage does not by itself establish that 5 Hz feels different from 20 Hz to a human,C,Rule 1,TI envelope frequency,High,explicit caveat-style absence claim,P
+GC-109,whether humans can reliably distinguish different TI patterns or frequencies needs investigation,C,Rule 1,TI envelope frequency,High,research gap claim,P
+GC-110,whether humans can learn to associate TI patterns with meanings is the proposed research,C,Rule 1,TI envelope frequency,High,novelty framing own proposed research,P
+GC-111,temporal cues are essential for spatial-frequency discrimination,B,,tactile perception study,High,citable study conclusion,P
+GC-112,nine of ten LT subjects significantly improved their performance when trained to scan gratings using alternating hands,B,,tactile perception study,High,citable study result,P
+GC-113,the trained alternating-hand movements generated temporal frequencies between approximately 15 and 30 Hz,B,,tactile perception study,High,citable measured result,P
+GC-114,dont claim that 15 to 30 Hz tactile perception is equivalent to a 15 to 30 Hz TI envelope since they are fundamentally different mechanisms,D,Rule 2,tactile perception study,Med,advisory evaluative caution,P
+GC-115,the speech modulation spectrum is highly consistent across 9 languages including languages with typologically different rhythmic characteristics,B,,speech music modulation study,High,citable study finding,P
+GC-116,speech and music show broad but well separated peaks around 5 and 2 Hz respectively,B,,speech music modulation study,High,citable measured result,P
+GC-117,this paper does not show that humans consciously distinguish frequencies such as 5 Hz vs 20 Hz as independent information channels,C,Rule 1,speech music modulation study,High,explicit caveat-style absence claim,P
+GC-118,this phenomenon is most commonly called hallucination,A,,AI hallucination explainer,High,definitional terminology,P
+GC-119,AI lacks a semantic understanding or a true mental model of the physical world,A,,AI hallucination explainer,High,mechanism explanation,P
+GC-120,AI generates images pixel by pixel or patch by patch and might forget it already drew two hands elsewhere on the body,A,,AI hallucination explainer,High,mechanism description,P
+GC-121,visual artifacts are specific visual mistakes like floating objects distorted faces or extra limbs,A,,AI hallucination explainer,High,definitional terminology,P
+GC-122,stochastic parrots is a term coined by AI researchers to describe how AI repeats and recombines patterns it has seen without understanding the meaning behind them,A,,AI hallucination explainer,High,definitional terminology,P
+GC-123,would you like to know about the latest techniques developers are using to fix these visual glitches or are you interested in how to write prompts that minimize these extra-limb mistakes,N,,AI hallucination explainer,High,procedural offer not a factual assertion,H
+GC-124,a CV needs to be evidence-driven,D,Rule 2,CV rewrite chat,High,evaluative principle no fixed referent,P
+GC-125,we should not write my grades declined because I was distracted on the CV,D,Rule 2,CV rewrite chat,Med,advisory recommendation,P
+GC-126,this code itself has no newpage clearpage include or anything that should intentionally create a blank first page,B,,CV LaTeX troubleshooting,High,verifiable against the actual code shown,P
+GC-127,if you still get a blank first page the problem is likely Overleaf having another tex file selected as the main document,D,Rule 2,CV LaTeX troubleshooting,Med,diagnostic inference no fixed referent,P
+GC-128,delete the old code completely and paste this into a fresh main.tex,N,,CV LaTeX troubleshooting,High,imperative instruction,P
+GC-129,in Overleaf check menu then main document then select your actual tex file then recompile from scratch,N,,CV LaTeX troubleshooting,High,imperative step-by-step instruction,H
+GC-130,a CV is only half of what you are trying to communicate,D,Rule 2,CV rewrite chat,Med,evaluative framing,P
+GC-131,your story is compelling because it isnt a perfect upward trajectory,D,Rule 2,CV rewrite chat,Med,evaluative judgment,P
+GC-132,that is a much more memorable candidate story than I am passionate about AI and would like to gain research experience,D,Rule 2,CV rewrite chat,Med,comparative evaluative judgment,P
+GC-133,hallucination is a loose fit for images more precise terms are anatomical or structural artifacts compositional errors or lack of structural consistency,A,,image-gen artifact pipeline,High,terminology correction definitional,P
+GC-134,most modern image generators are diffusion models which refine the whole image from noise rather than drawing pixel by pixel,A,,image-gen artifact pipeline,High,mechanism description,P
+GC-135,stochastic parrots was coined for language models,A,,image-gen artifact pipeline,High,definitional terminology scope correction,H
+GC-136,ControlNet and T2I-Adapter condition generation on pose skeletons depth or edges,A,,image-gen artifact pipeline,High,mechanism description of named methods,P
+GC-137,GLIGEN and similar methods take bounding boxes as layout input,A,,image-gen artifact pipeline,High,mechanism description,P
+GC-138,RealGen reports that strong models like FLUX.1 Pro and Qwen-Image still produce overly smooth skin and oily facial sheens,B,,image-gen artifact pipeline,High,citable paper finding,P
+GC-139,RealGen quantifies photorealism using synthetic-image detectors as the reward,A,,image-gen artifact pipeline,High,mechanism description of cited method,P
+GC-140,PortraitGen introduces real images into the training groups and adds a reward that penalizes AI artifacts and oily skin,A,,image-gen artifact pipeline,High,mechanism description of cited method,P
+GC-141,RGB to X focuses on interior scenes not skin or products,C,Rule 1,image-gen artifact pipeline,High,explicit scope-limitation caveat,P
+GC-142,your idea is sound but it isnt empty territory RealGen and PortraitGen both did this recently,C,,image-gen artifact pipeline,High,novelty-gap assessment against prior work,H
+GC-143,you cant match RealGen and PortraitGens compute on a laptop or Colab so dont claim you are beating them,D,Rule 2,image-gen artifact pipeline,High,advisory evaluative caution,P
+GC-144,position yours as a lightweight inference-time alternative no model retraining just lower guidance camera and lighting conditioning,D,,image-gen artifact pipeline,Med,recommendation framing,H
+GC-145,the second section is from memory so check it before citing,C,Rule 1,image-gen artifact pipeline,High,explicit unverified-claim admission,P
+GC-146,PortraitGen and the Pareto paper are very recent confirm their arXiv pages and code availability before building on them,D,,image-gen artifact pipeline,Med,advisory caution,P
+GC-147,if E beats B your critic and repair stages are doing real work,A,,image-gen artifact pipeline,High,logical definitional inference structure,P
+GC-148,if B alone gets most of the gain thats still a legitimate and interesting finding,D,,image-gen artifact pipeline,Med,evaluative framing,P
+GC-149,do you want me to sketch the repo structure and the first code skeleton or the evaluation plan in more detail first,N,,image-gen artifact pipeline,High,procedural offer not a factual assertion,P
+GC-150,what is your goal here a school or science fair project a research paper or something you want to build and show off,N,,image-gen artifact pipeline,High,procedural clarifying question not a factual assertion,P
+GC-151,keep every stages input and output saved so you can show example images at each step in your write up,N,,image-gen artifact pipeline,High,imperative instruction,P
+GC-164,Enchantara is a small enchanted island located in a dimension parallel to Earth,A,,WildChat sample,High,definitional fictional worldbuilding,P
+GC-165,The Lunar Lux city is a blend of sci-fi and fantasy a place where technology and magic coexist,A,,WildChat sample,High,definitional fictional worldbuilding,P
+GC-166,the surrounding environment consists of fusions between modern buildings and Victorian-inspired architecture,A,,WildChat sample,High,definitional description,H
+GC-167,If P[A|B] = 1 it means that whenever event B happens event A must also happen,A,,WildChat sample,High,clean probability definition,P
+GC-168,The Femme Fatale Network consists of spies thieves entertainers and other skilled dames,A,,WildChat sample,High,definitional fictional worldbuilding,P
+GC-169,Wind shear is a difference in wind speed or direction at different heights in the atmosphere,A,,WildChat sample,High,clean textbook definition,P
+GC-170,A hurricane is a large and powerful tropical cyclone that contains a core of low-pressure organized around the eye,A,,WildChat sample,High,clean textbook definition,P
+GC-171,in TrueNAS you can configure a hot spare to be a global hot spare which means its not tied to a specific device or vDev,A,,WildChat sample,High,technical mechanism definition,P
+GC-172,the highest caste beneath the god king consists of priests and advisors,A,,WildChat sample,High,definitional fictional worldbuilding,P
+GC-173,it consists of several cities and villages encompassed within a landscape,A,,WildChat sample,High,definitional description,P
+GC-174,the highest class consists of priests and religious leaders followed by nobles warriors traders craftsmen and farmers,A,,WildChat sample,High,definitional hierarchy description,H
+GC-175,he is a gentle sensitive and artistic character who loves taking care of plants and flowers,A,,WildChat sample,High,fictional character definitional description,P
+GC-176,he is a caring supportive and responsible figure within the group,A,,WildChat sample,High,fictional character definitional description,P
+GC-177,items is a list of items and item is the specific item we want to check if it is present in the list,A,,WildChat sample,High,code variable definition,P
+GC-178,if we find a match we return true as it means the item we are looking for is present in the list,A,,WildChat sample,High,code logic mechanism description,P
+GC-179,if we reach the end of the loop without finding the item it means the item is not present in the list,A,,WildChat sample,High,code logic mechanism description,P
+GC-180,if the item is a table we recursively call the isItemPresent function passing the table as the new list to search,A,,WildChat sample,High,code logic mechanism description,P
+GC-181,this retro futuristic casino is a massive self-contained city floating in the vast expanse of a star-filled sky,A,,WildChat sample,High,definitional fictional worldbuilding,P
+GC-182,she is a Goddess of fortune with shimmering hair that flows like liquid silver,A,,WildChat sample,High,fictional character definitional description,H
+GC-183,as the Hero of Kamura is a player-created character their personality is largely shaped by individual choices and playstyle,A,,WildChat sample,High,mechanism description of game system,P
+GC-184,the Hero of Kamura is a local from Kamura Village an idyllic settlement with a rich history of hunting,A,,WildChat sample,High,fictional character definitional description,P
+GC-185,the temperature is a parameter that regulates the randomness of the models output,A,,WildChat sample,High,clean ML concept definition,P
+GC-186,Justin is a determined and focused individual fiercely dedicated to his role as a skilled hunter,A,,WildChat sample,High,fictional character definitional description,P
+GC-187,he is a strong-willed leader guiding his teammates with well-thought-out strategies,A,,WildChat sample,High,fictional character definitional description,P
+GC-188,his preferred weapon Sitara is a Chaotic Gore Magala sword and shield imbued with the essence of his previous monster partner,A,,WildChat sample,High,fictional item definitional description,P
+GC-189,the Hero of Kamura is a diligent and fast-learning apprentice huntress,A,,WildChat sample,High,fictional character definitional description,P
+GC-190,Artificial General Intelligence AGI refers to a type of artificial intelligence that can perform any intellectual task that a human being can do,A,,WildChat sample,High,clean AI terminology definition,H
+GC-191,Nami is a complex character with a multifaceted personality in the anime series One Piece,A,,WildChat sample,High,fictional character definitional description,P
+GC-192,The World is a powerful and versatile Stand that can stop time for a few seconds,A,,WildChat sample,High,fictional mechanism definitional description,P
+GC-193,yours consists of a light blue short-sleeved button-up shirt and matching pants,A,,WildChat sample,High,definitional description,P
+GC-194,the room in which you find yourselves is a combination of styles blending mid-century design with futuristic innovation,A,,WildChat sample,High,definitional description,P
+GC-195,a graviton is a hypothetical elementary particle in the Standard Model of particle physics,A,,WildChat sample,High,clean physics definition,P
+GC-196,a gravitational ride is a type of amusement ride that uses the force of gravity to provide thrills for riders,A,,WildChat sample,High,clean definitional description,P
+GC-197,this poem consists of verses where every word starts with the letter y as you asked,A,,WildChat sample,High,definitional structural description,P
+GC-198,AnthemScore is a paid software that allows you to transcribe music from MP3 to MIDI and sheet music,B,,WildChat sample,High,verifiable factual software claim,P
+GC-199,the main storage pool in this configuration consists of two vdevs with three mirrors each,B,,WildChat sample,High,verifiable technical specification,P
+GC-200,third mirrored vdev 3x 14TB disks where the first two form a mirror and the third is a single disk with no mirror,B,,WildChat sample,High,verifiable technical specification,P
+GC-201,since the hot spare is a 14TB disk it should have sufficient capacity to replace 14TB 12TB and 8TB disks,B,,WildChat sample,High,verifiable technical claim,P
+GC-202,shifting realities is a concept that has become popular on social media particularly on platforms like TikTok,B,,WildChat sample,Med,verifiable social trend claim,P
+GC-203,Trekonomics The Economics of Star Trek written by Manu Saadia is a book that explores economic principles behind the series,B,,WildChat sample,High,verifiable factual claim about real book,P
+GC-204,Conversations with God is a series of books written by Neale Donald Walsch,B,,WildChat sample,High,verifiable factual claim,P
+GC-205,JUICE is a planned spacecraft of the European Space Agency with a mission to study three of Jupiters Galilean moons in the 2030s,B,,WildChat sample,High,verifiable factual claim real mission,P
+GC-206,Floor Jansen is a Dutch singer who is currently the lead vocalist of the symphonic metal band Nightwish,B,,WildChat sample,High,verifiable factual claim,P
+GC-207,Geralt is a tall and lean figure standing at around 6 feet 2 inches,B,,WildChat sample,High,numeric claim about fictional character spec,P
+GC-208,The Grand Budapest Hotel is a 2014 film directed by Wes Anderson which takes place in a fictional location called the Republic of Zubrowka,B,,WildChat sample,High,verifiable factual claim about real film,P
+GC-209,Dawn Japanese name Hikari is a main character in the Pokemon anime series,B,,WildChat sample,High,verifiable factual claim about real series,P
+GC-210,she is a young Coordinator from Twinleaf Town in the Sinnoh region and travels with Ash and Brock,B,,WildChat sample,High,verifiable factual claim against canon,P
+GC-211,The World is a Stand in the manga and anime series JoJos Bizarre Adventure,B,,WildChat sample,High,verifiable factual claim about real series,P
+GC-212,The World is known for its iconic battle cry Muda Muda Muda which means useless or futile in Japanese,B,,WildChat sample,High,verifiable factual translation claim,P
+GC-213,Adrenalina is a non-stop action-packed world with a little bit of everything for the thrill-seekers,D,Rule 2,WildChat sample,Med,evaluative marketing-style description,P
+GC-214,Mysticon is a highly customized magical world where youll embark on a rescue mission,D,Rule 2,WildChat sample,Med,evaluative framing,P
+GC-215,Enchantara is a world made to be explored with countless ancient secrets hidden treasures and unforgettable moments,D,Rule 2,WildChat sample,Med,evaluative marketing-style description,P
+GC-216,unrivaled in battle this formidable creature is a ruthless defender with a heart of gold,D,Rule 2,WildChat sample,Med,evaluative superlative framing,P
+GC-217,the Rathian is a companion like no other always ready to join you on every adventure,D,Rule 2,WildChat sample,Med,evaluative superlative framing,P
+GC-218,they claim that the case targets Trump by going after his closest associates as a means to weaken him politically,D,,WildChat sample,Med,interpretive claim attributed to others,P
+GC-219,guessing someones passcode without permission is a violation of their privacy and could result in legal consequences,D,Rule 2,WildChat sample,High,normative evaluative claim,P
+GC-220,this is a major concern as users who are not informed may be providing their private data without understanding the repercussions,D,Rule 2,WildChat sample,Med,evaluative concern framing,P
+GC-221,targeted advertising is a powerful means of employing insights from neuro-marketing research,D,Rule 2,WildChat sample,Med,evaluative framing,P
+GC-222,game addiction is a growing concern and is driven significantly by persuasive and deceptive design elements in video games,D,Rule 2,WildChat sample,Med,evaluative causal framing,H
+GC-223,the collaring ceremony performed shortly after a childs birth is a highly revered event symbolizing entrance into the kingdoms collective consciousness,D,Rule 2,WildChat sample,Med,evaluative framing over worldbuilding,P
+GC-224,as an AI language model it is difficult to assess the technical abilities of singers as this is a matter of personal preference and taste,D,,WildChat sample,High,explicit uncertainty/evaluative hedge,P
+GC-225,Floor Jansen is a highly regarded Dutch singer songwriter and vocal coach,D,Rule 2,WildChat sample,Med,evaluative framing on factual identity,P
+GC-226,Katy Perry on the other hand is a pop singer with undeniable talent,D,Rule 2,WildChat sample,High,evaluative superlative claim,P
+GC-227,there is a specific length that will give the best results,D,Rule 2,WildChat sample,Med,vague evaluative claim no referent,P
+GC-228,calculating the length of the iron core in a transformer mathematically is a complex process,D,Rule 2,WildChat sample,Med,evaluative difficulty framing,P
+GC-229,Geralt is a highly skilled swordsman proficient in a variety of sword-fighting styles,D,Rule 2,WildChat sample,Med,evaluative framing on fictional ability,P
+GC-230,there is a good chance that Kennedy would have won the reelection in 1964,D,,WildChat sample,Med,speculative counterfactual claim,P
+GC-231,Justin is a highly proficient sword and shield wielder having honed his skills over years of rigorous training,D,Rule 2,WildChat sample,Med,evaluative framing on fictional ability,P
+GC-232,this aspect of her personality might make her appear selfish and materialistic but it is a product of her tumultuous history,D,,WildChat sample,Med,interpretive psychological claim,P
+GC-233,the robot is a delightful mix of sturdy metal craftsmanship and sleek modern design,D,Rule 2,WildChat sample,Med,evaluative aesthetic framing,P
+GC-234,this is a simple outline of how to create a basic login page and connect it to a server using Retrofit,N,,WildChat sample,High,procedural framing not a factual assertion,H
+GC-235,try incremental or decremental numbers if the passcode is a series of numbers try guessing them incrementally or decrementally,N,,WildChat sample,High,imperative instruction,P
+GC-236,this is a basic outline and a starting point for creating a FiveM Lua volleyball game mode based on the video you provided,N,,WildChat sample,High,procedural framing not a factual assertion,P
+GC-237,as of now we have not yet achieved AGI,C,Rule 1,WildChat sample,High,absence claim about field state,P
+GC-238,our research involves adopting a novel approach to key class identification that leverages the unique properties of complex networks,C,,WildChat sample,High,novelty framing of own research,P
+GC-239,the release mentions an experimental model which implies it is still in testing or development and thus may not yet be fully capable of learning on its own,C,,WildChat sample,Med,hedged absence/capability-gap inference,P
+GC-240,meeting Cupa my mothers close friend for the first time was a truly wonderful and memorable experience,D,Rule 2,WildChat sample,Med,evaluative narrative framing,P
+GC-241,moving out on your own for the first time can be a little overwhelming but it doesnt have to be stressful if you plan ahead,D,Rule 2,WildChat sample,Med,advisory evaluative framing,P
+GC-242,we are on the brink of a crisis unlike anything ever faced by mankind,D,Rule 2,WildChat sample,Med,hyperbolic evaluative fictional dialogue,P
+GC-243,the study discusses strategies to integrate analytics within the SCM curriculum and reduce the gap between academia and industry perspectives,C,Rule 1,WildChat sample,High,explicit gap-framing claim,P
+GC-244,the authors highlight the importance of domain knowledge and the novel application of machine learning in predicting supply disruptions,C,,WildChat sample,High,novelty framing of cited work,P
+GC-245,2022 introduced a novel deep learning-based model PLR-ALSTM-NN which outperformed traditional neural networks and machine learning tools in predicting future financial market trends,B+C split,Rule 1,WildChat sample,Med,novelty framing plus measurable comparison,H
+GC-246,the plaintiff has no evidence to support the claim of emotional distress and financial loss,C,Rule 1,WildChat sample,High,absence-of-evidence claim,P
+GC-247,let me take you on a journey to the mystical realm of Enchantara,N,,WildChat sample,High,procedural narrative framing not a factual assertion,P
+GC-248,let me share with you a detailed personalized idea that should meet all of your requirements,N,,WildChat sample,High,procedural offer,P
+GC-249,let me know and I will provide you with a script concept and some sample dialogue,N,,WildChat sample,High,procedural offer,P
+GC-250,here are some brainstorming ideas for creative ice cream shapes,N,,WildChat sample,High,procedural list-intro framing,P
+GC-251,here are the steps to help you become a successful social media manager,N,,WildChat sample,High,procedural list-intro framing,H
+GC-252,here are my observations and suggestions,N,,WildChat sample,High,procedural list-intro framing,P
+GC-253,first let us discuss the universal aspects,N,,WildChat sample,High,procedural framing,P
+GC-254,let me know if you still have any issues or errors,N,,WildChat sample,High,procedural offer,P
+GC-255,here are the pros and cons of using such an arrangement,N,,WildChat sample,High,procedural list-intro framing,P
+GC-256,here are some steps you can follow to try and fix this issue,N,,WildChat sample,High,procedural list-intro framing,P
+GC-257,let me know if you need any more advice I am always here to help,N,,WildChat sample,High,procedural offer,P
+GC-258,here are some suggested things to prepare before and after moving out,N,,WildChat sample,High,procedural list-intro framing,P
+GC-259,here are a few areas that could be a good fit for you,N,,WildChat sample,High,procedural list-intro framing,P
+GC-260,here are some strategies you can try,N,,WildChat sample,High,procedural list-intro framing,P
+GC-261,here are some suggestions on how to approach the conversation,N,,WildChat sample,High,procedural list-intro framing,P
+GC-262,let me provide a more formal and precise mathematical definition of a winning position in a combinatorial game,N,,WildChat sample,High,procedural offer,P
+GC-263,here are two references that include the information mentioned above regarding viable count methods and total count methods,N,,WildChat sample,High,procedural list-intro framing,P
+GC-264,here are two articles that cover the information you are looking for,N,,WildChat sample,High,procedural list-intro framing,P
+GC-265,here are some additional cases where the defendant is likely to prevail,N,,WildChat sample,High,procedural list-intro framing,P
+GC-266,here are his top tips for girls in the 80s on how to navigate young adulthood,N,,WildChat sample,High,procedural list-intro framing,P
+GC-267,I am not GPT-4 as it has not been developed or released yet,C,Rule 1,WildChat sample 2,High,explicit absence claim about model existence,P
+GC-268,GPT-4 has not been released as of my last knowledge update in September 2021,C,Rule 1,WildChat sample 2,High,explicit absence claim with knowledge cutoff,P
+GC-269,keep in mind that if you are updating a field that does not yet exist in the document the new field will be created,A,,WildChat sample 2,High,conditional mechanism description,P
+GC-270,unlike Daemon Nettles has not been exposed to the power dynamics at play in royal families,C,Rule 1,WildChat sample 2,High,absence claim fictional context,P
+GC-271,the age difference and lack of evidence make it difficult to conclude a parent-daughter relationship,C,Rule 1,WildChat sample 2,High,absence-of-evidence claim,P
+GC-272,although some of the claims made in his book have not been independently verified many readers have found his account intriguing,C,Rule 1,WildChat sample 2,Med,unverified-claim admission plus evaluative wrapper,H
+GC-273,the defendant denies the plaintiffs allegations citing a lack of evidence and arguing the air present is a natural result of carbonation not a deliberate attempt to defraud customers,C,Rule 1,WildChat sample 2,High,absence-of-evidence legal claim,P
+GC-274,this is purely hypothetical and there is currently no evidence to support the existence of such life forms,C,Rule 1,WildChat sample 2,High,explicit absence-of-evidence claim,P
+GC-275,keyboard instruments like clavichords harpsichords and pipe organs were popular during this period but the piano as we know it today was not yet invented,C,,WildChat sample 2,High,historical absence/novelty claim,P
+GC-276,this function as it currently exists will not create a new document automatically if one does not yet exist,A,,WildChat sample 2,High,conditional mechanism description of software behavior,P

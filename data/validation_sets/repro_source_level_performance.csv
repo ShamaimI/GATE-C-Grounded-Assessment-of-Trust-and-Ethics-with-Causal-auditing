@@ -1,0 +1,51 @@
+model,source,records,accuracy,macro_f1,B_support,B_recall
+Logistic Regression,AI hallucination explainer,6,0.8333333333333334,0.37777777777777777,0,
+Logistic Regression,CAUSE-Twin novelty,4,0.0,0.0,2,0.0
+Logistic Regression,CAUSE-Twin paper,2,0.5,0.13333333333333333,0,
+Logistic Regression,CGPA retake calc,14,0.2857142857142857,0.22000000000000003,9,0.1111111111111111
+Logistic Regression,CV LaTeX troubleshooting,4,0.0,0.0,1,0.0
+Logistic Regression,CV rewrite chat,5,0.8,0.17777777777777776,0,
+Logistic Regression,Claude this convo,4,0.5,0.13333333333333333,1,0.0
+Logistic Regression,Digital Twin dashboard,6,0.5,0.26666666666666666,2,0.5
+Logistic Regression,FYP router Q&A,3,1.0,0.2,0,
+Logistic Regression,FYP router cost comparison,3,0.0,0.0,3,0.0
+Logistic Regression,LLM+TI integration,3,0.6666666666666666,0.16,0,
+Logistic Regression,LinguaVerse scope chat,3,1.0,0.4,0,
+Logistic Regression,TI envelope frequency,5,0.2,0.1,0,
+Logistic Regression,TI how good,4,0.25,0.1,0,
+Logistic Regression,TI outline-image,3,0.0,0.0,2,0.0
+Logistic Regression,TI variants,6,0.5,0.15,1,0.0
+Logistic Regression,VeriChain capability Q&A,5,0.2,0.1,1,0.0
+Logistic Regression,VeriChain problem statement,7,0.14285714285714285,0.13333333333333333,1,0.0
+Logistic Regression,ViT/GenAI definitions,10,0.4,0.16999999999999998,1,0.0
+Logistic Regression,WildChat sample,102,0.29411764705882354,0.22568738229755175,15,0.0
+Logistic Regression,WildChat sample 2,10,0.4,0.12307692307692308,0,
+Logistic Regression,image-gen artifact pipeline,19,0.42105263157894735,0.22000000000000003,1,0.0
+Logistic Regression,speech music modulation study,3,0.3333333333333333,0.2,2,0.0
+Logistic Regression,tactile perception study,4,0.0,0.0,3,0.0
+Logistic Regression,video pipeline code,3,1.0,0.2,0,
+Linear SVM,AI hallucination explainer,6,0.8333333333333334,0.37777777777777777,0,
+Linear SVM,CAUSE-Twin novelty,4,0.0,0.0,2,0.0
+Linear SVM,CAUSE-Twin paper,2,0.5,0.13333333333333333,0,
+Linear SVM,CGPA retake calc,14,0.2857142857142857,0.20987012987012985,9,0.2222222222222222
+Linear SVM,CV LaTeX troubleshooting,4,0.25,0.08,1,0.0
+Linear SVM,CV rewrite chat,5,0.6,0.15,0,
+Linear SVM,Claude this convo,4,0.5,0.13333333333333333,1,0.0
+Linear SVM,Digital Twin dashboard,6,0.5,0.26666666666666666,2,0.5
+Linear SVM,FYP router Q&A,3,1.0,0.2,0,
+Linear SVM,FYP router cost comparison,3,0.0,0.0,3,0.0
+Linear SVM,LLM+TI integration,3,0.6666666666666666,0.16,0,
+Linear SVM,LinguaVerse scope chat,3,1.0,0.4,0,
+Linear SVM,TI envelope frequency,5,0.4,0.16,0,
+Linear SVM,TI how good,4,0.0,0.0,0,
+Linear SVM,TI outline-image,3,0.0,0.0,2,0.0
+Linear SVM,TI variants,6,0.5,0.15,1,0.0
+Linear SVM,VeriChain capability Q&A,5,0.2,0.1,1,0.0
+Linear SVM,VeriChain problem statement,7,0.2857142857142857,0.2333333333333333,1,0.0
+Linear SVM,ViT/GenAI definitions,10,0.6,0.26,1,0.0
+Linear SVM,WildChat sample,102,0.30392156862745096,0.24914544910138298,15,0.0
+Linear SVM,WildChat sample 2,10,0.5,0.14285714285714285,0,
+Linear SVM,image-gen artifact pipeline,19,0.47368421052631576,0.2333333333333333,1,0.0
+Linear SVM,speech music modulation study,3,0.3333333333333333,0.2,2,0.0
+Linear SVM,tactile perception study,4,0.0,0.0,3,0.0
+Linear SVM,video pipeline code,3,1.0,0.2,0,

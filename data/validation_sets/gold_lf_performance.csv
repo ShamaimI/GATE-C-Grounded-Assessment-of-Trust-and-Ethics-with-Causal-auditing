@@ -1,0 +1,12 @@
+labeling_function,coverage,correct,accuracy_when_active
+A_definition,2,2,1.0
+A_structure,8,7,0.875
+B_quantitative,0,0,
+B_empirical,0,0,
+C_research_gap,0,0,
+C_novelty,0,0,
+D_advice,0,0,
+D_evaluation,0,0,
+N_question,0,0,
+N_instruction,0,0,
+N_conversation,1,1,1.0

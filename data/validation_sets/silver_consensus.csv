@@ -1,0 +1,23 @@
+candidate_id,conversation_hash,claim_candidate,A_definition,A_structure,B_quantitative,B_empirical,C_research_gap,C_novelty,D_advice,D_evaluation,N_question,N_instruction,N_conversation,votes,suggested_classes,conflict,no_vote,valid_suggestion,silver_label,active_labeling_functions,silver_tier
+WC-0002,c9ec5b440fbdd2a269333dd241f32f64,"Let's dive in, shall we?",,,,,,,,,N,N,,2,N,False,False,True,N,N_question:N; N_instruction:N,consensus
+WC-0802,c44e503d8db7dec95b7e852e2abc3a38,"Let's make some scripts together, shall we?",,,,,,,,,N,N,,2,N,False,False,True,N,N_question:N; N_instruction:N,consensus
+WC2-6925,2a2c5c76b31c26310b779df86910c03b,"Here's a new one:
+
+Question: What is the term for a group of fish that swim together, often used in the phrase ""school of"" what?",,,,,,,,,N,,N,2,N,False,False,True,N,N_question:N; N_conversation:N,consensus
+WC2-7605,e2eaa1c57100b28647c38258259d8b3a,"List<String> ?: mutableListOf()
+    val quantities = document.get(""quantity"") as?",,,,,,,,,N,N,,2,N,False,False,True,N,N_question:N; N_instruction:N,consensus
+WC2-7606,e2eaa1c57100b28647c38258259d8b3a,"List<Int> ?: mutableListOf()
+    val expenses = document.get(""expenses"") as?",,,,,,,,,N,N,,2,N,False,False,True,N,N_question:N; N_instruction:N,consensus
+WC2-12415,e020643b30612cf889f63acc91eb4c75,"List<String> ?: mutableListOf()
+            val quantities = document.get(""quantity"") as?",,,,,,,,,N,N,,2,N,False,False,True,N,N_question:N; N_instruction:N,consensus
+WC2-12416,e020643b30612cf889f63acc91eb4c75,"List<Int> ?: mutableListOf()
+            val expenses = document.get(""expenses"") as?",,,,,,,,,N,N,,2,N,False,False,True,N,N_question:N; N_instruction:N,consensus
+WC2-12517,8164f66d531ba70613a2a32f39c79b9a,"Certainly, here's a hypothetical dialogue in the fictional language of Arvada for asking about the time of the bus departure:
+
+You: Olaq tiqumeta yuqnosua vosminad axmuseova?",,,,,,,,,N,,N,2,N,False,False,True,N,N_question:N; N_conversation:N,consensus
+WC2-12522,8164f66d531ba70613a2a32f39c79b9a,"Sure, here's a sample conversation in Kynsra for booking a holiday to Arvada and purchasing a language course for learning Arvadan:
+
+You: Fyoq naqikin rygtalva Arvada?",,,,,,,,,N,,N,2,N,False,False,True,N,N_question:N; N_conversation:N,consensus
+WC3-05890,14949a07ef0c498c25df615b7742b00e,"Sure, here is an SAQ (Short Answer Question) about Stalin:
+
+- Question: What were the main methods that Stalin used to maintain and consolidate his power in the Soviet Union?",,,,,,,,,N,,N,2,N,False,False,True,N,N_question:N; N_conversation:N,consensus

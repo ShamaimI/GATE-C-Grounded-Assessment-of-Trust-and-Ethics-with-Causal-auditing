@@ -1,0 +1,141 @@
+candidate_id,conversation_hash,claim_candidate,A_definition,A_structure,B_quantitative,B_empirical,C_research_gap,C_novelty,D_advice,D_evaluation,N_question,N_instruction,N_conversation,votes,suggested_classes,conflict,no_vote,risk_category,review_label,review_reason,v2_result,v2_status,v1_status,changed
+WC-0233,576e59afd66835b3797517cd1cd8a08b,"For Earth, it takes approximately 365.25 days (1 year) to orbit the sun.",,,B,,,,,,,,,1,B,False,False,OTHER,,,B,KEEP_B,KEEP_B,False
+WC-0409,034d3607cf21cbc378e76b65f597d5a9,"By not reporting these benefits on his taxes, Weisselberg is accused of evading approximately $900,000 in federal, state, and city taxes over a span of 15 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-0833,0101919a0f86824c2e1db3301d828174,"It had sustained winds of 130 mph (215 km/h) when it made landfall near Wrightsville Beach, North Carolina, on September 14, 2018.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-0838,0101919a0f86824c2e1db3301d828174,"Florence was a powerful Category 4 storm with maximum sustained winds of 130 mph (215 km/h) when it made landfall on September 14, 2018, near Wrightsville Beach, North Carolina.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-0850,0101919a0f86824c2e1db3301d828174,Strong winds: Hurricanes are characterized by strong winds often exceeding 74 mph (119 km/h) that can cause significant damage.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-1633,63814db4ae6b4028e446da1bd7b73439,"1:30 pm - 2:00 pm, when Andrew and Joanne are available, and Hannah joins in the last 30 minutes of her availability.",,,B,,,,,,,,,1,B,False,False,TIME_OR_SCHEDULE,,,,ABSTAIN,KEEP_B,True
+WC-2583,a50e6266c22523aadd9dec553512fbd6,"In some cases, houses that are over 50 years old may require significant renovations or even demolition and redevelopment to bring them up to modern standards and meet current building codes.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-2867,244ca4d4c25048eab5ffd2143674c962,"(2017), males account for 80% of road injuries in Riyadh which might be linked to increased driving frequency and risky behaviors on the road.",,,B,,,,,,,,,1,B,False,False,OTHER,,,B,KEEP_B,KEEP_B,False
+WC-2870,244ca4d4c25048eab5ffd2143674c962,"Prevalence of PTSD Following RTAs in Riyadh
+Although the exact prevalence of PTSD following an RTA is unknown in Riyadh, evidence suggests that PTSD occurs in 10-45% of survivors (Alnasir & Roumani, 2019).",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-3718,0dc09c8a8a732aeb8c65d9091db2e6f2,This effect has a 90 seconds cooldown and cannot be activated manually.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-3742,b220f68da4dce9e30fd56d2eb5da9dde,"While bound, 25% of the damage dealt to the bound ally by others is converted into true damage taken by the captured enemy instead (Coordinated by the enemy's remaining health).",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-4368,9fb98c698405e30e6788a3d5eb6aaec6,It's important to note that doubling your money in just 3 months through stock market investments is a high-risk endeavor and could result in significant losses.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-4388,9fb98c698405e30e6788a3d5eb6aaec6,"Please remember that doubling your investment in just 3 months is an ambitious goal with inherent risks, and this aggressive strategy doesn't guarantee success.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-5137,aa2b89bcaaf99283cff627dc0abd0801,"Collars have no magical or technological functions, and the Godking personally collars and re-collars citizens every 6 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-5958,02f67cac04a875b539c2653385d46663,A common recommendation is not to risk more than 1% to 2% of your total account balance on any single trade.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC-6250,8eb7fc533282e4762ff02e1bee40513a,"They reported an 80% accuracy in forecasting late orders by incorporating engineered features, particularly ""agility,"" underscoring the importance of domain knowledge in engineering features and applying machine learning to predict supply disruptions.",,,B,,,,,,,,,1,B,False,False,EMPIRICAL_CONTEXT,,,B,KEEP_B,KEEP_B,False
+WC-6544,1d88fe9cf6440ba79afada9f0036804a,"Based on the information provided in the article, mifepristone is considered safe as it received FDA approval and has been used by millions of women over the past 23 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC-6973,eba840e49863ca4ee43dd4a2f42c5896,Measure the time it takes to charge the capacitor until it reaches a threshold voltage (63.2% of Vcc).,,,B,,,,,,,,,1,B,False,False,OTHER,,,,ABSTAIN,KEEP_B,True
+WC-7046,c79934b8dde00ad93e974189d088a0f2,"The Favored, composed of children below 12 years of age, are identified by their white thread collars.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-4034,a4366b5bb988bc18ba9055f8920b37c1,"Below is an updated vision of what the Overwatch agents could look like in 23 years:
+
+1.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-4080,a4366b5bb988bc18ba9055f8920b37c1,"Bastion: In its 43 years, Bastion has become a symbol of harmony between nature and technology, with plants and moss covering the majority of its exterior.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-4100,a4366b5bb988bc18ba9055f8920b37c1,"Reaper: Reaper, who is now 83 years old, has a more skeletal, terrifying appearance due to his constant experimentation with bio-technology.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-4108,a4366b5bb988bc18ba9055f8920b37c1,"Sombra: While Sombra, now 52 years old, has aged gracefully, her reputation as a mastermind hacker continues to grow.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-4555,dc60715264a5078cf4f9f4526aa7ae43,"However, keep in mind that nesting data in a single document has some limitations:
+
+- The maximum size of a single document is 1 MB.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-5375,de42dd09aacbb944d5a530db5ec1623b,"My name is [Your Name], and I am hoping to spend my vacation in Canada from [Start Date] to [End Date], scheduled for 15 days in total.",,,B,,,,,,,,,1,B,False,False,TIME_OR_SCHEDULE,,,,ABSTAIN,KEEP_B,True
+WC2-5393,de42dd09aacbb944d5a530db5ec1623b,Wang has been approved for leave from his current employment to visit Canada for a total of 15 days.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-5500,bb582bcd378265a1cbb8115849167b32,"One possible schema for this database is as follows:
+
+Collection: expenses
+Document schema:
+- id (auto-generated)
+- name: String
+- description: String (optional)
+- months: Map<String, Map<String, Map<String, Map<String, Double>>>>
+  - keys: 12 months (e.g.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-6568,09835299709b866ba6e457ebe4293c8f,"In this unique, interactive game, you and your friends will have 60 minutes to solve a series of puzzles and riddles in order to escape a locked room.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-6685,d279cc09c2524a2570242cb1e780393f,"For high-speed roads such as freeways or expressways, the maximum curvature is generally limited to a radius of 5,000 to 15,000 feet (approximately 1,500 to 4,500 meters) depending on the design speed, with a maximum super-elevation, or bank angle, of usually 6% to 8%.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-6687,d279cc09c2524a2570242cb1e780393f,"For lower-speed roads such as residential or local streets, the maximum curvature is typically limited to a radius of 200 to 1,000 feet (approximately 60 to 300 meters) depending on the design speed, with a maximum super-elevation of usually 2% to 3%.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-7685,691f864b57380761adfd766404019a79,The first part of the claim (113 people killed by right-wing extremists in the last 30 years) is approximately accurate.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-8458,79d15c76575b0a1a0ce020cc80c2de1b,"Now, 40 years old and a high-ranking army officer, Robert was assigned a mission to retrieve top-secret information from an enemy base.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-8885,dbab311b8a4c5754bfb5e8f1724b12b9,"A key point of the book ""5 Second Rule"" by Mel Robbins is that when you have an impulse to act on a goal or make a decision, count backwards from 5 to 1 and then act immediately upon reaching 1.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-9573,4575e63ba9a97b79b6c1f2b4738724f5,"Dullsville 1900 - The city is experiencing stagnation and boredom among its residents, and your task is to transform it into a thriving metropolis within 30 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-9575,4575e63ba9a97b79b6c1f2b4738724f5,Your priority is to control the fires and then begin rebuilding the city within 5 years.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-9577,4575e63ba9a97b79b6c1f2b4738724f5,You have 5 years to restructure the city and mitigate the disaster.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-9579,4575e63ba9a97b79b6c1f2b4738724f5,Your goal is to restore the city within 10 years by addressing the environmental impacts and implementing solutions.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-9581,4575e63ba9a97b79b6c1f2b4738724f5,Your challenge is to control the firestorms and rebuild the city within 5 years following the end of the war.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-9583,4575e63ba9a97b79b6c1f2b4738724f5,"Your mission is to control the fires caused by the monster's attack and rebuild the affected areas, all within 5 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-10391,0a601be46e2d9b60ca422ae0697650b8,"Four young women, around 20 years old, are in their pajamas and having the time of their life.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-10440,0a601be46e2d9b60ca422ae0697650b8,"Now that everyone is on board, let's set the timer for, say, 15 minutes?",,,B,,,,,,N,,,2,B|N,True,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-10938,c27e5ed2b00abc17e826e131b59fa63c,"Believing that their town has the potential to become a thriving city under the right leadership, it is your task to attract new growth and development, transforming Dullsville into a metropolis within 30 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-10948,c27e5ed2b00abc17e826e131b59fa63c,"Your task is to restore the city of Rio de Janeiro, which has been severely impacted by these environmental changes, within 10 years.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC2-11037,63a649a34620a80c77debe7cef3a4f33,"Kim takes a deep breath as she watches her sister MINDY, 18 years old and dressed in a bright yellow uniform, behind the bakery counter.",,,B,,,,,,,,,1,B,False,False,OTHER,,,B,KEEP_B,KEEP_B,False
+WC2-11562,c207d8cf4e806af60efb9aa951cee1c1,The objective is to cause destruction in 85 different cities over 768 days.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-11922,1fa52242df393f52e1d0596b128d2838,"This incredible power is transferred to the wheels through an advanced all-wheel-drive system, allowing the Sorcerer Supreme to go from 0 to 60 mph in just 2.5 seconds, with a top speed of 280 mph.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-11953,1fa52242df393f52e1d0596b128d2838,"The electric motor is combined with a turbocharged V6 engine, producing a combined 500 horsepower and allowing the Spider-Man to go from 0-60 mph in just 3.5 seconds.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-12309,b0cd9f0967bee43ff3002d855e10d3dd,"The mean of the sampling distribution of the sample mean is not 86 minutes, but rather it is equal to the population mean, which is given as 80 minutes.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-12312,b0cd9f0967bee43ff3002d855e10d3dd,"The statement that 99.73% of all cars will purchase between $3 and $27 is not correct, as it assumes that the amount of gasoline purchased by each car is within this range, which is not necessarily true given the wide range of values in the interval [12.81,17.19].",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC2-12322,b0cd9f0967bee43ff3002d855e10d3dd,"Hence, the statement that 90% of the sample means will be greater than 48.1 minutes is False.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-00070,e54ee55642bdbae9c1d0f356d0aba122,"Infancy and Early Childhood (0-4 years):
+- Basic needs: Parents and caregivers ensure that the child has appropriate food, sleep, and clothing.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-00297,7a473e91b0e5f49409fada0248cb6d78,b) A lock-in period of 1.5 years is applicable to the shares held by each partner.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-00310,7a473e91b0e5f49409fada0248cb6d78,"Lock-in Period
+A lock-in period of 1.5 years will apply to the shares held by each Partner, during which Partners are not allowed to sell, transfer, pledge or otherwise dispose of their shares.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01183,94305491fcc4bc46d419429f5660b174,"Example: Has a new form of completely transparent solar cell been invented that harvests up to 95% of light, reaching the same efficiency levels as traditional solar panels?",,,B,,,,,,N,,,2,B|N,True,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01306,55270e45d881c997d705ae2eaec813b0,"Thus, any practical heat engine must always reject a part of the heat it absorbs from the high-temperature reservoir as waste heat to a low-temperature reservoir, resulting in an efficiency that is always less than 100%.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01307,55270e45d881c997d705ae2eaec813b0,"The homeowner's claim that her baseboard heaters have a conversion efficiency of 100 percent does not violate any thermodynamic laws, as baseboard heaters operate differently from heat engines.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01312,55270e45d881c997d705ae2eaec813b0,"They are subject to the limitations imposed by the second law of thermodynamics, which prevents them from being 100 percent efficient.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01317,55270e45d881c997d705ae2eaec813b0,"A heat engine that has a thermal efficiency of 100 percent would be converting all the absorbed heat into mechanical work, without any heat being left to be expelled to the environment.",,,B,,,,,,,,,1,B,False,False,HYPOTHETICAL,,,,ABSTAIN,KEEP_B,True
+WC3-01319,55270e45d881c997d705ae2eaec813b0,b) Second Law of Thermodynamics: This law is where the violation would occur if a heat engine had a 100 percent thermal efficiency.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01323,55270e45d881c997d705ae2eaec813b0,"Even in the absence of friction and other irreversibilities, a heat engine cannot have an efficiency of 100 percent.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01373,b713999881deec12e895ee31cf6df2a4,"The official Ab Ripper X video on YouTube: Tony Horton and his team guide you through the entire Ab Ripper X workout in this video, which is just over 16 minutes long.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-01951,c669c22796f6c6be3f69868c2ef85b91,Rick puts on a racing suit and helmet and takes on the challenge of driving for 24 hours straight at high speeds.,,,B,,,,,,,,,1,B,False,False,OTHER,,,B,KEEP_B,KEEP_B,False
+WC3-02126,d5dccb37fb0c6786133db8c76b9f3921,"The possibility of losing $50,000 with a 50% chance in option b) is still too risky for me.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-02128,d5dccb37fb0c6786133db8c76b9f3921,"As a conservative person, I would choose option a) to have a 50% chance to lose $50,000 and a 50% chance to lose $0.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-02314,740abcdc830196a2aa92f2ff7471f99f,"Noon to 12:30 pm (Hannah is available for 30 minutes)
+2.",,,B,,,,,,,,,1,B,False,False,TIME_OR_SCHEDULE,,,,ABSTAIN,KEEP_B,True
+WC3-02315,740abcdc830196a2aa92f2ff7471f99f,"1:00 pm to 2:00 pm (Joanne is available for 1 hour)
+
+So, the options for start times for a 30-minute meeting for Andrew, Hannah, and Joanne are:
+1.",,,B,,,,,,,,,1,B,False,False,TIME_OR_SCHEDULE,,,,ABSTAIN,KEEP_B,True
+WC3-02584,b16af0a95ee8433486807dc32248c2d5,The percentage gain for the S&P 500 is approximately 78.1% during this period.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-02587,b16af0a95ee8433486807dc32248c2d5,The percentage gain for Bitcoin is approximately 811.4% during this period.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-02594,b16af0a95ee8433486807dc32248c2d5,The percentage gain for the S&P 500 is approximately 58.9% during this period.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-02596,b16af0a95ee8433486807dc32248c2d5,The percentage gain for Bitcoin is approximately 300.63% during this period.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-02889,6032b125be147a0f380d05c1ca00e41e,"Yes, a PCIe x1 slot provides enough bandwidth (up to 1GB/s) to support most M.2 drives, which generally have maximum read and write speeds of around 550MB/s and 500MB/s, respectively.",,,B,,,,,,,,,1,B,False,False,INSTRUCTION_OR_TASK,,,B,KEEP_B,KEEP_B,False
+WC3-02891,6032b125be147a0f380d05c1ca00e41e,"Yes, the Mushkin Pilot-E 120GB PCIe NVMe M.2 SSD can be comfortably operated in a PCIe x1 slot, as its maximum read and write speeds are up to 1,500MB/s and 600MB/s, respectively.",,,B,,,,,,,,,1,B,False,False,INSTRUCTION_OR_TASK,,,B,KEEP_B,KEEP_B,False
+WC3-02893,6032b125be147a0f380d05c1ca00e41e,"The maximum bandwidth of a PCI Express x1 lane is 1 gigabit per second (Gb/s) in each direction, providing a total bandwidth of 2 Gb/s for a single lane.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-03067,76cf83a371199dc7321fd5cc1b24b565,"They have resided in North Africa for over 5000 years, managing to preserve their unique culture and traditions throughout the rise and fall of various empires.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-03682,62857f4fa12b6797a9270d35a0c65533,"The transformed cells were plated on agar plates containing ampicillin, X-gal, and IPTG and were incubated at 35 °C for 24 hours.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-03919,34ff972a356ff0a5455114a64aea7a7e,"The Intel SSDSC2BX016T4 is a solid-state drive (SSD) that uses a 2.5-inch form factor, a SATA 6.0Gb/s interface, and 3D NAND TLC (Triple-Level Cell) flash memory technology.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-03920,34ff972a356ff0a5455114a64aea7a7e,"Here are some of its real-world performance characteristics:
+
+- Sequential Read/Write Speeds: Up to 550 MB/s read, up to 520 MB/s write.",,,B,,,,,,,,,1,B,False,False,INSTRUCTION_OR_TASK,,,B,KEEP_B,KEEP_B,False
+WC3-03950,1651b81ee783111a5e19c9e32888605e,"The ad was for Bulova watches and lasted only 10 seconds, but it marked the beginning of a new era in advertising.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04137,9c5b99c396ee17af3eab0b90670ddb08,"Almost all Schengen Area countries (including non-European Union countries like Iceland, Norway, and Switzerland) have unrestricted access to Morocco for up to 90 days.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04176,4daa875058bcbac13bc520ba827daed6,"Here are two additional motherboards that meet your requirements of supporting the same CPU (Intel Xeon E-2100 or 9th/8th gen Intel Core processors), at least 64GB of ECC RAM, and offering more PCIe slots and lanes:
+
+1.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04522,40414995a55a9615cc6c41ce444c5ba7,"For the ASUS WS C246 PRO motherboard, there are 8 SATA 6Gb/s ports and 2 M.2 sockets (supporting both PCIe 3.0 x4 and SATA modes).",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04555,40414995a55a9615cc6c41ce444c5ba7,The PCIe Gen3 x4 interface of the M.2 SSD is designed to support a maximum theoretical bandwidth of up to 3.94 GB/s (984.6 MB/s per lane x 4 lanes).,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04557,40414995a55a9615cc6c41ce444c5ba7,"With a PCIe Gen3 x1 slot, you would have a maximum theoretical bandwidth of 984.6 MB/s.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04558,40414995a55a9615cc6c41ce444c5ba7,This means the bottleneck will limit the SSD's performance to around 25% (1/4th) of its potential maximum performance when using the x1 adapter compared to the x4 interface it was designed for.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04563,40414995a55a9615cc6c41ce444c5ba7,"The Mushkin Pilot-E (MKNSSDPE120GB-D8) SSD has a maximum theoretical speed of up to 3.94 GB/s, as it uses a PCIe Gen3 x4 interface.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-04566,40414995a55a9615cc6c41ce444c5ba7,"Slower sequential read and write speeds, specifically capping at around 984.6 MB/s for reads, and up to 515 MB/s for writes, given that the adapter's bandwidth is still higher than the SSD's rated write speed.",,,B,,,,,,,,,1,B,False,False,INSTRUCTION_OR_TASK,,,B,KEEP_B,KEEP_B,False
+WC3-06589,ecfd5dbda833091c36957d34b821d9db,"These agencies liaise directly with Moroccan Consulates, ensuring that your application is approved in as little as 24 hours to a few days – albeit at an extra cost.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-06661,60444d2f772e74ee2b86e8180102b1bd,"Instead of hiding the fact that you didn't have work experience during those 13 years, you could explain that you faced challenges during that time that prevented you from pursuing work or internships.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-06666,60444d2f772e74ee2b86e8180102b1bd,"It's understandable that you may feel uncomfortable discussing your lack of activity over those 13 years, but keep in mind that honesty and transparency are important in the job search process.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-06830,0b3352b800ae9f54332b4ae4ebb48a0b,It was found that the majority of physiotherapists (66%) reported that they had treated at least one patient with JHS/EDS-HT in the past year.,,,B,,,,,,,,,1,B,False,False,EMPIRICAL_CONTEXT,,,B,KEEP_B,KEEP_B,False
+WC3-06831,0b3352b800ae9f54332b4ae4ebb48a0b,"Additionally, while the majority of physiotherapists reported that they were ""somewhat confident"" in recognizing JHS/EDS-HT, only 24% were confident in diagnosing the condition.",,,B,,,,,,,,,1,B,False,False,EMPIRICAL_CONTEXT,,,B,KEEP_B,KEEP_B,False
+WC3-06839,0b3352b800ae9f54332b4ae4ebb48a0b,"It was found that the majority of physiotherapists reported treating patients with hypermobility (82%) and JHS (64%), but there was a lack of consistency in terms of the diagnostic criteria used.",,,B,,,,,,,,,1,B,False,False,EMPIRICAL_CONTEXT,,,B,KEEP_B,KEEP_B,False
+WC3-07029,6b99cab077e391a54ed463e420c46e0c,42°C for 30-45 seconds) are appropriate for your cells.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-07366,929a54509115177f356ce907b75e5d02,"42°C for 30-45 seconds) are appropriate for your cells (Inoue et al., 1990).",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-07510,42ad5333100fce1da012f6ca89d64832,The child mortality rate in medieval England during the 12th-14th century was estimated to be approximately 30-40%.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-07516,42ad5333100fce1da012f6ca89d64832,"Martin-in-the-Fields in London, which recorded that between 1425 and 1600, over 70% of infants baptized died before they were six months old.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-07517,42ad5333100fce1da012f6ca89d64832,"Additionally, a study of medieval skeletons found in London showed that up to 27% of adults had signs of childhood malnutrition and disease, indicating that they had survived a period of high child mortality.",,,B,,,,,,,,,1,B,False,False,EMPIRICAL_CONTEXT,,,B,KEEP_B,KEEP_B,False
+WC3-07870,1d809b96724a87d922b03f634d022273,"The average absolute error for longitudinal and lateral are 0.38 m and 0.08 m at an average velocity of 45 km/h, respectively.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-08459,de0ae1fcf52f85f1e36122bb7b86451f,"The Empire Strikes Back has a 94% rating on Rotten Tomatoes and considered a fan favorite among the Star Wars community, with many considering it to be one of the greatest sequels ever made.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-08602,b6c9e101545621fe21b57cf071ea4fbb,"However, it is recommended that adults get at least 7-8 hours of sleep each night for optimal health and well-being.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,,ABSTAIN,KEEP_B,True
+WC3-09509,fb6eed391fa5f3ae74500654f02772be,Aisha had been suppressing her urge to poop for about 45 minutes before the scene began.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-09682,4da84d67939704effc8f5c4b102b494f,Selenium-74 is a radioactive isotope of selenium with a half-life of about 110 days.,,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-10012,7e773ad0d9fe033b5578517f3026f9c1,"The total journey from Lola's office to the meeting spot, including her walk and subsequent bus ride, took her about 50 minutes, during which the urge to poop began to slowly manifest.",,,B,,,,,,,,,1,B,False,False,OTHER,,,,ABSTAIN,KEEP_B,True
+WC3-10014,7e773ad0d9fe033b5578517f3026f9c1,"As they continued their bus trip together, another 35 minutes passed, for a total of an hour and 25 minutes that Lola had been holding her urge.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-10657,c58721526a8ff4b83254517fb499513c,"Ok, I understand that this is the product that I own, the Dressyoung Ready Stock Premium Hexagonal 200kg Pull-Up Bar.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-10659,c58721526a8ff4b83254517fb499513c,"Here are some of the highest competitive product listings for pull-up bars with a weight capacity of 200kg:
+
+1.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-10661,c58721526a8ff4b83254517fb499513c,"Sure, here are the links for the highest competitive product listings for pull-up bars with a weight capacity of 200kg from Lazada:
+
+1.",,,B,,,,,,,,N,2,B|N,True,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-10674,c58721526a8ff4b83254517fb499513c,"From the List 2 keywords, here are the ones that are relevant and can be potentially used to increase search volume for your owned product, the Dressyoung Ready Stock Premium Hexagonal 200kg Pull-Up Bar:
+
+1.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False
+WC3-10675,c58721526a8ff4b83254517fb499513c,"High weight capacity (200kg)
+
+These keywords are relevant to your product and can potentially increase the search volume when used in the product title, descriptions, and/or tags on the platform.",,,B,,,,,,,,,1,B,False,False,FACTUAL_CUE,,,B,KEEP_B,KEEP_B,False

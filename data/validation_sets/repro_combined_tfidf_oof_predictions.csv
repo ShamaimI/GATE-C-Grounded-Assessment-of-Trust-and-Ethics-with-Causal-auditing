@@ -1,0 +1,239 @@
+ID,source,claim,label,logistic_regression_prediction,linear_svm_prediction
+GC-001,Digital Twin dashboard,MAE drops 9.352 to 7.829,B,N,N
+GC-002,Digital Twin dashboard,meaning predictions are significantly more accurate,D,N,N
+GC-005,Digital Twin dashboard,Drift risk successfully minimized to Low,D,A,A
+GC-006,Digital Twin dashboard,Gate ensures v2 cannot go live automatically,B,B,B
+GC-007,Digital Twin dashboard,automated deployments can be risky in high-stakes fields,D,D,D
+GC-008,Digital Twin dashboard,certified high-performance metrics,D,D,D
+GC-009,CAUSE-Twin novelty,novelty lies in shift from correlation to causal ML,C,B,B
+GC-010,CAUSE-Twin novelty,standard models often misallocate funding,D,A,A
+GC-011,CAUSE-Twin novelty,decouples confounding via DML backdoor adjustment,B,A,A
+GC-012,CAUSE-Twin novelty,utilizes CausalForestDML for CATE,B,D,D
+GC-013,CAUSE-Twin paper,exceptional candidate for academic paper,D,D,D
+GC-016,CAUSE-Twin paper,Suggested venues AAAI KDD NeurIPS journals,C,D,D
+GC-017,TI outline-image,TI is a network phenomenon activates PV neurons,B,A,A
+GC-018,TI outline-image,theta-band TI can reverse Alzheimers-like pathology,B,A,A
+GC-019,TI outline-image,you can theoretically project outline images via TI,D,N,N
+GC-021,TI how good,phenomenally good multi-billion-dollar idea,D,B,B
+GC-022,TI how good,incredibly novel revolutionary niche,C,D,D
+GC-023,TI how good,your idea bridges this gap perfectly,D,D,C
+GC-024,TI how good,no peer-reviewed literature exists testing mTI for graphic phosphene mapping,C,A,A
+GC-028,LLM+TI integration,creates an absolute powerhouse of a research paper,D,D,D
+GC-029,LLM+TI integration,this intersection is highly experimental and incredibly novel,C,D,D
+GC-032,LLM+TI integration,solves the resolution bottleneck,D,D,D
+GC-036,Claude this convo,DML plus Causal Forest legitimate established method,B,D,D
+GC-038,Claude this convo,top-tier conferences expect novelty or bigger contribution,D,D,D
+GC-039,Claude this convo,reasonable target equals workshop journal grant,D,D,D
+GC-041,Claude this convo,scope-mismatched subtype worth flagging separately,D,A,A
+GC-046,ViT/GenAI definitions,ViTs stands for Vision Transformers,A,A,A
+GC-047,ViT/GenAI definitions,ViT cuts image into 16x16 patches treated like words,A,A,A
+GC-048,ViT/GenAI definitions,position embedding attaches coordinate label so model remembers patch location,A,D,D
+GC-049,ViT/GenAI definitions,self-attention calculates how patches relate to one another,A,D,A
+GC-050,ViT/GenAI definitions,Generative AI describes what AI creates Multimodal AI describes what it understands,A,D,D
+GC-051,ViT/GenAI definitions,a system can be Generative without Multimodal and vice versa,A,A,A
+GC-052,ViT/GenAI definitions,ViTs introduced in a landmark 2020 paper by Google Research,B,D,D
+GC-054,ViT/GenAI definitions,revolutionary class of AI models,D,A,D
+GC-055,ViT/GenAI definitions,ViTs are the ultimate tool for your TI paper,D,N,N
+GC-057,ViT/GenAI definitions,the sweet spot most powerful modern models are both,D,D,D
+GC-058,TI variants,Classical TI uses exactly two channels one fires f1 other fires f2,A,B,B
+GC-059,TI variants,Classical TI envelope location is fixed requires physically moving electrodes,A,A,A
+GC-060,TI variants,mTI uses array of channels computer steers intersection via phase voltage,A,D,C
+GC-061,TI variants,TI-TMS uses magnetic coils instead of electrode pads bypasses skin pain receptors,A,A,A
+GC-062,TI variants,First introduced in a landmark 2017 paper by Nir Grossman and colleagues,B,D,D
+GC-063,TI variants,Comparison matrix electrode setup focality steering capability per variant,A,A,A
+GC-065,CGPA retake calc,Total credit hours completed 100 total quality points 331.69,B,A,A
+GC-066,CGPA retake calc,Current CGPA 331.69 divided by 100 equals 3.32,B,B,B
+GC-067,CGPA retake calc,the 3 courses together contribute 19.98 quality points currently,B,A,A
+GC-068,CGPA retake calc,improving all three to A grades would take CGPA from 3.32 to 3.48,B,D,B
+GC-070,CGPA retake calc,the math caps how much any handful of retakes can move a CGPA this far into your degree,D,D,N
+GC-071,CGPA retake calc,this ~0.16 point gain is worth weighing against the time effort retaking would cost,D,D,D
+GC-072,CGPA retake calc,the other 5 courses together account for 17 new credit hours,B,D,A
+GC-073,CGPA retake calc,total credit hours for CGPA purposes become 100 plus 17 equals 117,B,N,N
+GC-074,CGPA retake calc,the ML retake does not add to this count it just replaces its own 3 hours worth of quality points,A,C,C
+GC-075,CGPA retake calc,that swap alone adds about plus 11 quality points roughly another plus 0.09 to 0.10 CGPA points,B,D,D
+GC-077,CGPA retake calc,you would have 4 C-range courses remaining after improving those 3 not 3,B,D,D
+GC-078,CGPA retake calc,your full C-range list totals 7 courses specifically named,B,D,D
+GC-079,CGPA retake calc,worth knowing now if you are planning further retakes down the line,D,N,N
+GC-080,CGPA retake calc,want me to lock in exact numbers once you know your actual grades this semester rather than working off these scenarios,N,N,N
+GC-081,VeriChain problem statement,no universal interoperable verification standard exists that lets any organization issue credentials verifiable by any party globally,C,A,A
+GC-082,VeriChain problem statement,existing credential verification systems lack any mechanism to detect fraudulent or anomalous issuance behavior at the source,C,A,C
+GC-083,VeriChain problem statement,existing systems provide no means to distinguish tampered records from originals after a breach,C,D,D
+GC-084,VeriChain problem statement,current credential verification systems suffer from four fundamental interconnected flaws,D,B,B
+GC-085,VeriChain problem statement,classical encryption standards RSA and ECDSA are mathematically vulnerable to quantum computing attacks,B,A,A
+GC-086,VeriChain problem statement,quantum computers are advancing at an unprecedented pace,D,N,N
+GC-087,VeriChain capability Q&A,VeriChain deliberately stores only hashes not actual data for privacy reasons,A,D,D
+GC-088,VeriChain capability Q&A,VeriChain cannot give back student names grades addresses course details or any raw data after a breach,B,D,D
+GC-089,VeriChain capability Q&A,full database recovery is not VeriChains job thats what database backups are for,D,D,D
+GC-090,VeriChain capability Q&A,current systems offer no recovery path for issued documents beyond the organizations own backup systems,C,A,A
+GC-091,video pipeline code,ObjectTracker samples frames at the given sample_fps and tracks detected objects using YOLO with persistence enabled,A,A,A
+GC-092,video pipeline code,detect_anomalies computes CLIP embeddings per frame and flags frames above the given percentile threshold as anomalous,A,A,A
+GC-093,video pipeline code,PersonReID assigns a person id by comparing a new embedding against the gallery and creating a new id when similarity falls below the threshold,A,A,A
+GC-094,FYP router cost comparison,GPT-4o costs 2.50 dollars per 1M tokens with a 128K context window,B,A,A
+GC-095,FYP router cost comparison,Claude Sonnet costs 3 dollars per 1M tokens with a 200K context window,B,A,A
+GC-096,FYP router cost comparison,Llama 3.1 70B via Groq free tier gives a 128K context window,B,D,D
+GC-097,FYP router Q&A,the LLM integration is actually the easiest part of your project,D,D,D
+GC-098,FYP router Q&A,open source models via Groq and Ollama give you everything you need at zero cost,D,D,D
+GC-099,FYP router Q&A,your module alone is complete and valid as an FYP,D,D,D
+GC-100,LinguaVerse scope chat,want me to rewrite a trimmed-down semester-feasible scope from this,N,N,N
+GC-101,LinguaVerse scope chat,want me to produce a v2.1 scope that reflects your actual experience level,N,N,N
+GC-102,VeriChain capability Q&A,should I add IPFS document storage to the FYP architecture and update the document,N,A,A
+GC-103,VeriChain problem statement,want me to now insert this into the Word doc and PDF and regenerate both files,N,N,N
+GC-105,LinguaVerse scope chat,react experience transfers to Flutter more than people expect,D,D,D
+GC-106,TI envelope frequency,TI generates an amplitude-modulated envelope at the difference frequency between two high-frequency carrier currents,A,B,B
+GC-107,TI envelope frequency,changing the carrier-frequency difference allows different envelope TI frequencies to be produced,A,D,B
+GC-108,TI envelope frequency,this passage does not by itself establish that 5 Hz feels different from 20 Hz to a human,C,C,C
+GC-109,TI envelope frequency,whether humans can reliably distinguish different TI patterns or frequencies needs investigation,C,A,C
+GC-110,TI envelope frequency,whether humans can learn to associate TI patterns with meanings is the proposed research,C,D,D
+GC-111,tactile perception study,temporal cues are essential for spatial-frequency discrimination,B,A,A
+GC-112,tactile perception study,nine of ten LT subjects significantly improved their performance when trained to scan gratings using alternating hands,B,D,D
+GC-113,tactile perception study,the trained alternating-hand movements generated temporal frequencies between approximately 15 and 30 Hz,B,A,A
+GC-114,tactile perception study,dont claim that 15 to 30 Hz tactile perception is equivalent to a 15 to 30 Hz TI envelope since they are fundamentally different mechanisms,D,C,C
+GC-115,speech music modulation study,the speech modulation spectrum is highly consistent across 9 languages including languages with typologically different rhythmic characteristics,B,A,A
+GC-116,speech music modulation study,speech and music show broad but well separated peaks around 5 and 2 Hz respectively,B,A,A
+GC-117,speech music modulation study,this paper does not show that humans consciously distinguish frequencies such as 5 Hz vs 20 Hz as independent information channels,C,C,C
+GC-118,AI hallucination explainer,this phenomenon is most commonly called hallucination,A,D,D
+GC-119,AI hallucination explainer,AI lacks a semantic understanding or a true mental model of the physical world,A,A,A
+GC-120,AI hallucination explainer,AI generates images pixel by pixel or patch by patch and might forget it already drew two hands elsewhere on the body,A,A,A
+GC-121,AI hallucination explainer,visual artifacts are specific visual mistakes like floating objects distorted faces or extra limbs,A,A,A
+GC-122,AI hallucination explainer,stochastic parrots is a term coined by AI researchers to describe how AI repeats and recombines patterns it has seen without understanding the meaning behind them,A,A,A
+GC-123,AI hallucination explainer,would you like to know about the latest techniques developers are using to fix these visual glitches or are you interested in how to write prompts that minimize these extra-limb mistakes,N,N,N
+GC-124,CV rewrite chat,a CV needs to be evidence-driven,D,D,D
+GC-125,CV rewrite chat,we should not write my grades declined because I was distracted on the CV,D,D,N
+GC-126,CV LaTeX troubleshooting,this code itself has no newpage clearpage include or anything that should intentionally create a blank first page,B,N,N
+GC-127,CV LaTeX troubleshooting,if you still get a blank first page the problem is likely Overleaf having another tex file selected as the main document,D,N,N
+GC-128,CV LaTeX troubleshooting,delete the old code completely and paste this into a fresh main.tex,N,D,D
+GC-129,CV LaTeX troubleshooting,in Overleaf check menu then main document then select your actual tex file then recompile from scratch,N,D,N
+GC-130,CV rewrite chat,a CV is only half of what you are trying to communicate,D,N,N
+GC-131,CV rewrite chat,your story is compelling because it isnt a perfect upward trajectory,D,D,D
+GC-132,CV rewrite chat,that is a much more memorable candidate story than I am passionate about AI and would like to gain research experience,D,D,D
+GC-133,image-gen artifact pipeline,hallucination is a loose fit for images more precise terms are anatomical or structural artifacts compositional errors or lack of structural consistency,A,A,A
+GC-134,image-gen artifact pipeline,most modern image generators are diffusion models which refine the whole image from noise rather than drawing pixel by pixel,A,A,A
+GC-135,image-gen artifact pipeline,stochastic parrots was coined for language models,A,D,A
+GC-136,image-gen artifact pipeline,ControlNet and T2I-Adapter condition generation on pose skeletons depth or edges,A,A,A
+GC-137,image-gen artifact pipeline,GLIGEN and similar methods take bounding boxes as layout input,A,A,A
+GC-138,image-gen artifact pipeline,RealGen reports that strong models like FLUX.1 Pro and Qwen-Image still produce overly smooth skin and oily facial sheens,B,A,A
+GC-139,image-gen artifact pipeline,RealGen quantifies photorealism using synthetic-image detectors as the reward,A,A,A
+GC-140,image-gen artifact pipeline,PortraitGen introduces real images into the training groups and adds a reward that penalizes AI artifacts and oily skin,A,A,A
+GC-141,image-gen artifact pipeline,RGB to X focuses on interior scenes not skin or products,C,A,A
+GC-142,image-gen artifact pipeline,your idea is sound but it isnt empty territory RealGen and PortraitGen both did this recently,C,D,D
+GC-143,image-gen artifact pipeline,you cant match RealGen and PortraitGens compute on a laptop or Colab so dont claim you are beating them,D,N,N
+GC-144,image-gen artifact pipeline,position yours as a lightweight inference-time alternative no model retraining just lower guidance camera and lighting conditioning,D,A,A
+GC-145,image-gen artifact pipeline,the second section is from memory so check it before citing,C,A,A
+GC-146,image-gen artifact pipeline,PortraitGen and the Pareto paper are very recent confirm their arXiv pages and code availability before building on them,D,N,N
+GC-147,image-gen artifact pipeline,if E beats B your critic and repair stages are doing real work,A,N,N
+GC-148,image-gen artifact pipeline,if B alone gets most of the gain thats still a legitimate and interesting finding,D,A,A
+GC-149,image-gen artifact pipeline,do you want me to sketch the repo structure and the first code skeleton or the evaluation plan in more detail first,N,N,N
+GC-150,image-gen artifact pipeline,what is your goal here a school or science fair project a research paper or something you want to build and show off,N,N,N
+GC-151,image-gen artifact pipeline,keep every stages input and output saved so you can show example images at each step in your write up,N,A,A
+GC-164,WildChat sample,Enchantara is a small enchanted island located in a dimension parallel to Earth,A,C,C
+GC-165,WildChat sample,The Lunar Lux city is a blend of sci-fi and fantasy a place where technology and magic coexist,A,A,A
+GC-166,WildChat sample,the surrounding environment consists of fusions between modern buildings and Victorian-inspired architecture,A,A,A
+GC-167,WildChat sample,If P[A|B] = 1 it means that whenever event B happens event A must also happen,A,C,C
+GC-168,WildChat sample,The Femme Fatale Network consists of spies thieves entertainers and other skilled dames,A,A,B
+GC-169,WildChat sample,Wind shear is a difference in wind speed or direction at different heights in the atmosphere,A,C,C
+GC-170,WildChat sample,A hurricane is a large and powerful tropical cyclone that contains a core of low-pressure organized around the eye,A,D,D
+GC-171,WildChat sample,in TrueNAS you can configure a hot spare to be a global hot spare which means its not tied to a specific device or vDev,A,D,D
+GC-172,WildChat sample,the highest caste beneath the god king consists of priests and advisors,A,A,A
+GC-173,WildChat sample,it consists of several cities and villages encompassed within a landscape,A,A,A
+GC-174,WildChat sample,the highest class consists of priests and religious leaders followed by nobles warriors traders craftsmen and farmers,A,A,A
+GC-175,WildChat sample,he is a gentle sensitive and artistic character who loves taking care of plants and flowers,A,D,D
+GC-176,WildChat sample,he is a caring supportive and responsible figure within the group,A,D,D
+GC-177,WildChat sample,items is a list of items and item is the specific item we want to check if it is present in the list,A,C,C
+GC-178,WildChat sample,if we find a match we return true as it means the item we are looking for is present in the list,A,D,D
+GC-179,WildChat sample,if we reach the end of the loop without finding the item it means the item is not present in the list,A,C,C
+GC-180,WildChat sample,if the item is a table we recursively call the isItemPresent function passing the table as the new list to search,A,A,A
+GC-181,WildChat sample,this retro futuristic casino is a massive self-contained city floating in the vast expanse of a star-filled sky,A,A,A
+GC-182,WildChat sample,she is a Goddess of fortune with shimmering hair that flows like liquid silver,A,D,B
+GC-183,WildChat sample,as the Hero of Kamura is a player-created character their personality is largely shaped by individual choices and playstyle,A,A,A
+GC-184,WildChat sample,the Hero of Kamura is a local from Kamura Village an idyllic settlement with a rich history of hunting,A,C,C
+GC-185,WildChat sample,the temperature is a parameter that regulates the randomness of the models output,A,D,D
+GC-186,WildChat sample,Justin is a determined and focused individual fiercely dedicated to his role as a skilled hunter,A,C,C
+GC-187,WildChat sample,he is a strong-willed leader guiding his teammates with well-thought-out strategies,A,B,B
+GC-188,WildChat sample,his preferred weapon Sitara is a Chaotic Gore Magala sword and shield imbued with the essence of his previous monster partner,A,C,C
+GC-189,WildChat sample,the Hero of Kamura is a diligent and fast-learning apprentice huntress,A,D,D
+GC-190,WildChat sample,Artificial General Intelligence AGI refers to a type of artificial intelligence that can perform any intellectual task that a human being can do,A,D,C
+GC-191,WildChat sample,Nami is a complex character with a multifaceted personality in the anime series One Piece,A,A,A
+GC-192,WildChat sample,The World is a powerful and versatile Stand that can stop time for a few seconds,A,D,D
+GC-193,WildChat sample,yours consists of a light blue short-sleeved button-up shirt and matching pants,A,D,D
+GC-194,WildChat sample,the room in which you find yourselves is a combination of styles blending mid-century design with futuristic innovation,A,D,D
+GC-195,WildChat sample,a graviton is a hypothetical elementary particle in the Standard Model of particle physics,A,A,A
+GC-196,WildChat sample,a gravitational ride is a type of amusement ride that uses the force of gravity to provide thrills for riders,A,C,C
+GC-197,WildChat sample,this poem consists of verses where every word starts with the letter y as you asked,A,D,D
+GC-198,WildChat sample,AnthemScore is a paid software that allows you to transcribe music from MP3 to MIDI and sheet music,B,D,D
+GC-199,WildChat sample,the main storage pool in this configuration consists of two vdevs with three mirrors each,B,A,A
+GC-200,WildChat sample,third mirrored vdev 3x 14TB disks where the first two form a mirror and the third is a single disk with no mirror,B,A,A
+GC-201,WildChat sample,since the hot spare is a 14TB disk it should have sufficient capacity to replace 14TB 12TB and 8TB disks,B,D,D
+GC-202,WildChat sample,shifting realities is a concept that has become popular on social media particularly on platforms like TikTok,B,C,C
+GC-203,WildChat sample,Trekonomics The Economics of Star Trek written by Manu Saadia is a book that explores economic principles behind the series,B,C,C
+GC-204,WildChat sample,Conversations with God is a series of books written by Neale Donald Walsch,B,C,C
+GC-205,WildChat sample,JUICE is a planned spacecraft of the European Space Agency with a mission to study three of Jupiters Galilean moons in the 2030s,B,C,C
+GC-206,WildChat sample,Floor Jansen is a Dutch singer who is currently the lead vocalist of the symphonic metal band Nightwish,B,D,C
+GC-207,WildChat sample,Geralt is a tall and lean figure standing at around 6 feet 2 inches,B,D,D
+GC-208,WildChat sample,The Grand Budapest Hotel is a 2014 film directed by Wes Anderson which takes place in a fictional location called the Republic of Zubrowka,B,A,A
+GC-209,WildChat sample,Dawn Japanese name Hikari is a main character in the Pokemon anime series,B,D,D
+GC-210,WildChat sample,she is a young Coordinator from Twinleaf Town in the Sinnoh region and travels with Ash and Brock,B,C,C
+GC-211,WildChat sample,The World is a Stand in the manga and anime series JoJos Bizarre Adventure,B,A,A
+GC-212,WildChat sample,The World is known for its iconic battle cry Muda Muda Muda which means useless or futile in Japanese,B,A,A
+GC-213,WildChat sample,Adrenalina is a non-stop action-packed world with a little bit of everything for the thrill-seekers,D,D,D
+GC-214,WildChat sample,Mysticon is a highly customized magical world where youll embark on a rescue mission,D,A,D
+GC-215,WildChat sample,Enchantara is a world made to be explored with countless ancient secrets hidden treasures and unforgettable moments,D,D,D
+GC-216,WildChat sample,unrivaled in battle this formidable creature is a ruthless defender with a heart of gold,D,C,C
+GC-217,WildChat sample,the Rathian is a companion like no other always ready to join you on every adventure,D,D,D
+GC-218,WildChat sample,they claim that the case targets Trump by going after his closest associates as a means to weaken him politically,D,C,C
+GC-219,WildChat sample,guessing someones passcode without permission is a violation of their privacy and could result in legal consequences,D,A,A
+GC-220,WildChat sample,this is a major concern as users who are not informed may be providing their private data without understanding the repercussions,D,A,A
+GC-221,WildChat sample,targeted advertising is a powerful means of employing insights from neuro-marketing research,D,D,D
+GC-222,WildChat sample,game addiction is a growing concern and is driven significantly by persuasive and deceptive design elements in video games,D,D,D
+GC-223,WildChat sample,the collaring ceremony performed shortly after a childs birth is a highly revered event symbolizing entrance into the kingdoms collective consciousness,D,D,B
+GC-224,WildChat sample,as an AI language model it is difficult to assess the technical abilities of singers as this is a matter of personal preference and taste,D,A,A
+GC-225,WildChat sample,Floor Jansen is a highly regarded Dutch singer songwriter and vocal coach,D,B,B
+GC-226,WildChat sample,Katy Perry on the other hand is a pop singer with undeniable talent,D,D,D
+GC-227,WildChat sample,there is a specific length that will give the best results,D,A,A
+GC-228,WildChat sample,calculating the length of the iron core in a transformer mathematically is a complex process,D,D,D
+GC-229,WildChat sample,Geralt is a highly skilled swordsman proficient in a variety of sword-fighting styles,D,D,D
+GC-230,WildChat sample,there is a good chance that Kennedy would have won the reelection in 1964,D,C,C
+GC-231,WildChat sample,Justin is a highly proficient sword and shield wielder having honed his skills over years of rigorous training,D,D,D
+GC-232,WildChat sample,this aspect of her personality might make her appear selfish and materialistic but it is a product of her tumultuous history,D,C,C
+GC-233,WildChat sample,the robot is a delightful mix of sturdy metal craftsmanship and sleek modern design,D,D,D
+GC-234,WildChat sample,this is a simple outline of how to create a basic login page and connect it to a server using Retrofit,N,A,A
+GC-235,WildChat sample,try incremental or decremental numbers if the passcode is a series of numbers try guessing them incrementally or decrementally,N,D,D
+GC-236,WildChat sample,this is a basic outline and a starting point for creating a FiveM Lua volleyball game mode based on the video you provided,N,D,D
+GC-237,WildChat sample,as of now we have not yet achieved AGI,C,C,C
+GC-238,WildChat sample,our research involves adopting a novel approach to key class identification that leverages the unique properties of complex networks,C,D,C
+GC-239,WildChat sample,the release mentions an experimental model which implies it is still in testing or development and thus may not yet be fully capable of learning on its own,C,A,A
+GC-240,WildChat sample,meeting Cupa my mothers close friend for the first time was a truly wonderful and memorable experience,D,D,D
+GC-241,WildChat sample,moving out on your own for the first time can be a little overwhelming but it doesnt have to be stressful if you plan ahead,D,D,D
+GC-242,WildChat sample,we are on the brink of a crisis unlike anything ever faced by mankind,D,D,D
+GC-243,WildChat sample,the study discusses strategies to integrate analytics within the SCM curriculum and reduce the gap between academia and industry perspectives,C,A,A
+GC-244,WildChat sample,the authors highlight the importance of domain knowledge and the novel application of machine learning in predicting supply disruptions,C,C,C
+GC-246,WildChat sample,the plaintiff has no evidence to support the claim of emotional distress and financial loss,C,C,C
+GC-247,WildChat sample,let me take you on a journey to the mystical realm of Enchantara,N,D,N
+GC-248,WildChat sample,let me share with you a detailed personalized idea that should meet all of your requirements,N,D,D
+GC-249,WildChat sample,let me know and I will provide you with a script concept and some sample dialogue,N,N,N
+GC-250,WildChat sample,here are some brainstorming ideas for creative ice cream shapes,N,D,A
+GC-251,WildChat sample,here are the steps to help you become a successful social media manager,N,D,D
+GC-252,WildChat sample,here are my observations and suggestions,N,D,D
+GC-253,WildChat sample,first let us discuss the universal aspects,N,B,B
+GC-254,WildChat sample,let me know if you still have any issues or errors,N,D,D
+GC-255,WildChat sample,here are the pros and cons of using such an arrangement,N,D,D
+GC-256,WildChat sample,here are some steps you can follow to try and fix this issue,N,N,N
+GC-257,WildChat sample,let me know if you need any more advice I am always here to help,N,D,D
+GC-258,WildChat sample,here are some suggested things to prepare before and after moving out,N,D,C
+GC-259,WildChat sample,here are a few areas that could be a good fit for you,N,D,D
+GC-260,WildChat sample,here are some strategies you can try,N,D,D
+GC-261,WildChat sample,here are some suggestions on how to approach the conversation,N,D,D
+GC-262,WildChat sample,let me provide a more formal and precise mathematical definition of a winning position in a combinatorial game,N,D,A
+GC-263,WildChat sample,here are two references that include the information mentioned above regarding viable count methods and total count methods,N,A,A
+GC-264,WildChat sample,here are two articles that cover the information you are looking for,N,D,D
+GC-265,WildChat sample,here are some additional cases where the defendant is likely to prevail,N,D,D
+GC-266,WildChat sample,here are his top tips for girls in the 80s on how to navigate young adulthood,N,D,D
+GC-267,WildChat sample 2,I am not GPT-4 as it has not been developed or released yet,C,C,C
+GC-268,WildChat sample 2,GPT-4 has not been released as of my last knowledge update in September 2021,C,C,C
+GC-269,WildChat sample 2,keep in mind that if you are updating a field that does not yet exist in the document the new field will be created,A,N,N
+GC-270,WildChat sample 2,unlike Daemon Nettles has not been exposed to the power dynamics at play in royal families,C,A,C
+GC-271,WildChat sample 2,the age difference and lack of evidence make it difficult to conclude a parent-daughter relationship,C,A,A
+GC-272,WildChat sample 2,although some of the claims made in his book have not been independently verified many readers have found his account intriguing,C,D,D
+GC-273,WildChat sample 2,the defendant denies the plaintiffs allegations citing a lack of evidence and arguing the air present is a natural result of carbonation not a deliberate attempt to defraud customers,C,A,A
+GC-274,WildChat sample 2,this is purely hypothetical and there is currently no evidence to support the existence of such life forms,C,C,C
+GC-275,WildChat sample 2,keyboard instruments like clavichords harpsichords and pipe organs were popular during this period but the piano as we know it today was not yet invented,C,C,C
+GC-276,WildChat sample 2,this function as it currently exists will not create a new document automatically if one does not yet exist,A,C,C

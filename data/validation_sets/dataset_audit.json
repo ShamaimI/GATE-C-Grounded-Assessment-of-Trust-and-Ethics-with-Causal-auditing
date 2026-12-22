@@ -1,0 +1,29 @@
+{
+    "total_records": 264,
+    "total_columns": 9,
+    "class_counts": {
+        "A": 68,
+        "B": 61,
+        "C": 32,
+        "D": 68,
+        "N": 34
+    },
+    "duplicate_ids": 0,
+    "duplicate_claims": 0,
+    "missing_values": {
+        "ID": 0,
+        "claim": 0,
+        "label": 0,
+        "rule": 169,
+        "source": 0,
+        "confidence": 0,
+        "notes": 0,
+        "split": 0,
+        "primary_label": 1
+    },
+    "split_counts": {
+        "P": 216,
+        "H": 48
+    },
+    "unique_sources": 25
+}
